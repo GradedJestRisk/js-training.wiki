@@ -1,19 +1,23 @@
 =General=
 Overview:
 * JavaScript
-* ReactJS: JS library to build UI
-* client-side scripting
-** execution: Node.js
-** framework : Express
+* high-level, interpreted, curly-bracket syntax, dynamic typing
+* support event-driven, functional, and imperative (eg. object-oriented)
+* does not include any I/O (networking, storage, graphics facilities) => relies upon the host environment
+* scope
+** initial:  client-side in web browsers (vanilla JS)
+** later: 
+*** executes JS code outside of a browser (Node.js)
+*** library for building user interfaces (React.js)
+*** frameworks (Vue.js, Angular.js, Express.js)
 
-=Node=
+= Node =
 
-==npm==
+== npm ==
 Overview:
 * generate a version and execute it on a local server  <code> npm run start </code>
 * execute application tests <code> npm run test </code>
 * generate an optimized version for production <code> npm run build </code>
 
-=React=
-Create new application <code> create-react-app <APPLICATION_NAME> </code>
+
 
