@@ -1,0 +1,4 @@
+= General =
+
+= Install ==
+<code> npm install –g mocha </code>
