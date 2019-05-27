@@ -3,3 +3,6 @@
 = Hello, world =
 Overview:
 * [http://plnkr.co/ Plunker]
+
+= Compare =
+[https://dorey.github.io/JavaScript-Equality-Table/ == or ==, this is the question ?]
