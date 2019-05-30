@@ -1,8 +1,0 @@
-= Templates =
-[https://github.com/GradedJestRisk/js-training/blob/master/template.html Here]
-
-= Misc =
-An overwiew:
-* script markup shoulnd't be self-closing [https://stackoverflow.com/questions/69913/why-dont-self-closing-script-elements-work More here]:
-** work <code> <script src="foobar.js"></script> </code>
-** don't work <code> <script src="foobar.js" /> </code>
