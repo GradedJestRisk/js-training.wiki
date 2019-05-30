@@ -1,1 +1,5 @@
 [https://raw.githubusercontent.com/github/gitignore/master/Global/VisualStudioCode.gitignore .gitignore]
+
+= Shortcus =
+Overview:
+* completion: Control Spacebar
