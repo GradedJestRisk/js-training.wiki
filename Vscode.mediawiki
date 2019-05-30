@@ -3,3 +3,5 @@
 = Shortcus =
 Overview:
 * completion: Control Spacebar
+* query window (Palette): Control Shift P
+* switch tab: Control Tab
