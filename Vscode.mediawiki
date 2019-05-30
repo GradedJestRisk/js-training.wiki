@@ -8,7 +8,9 @@ Overview:
 * completion: Control Spacebar
 * query window (Palette): Control Shift P
 * switch tab: Control Tab
-* [linux] and [windows]
+* cheatsheet
+** [https://github.com/GradedJestRisk/js-training/blob/master/vscode/keyboard-shortcuts-linux.pdf linux] 
+** [https://github.com/GradedJestRisk/js-training/blob/master/vscode/keyboard-shortcuts-windows.pdf windows]
 
 = Settings =
 [https://dev.to/thegeoffstevens/vs-code-settings-you-should-customize-5e75 Start this way to feed setting.json]
