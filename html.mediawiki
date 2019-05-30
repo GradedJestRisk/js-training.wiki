@@ -1,7 +1,5 @@
-= Template =
-<pre>
-
-</pre>
+= Templates =
+[https://github.com/GradedJestRisk/js-training/blob/master/template.html Here]
 
 = Misc =
 An overwiew:
