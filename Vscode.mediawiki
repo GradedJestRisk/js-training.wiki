@@ -16,12 +16,15 @@ Go to :
 * tab: Control + Tab
 * element in line: Control  + <- -> 
 
-== Copy / Move line == 
+== Change line == 
 Overview:
 * select : Control + L (repeat)
 * move : Alt + arrow 
 * copy: Shitf + Alt + Arrow
 * delete current line: Control Shift K
+
+== Change Block== 
+Shift Alt + Mouse
 
 == Other  == 
 Overview:
