@@ -1,7 +1,13 @@
-= General =
+= First steps=
 
 == Install ==
 <code> npm install –g mocha </code>
 
-== Hello, world==
+== Hello, world ==
 [https://gist.github.com/soheilhy/867f76feea7cab4f8a84 Simple start]
+Using gitBash: <code> mocha --colors </code>
+
+= Templates =
+<pre>
+
+</pre>
