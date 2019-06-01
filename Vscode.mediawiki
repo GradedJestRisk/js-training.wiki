@@ -14,7 +14,7 @@ Overview:
 
 Go to :
 * tab: Control + Tab
-* element in line: Alt -> 
+* element in line: Control  + <- -> 
 
 ==Other  == 
 Overview:
