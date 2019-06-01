@@ -16,7 +16,14 @@ Go to :
 * tab: Control + Tab
 * element in line: Control  + <- -> 
 
-==Other  == 
+== Copy / Move line == 
+Overview:
+* select : Control + L (repeat)
+* move : Alt + arrow 
+* copy: Shitf + Alt + Arrow
+* delete current line: Control Shift K
+
+== Other  == 
 Overview:
 * completion: Control Spacebar
 * query window (Palette): Control Shift P
