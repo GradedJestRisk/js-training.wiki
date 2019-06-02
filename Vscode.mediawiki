@@ -37,3 +37,8 @@ Overview:
 Located at 
 * windows: <code>D:\Profiles\<USER>\AppData\Roaming\Code\User </code>
 * linux:
+
+= Shopping list=
+List:
+* generate function if not defined
+* autocomplete variable name based on natural language (spe
