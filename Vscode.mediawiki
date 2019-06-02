@@ -5,7 +5,7 @@ Overview:
 = Install =
 Install!
 * vscode : use [ https://github.com/GradedJestRisk/windows-training/wiki/Chocolatey chocolatey]
-* extension <code> code --install-extension <EXTENSION_NAME> </code> eg <code> code --install-extension streetsidesoftware.code-spell-checker </code>
+* extension <code> code --install-extension <EXTENSION_NAME> </code> eg <code> code --install-extension streetsidesoftware.code-spell-checker </code> - [https://stackoverflow.com/questions/35773299/how-can-you-export-vs-code-extension-list export existing]
 
 = Shortcuts =
 
