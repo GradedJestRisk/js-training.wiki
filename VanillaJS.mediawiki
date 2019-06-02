@@ -1,8 +1,42 @@
 = General =
 [https://gist.github.com/piratefsh/160d94a27aca200dcef8 Overview here]
+
 = Hello, world =
 Overview:
 * [http://plnkr.co/ Plunker]
 
 = Compare =
 [https://dorey.github.io/JavaScript-Equality-Table/ == or ==, this is the question ?]
+
+= Symbols =
+
+{|
+! element                  !! chars !! symbol      !! sample  
+|-         
+| end of statement         || <code> ; </code>     || semi colon        ||  <code> return;   </code>  
+|-                   
+| property assigner        || <code> : </code>     || colon             ||  <code> var person = { name:"joe" }; </code>  
+|-
+| assignment (value/ref)   || <code> = </code>     || equal              ||
+<pre>
+var name   = "joe";
+var person = { name:"joe", age:19 };
+</pre> 
+|-
+| function parameters      || <code> () </code>     || parentheses       ||  <code> function assign (person, role) </code>          
+|-
+| array constructor        || <code> [] </code>    || square brackets   ||  <code> myArray = ["apple", "orange"] </code>  
+|-
+| code block <br/> object definition   || <code> {} </code>     || curly braces      ||  
+<pre>
+else {console.log("")}
+var person = { name:joe, age:19 }
+</pre>  
+|-
+| delimiter               || <code> , </code>      || comma             ||  
+<pre>
+name:joe, age:19
+function assign (person, role)
+var person = { name:joe, age:19 }
+</pre> 
+|}
