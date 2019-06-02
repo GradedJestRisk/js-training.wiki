@@ -30,7 +30,9 @@ Overview:
 
 
 == Change Block== 
-Shift Alt + Mouse
+List:
+* select : Shift Alt + Mouse
+* toggle comment: Control /
 
 == Guess ==
 Overview:
