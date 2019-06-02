@@ -15,7 +15,13 @@ Overview:
 |-         
 | end of statement         || <code> ; </code>     || semi colon        ||  <code> return;   </code>  
 |-                   
-| property assigner        || <code> : </code>     || colon             ||  <code> var person = { name:"joe" }; </code>  
+| property assigner        || <code> : </code>     || colon             || 
+<pre>
+var person = { 
+   name  : "joe",
+   assign: function(role){(..)}
+};
+</pre> 
 |-
 | assignment (value/ref)   || <code> = </code>     || equal              ||
 <pre>
@@ -44,5 +50,5 @@ var person = { name:joe, age:19 }
 = Misc =
 
 Declare function:
-* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, eg <code> function assign (person, role){..} </code>
-* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, eg code> assign: function (person, role){..} </code>
+* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, <br/> eg <code> function assign (person, role){..} </code>
+* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, <br/> eg <code> assign: function (person, role){..} </code>
