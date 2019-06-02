@@ -27,12 +27,18 @@ Overview:
 * copy: Shitf + Alt + Arrow
 * delete current line: Control Shift K
 
+
+
 == Change Block== 
 Shift Alt + Mouse
 
+== Guess ==
+Overview:
+* spell: Control ; 
+* end (completion): Control Spacebar
+
 == Other  == 
 Overview:
-* completion: Control Spacebar
 * query window (Palette): Control Shift P
 
 
