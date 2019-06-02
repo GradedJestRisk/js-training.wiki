@@ -14,6 +14,12 @@ Overview:
 ! element                  !! chars !! symbol      !! sample  
 |-         
 | end of statement         || <code> ; </code>     || semi colon        ||  <code> return;   </code>  
+|-
+| assignment (value/ref)   || <code> = </code>     || equal              ||
+<pre>
+var name   = "joe";
+var person = { name:"joe", age:19 };
+</pre> 
 |-                   
 | property assigner        || <code> : </code>     || colon             || 
 <pre>
@@ -21,12 +27,6 @@ var person = {
    name  : "joe",
    assign: function(role){(..)}
 };
-</pre> 
-|-
-| assignment (value/ref)   || <code> = </code>     || equal              ||
-<pre>
-var name   = "joe";
-var person = { name:"joe", age:19 };
 </pre> 
 |-
 | function parameters      || <code> () </code>     || parentheses       ||  <code> function assign (person, role) </code>          
