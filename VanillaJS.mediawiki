@@ -40,3 +40,9 @@ function assign (person, role)
 var person = { name:joe, age:19 }
 </pre> 
 |}
+
+= Misc =
+
+Declare function:
+* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, eg <code> function assign (person, role){..} </code>
+* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, eg code> assign: function (person, role){..} </code>
