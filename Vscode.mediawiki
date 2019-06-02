@@ -2,6 +2,10 @@
 Overview:
 * [https://raw.githubusercontent.com/github/gitignore/master/Global/VisualStudioCode.gitignore .gitignore]
 
+= Install =
+Install!
+* vscode : use [ https://github.com/GradedJestRisk/windows-training/wiki/Chocolatey chocolatey]
+* extension <code> code --install-extension <EXTENSION_NAME> </code> eg <code> code --install-extension streetsidesoftware.code-spell-checker </code>
 
 = Shortcuts =
 
