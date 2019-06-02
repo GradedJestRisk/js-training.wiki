@@ -48,7 +48,19 @@ Located at
 * windows: <code>D:\Profiles\<USER>\AppData\Roaming\Code\User </code>
 * linux:
 
+=Snippets= 
+[https://marketplace.visualstudio.com/items?itemName=nathanchapman.JavaScriptSnippets list here]
+Overview:
+* flow:
+**if/else: ife
+** for: fl
+* functions:
+** anonymous: f
+** name: fn
+* web
+** getElementById: geti
+
 = Shopping list=
 List:
 * generate function if not defined
-* autocomplete variable name based on natural language (spe
+* autocomplete variable name based on natural language
