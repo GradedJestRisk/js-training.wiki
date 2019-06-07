@@ -3,6 +3,16 @@ Handful:
 * asynchronous, non/blocking IO implemented in a single threaded  
 *  [https://codeburst.io/how-node-js-single-thread-mechanism-work-understanding-event-loop-in-nodejs-230f7440b0ea "the main event loop is single-threaded but most of the I/O works run on separate threads"] 
 
+= Hello, world =
+Create helloWorld.js
+<pre>
+#! /usr/bin/env node
+let pepole = 'node';
+console.log("Hello, world ! says ", pepole);
+</pre>
+Execute <code> node helloWorld.js </code>
+
+= Ecosystem =
 == npm ==
 Overview:
 * generate a version and execute it on a local server  <code> npm run start </code>
