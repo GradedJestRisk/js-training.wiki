@@ -1,0 +1,11 @@
+Overview:
+* constructors are factories for objets
+* they take individual characteristics (usually, properties) as parameters to create the object
+* they also give each object access to common properties (kind of Java class properties) or operations (kind of Java class methods) stored in prototype
+
+More:
+* [https://stackoverflow.com/questions/9163341/multiple-inheritance-prototypes-in-javascript Multiple inheritance]
+
+= Constructor =
+
+= Prototype =
