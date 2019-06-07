@@ -1,6 +1,7 @@
 = Overview =
 Handful:
-* item1
+* asynchronous, non/blocking IO implemented in a single threaded  
+*  [https://codeburst.io/how-node-js-single-thread-mechanism-work-understanding-event-loop-in-nodejs-230f7440b0ea "the main event loop is single-threaded but most of the I/O works run on separate threads"] 
 
 == npm ==
 Overview:
