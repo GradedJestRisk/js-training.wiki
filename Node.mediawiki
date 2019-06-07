@@ -7,10 +7,10 @@ Handful:
 Create helloWorld.js
 <pre>
 #! /usr/bin/env node
-let pepole = 'node';
-console.log("Hello, world ! says ", pepole);
+let people = 'node';
+console.log("\"Hello, world ! \" says", people);
 </pre>
-Execute <code> node helloWorld.js </code>
+Execute <code> node helloWorld.js </code>, uou'll get <code>"Hello, world ! " says node </code>
 
 = Ecosystem =
 == npm ==
