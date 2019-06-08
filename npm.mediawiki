@@ -1,6 +1,6 @@
 
 Overview:
-* create a project <code> npm init </code>
+* create a project <code> npm init </code> 
 * generate a version and execute it on a local server  <code> npm run start </code>
 * execute application tests <code> npm run test </code>
 * generate an optimized version for production <code> npm run build </code>
@@ -10,22 +10,48 @@ OS:
 * windows <code> C:\Windows\System32\node_modules\</code>
 
 = Dependencies =
-=== add ===
-=== text file ===
-package.json
+
+== add ==
+
+==== text file ===
+[https://flaviocopes.com/package-json/ all about package.json]
+==== keywords =====
+Al the very least, include:
+* name
+* version
+* description
+* main
+* scripts/test
+
+==== sample ====
 <pre>
 {
-  "dependencies": {
-    "@angular/core": "^7.2.2"
+  "name": "Test project",
+  "version": "1.0.0",
+  "description": "Hello world from node",
+  "main": "helloWorld.js",
+  "scripts": {
+    "test": "jest"
   },
-  "devDependencies": {
-    "typescript": "^3.2.4"
-  }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GradedJestRisk/js-training.git"
+  },
+  "keywords": [
+    "jest"
+  ],
+  "author": "GradedJestRisk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GradedJestRisk/js-training/issues"
+  },
+  "homepage": "https://github.com/GradedJestRisk/js-training#readme"
 }
+
 </pre>
 
 === Command-line ===
-add dependecy:
+add dependency:
 * production : npm install rxjs
 * development : npm install typescript -D
 
