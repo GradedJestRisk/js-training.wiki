@@ -1,4 +1,7 @@
-[https://jestjs.io/docs/en/getting-started User guide]
+= Reference =
+List:
+* [https://devhints.io/jest cheatsheet]
+* [https://jestjs.io/docs/en/getting-started User guide]
 
 = Install =
 
