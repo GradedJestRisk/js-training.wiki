@@ -102,4 +102,4 @@ Commit
 |-
 | list installed   || ls
 |-
-}
+|}
