@@ -1,6 +1,16 @@
-
+[https://www.sitepoint.com/beginners-guide-node-package-manager/ Beginner's guide]
 Overview:
-* create a project <code> npm init </code> 
+
+* create a project 
+** quick <code> npm init --y </code>
+** full  <code> npm init </code> 
+* look for a package <code> npm search DESCRIPTION </code>
+* install package <code> npm install PACKAGE_NAME@VERSION </code>
+* get installed packages <code> npm list -g --depth=0 </code> 
+* update all packages <code> npm update  </code>
+* install project from package.json <code> npm install </code> (delete node_modules to check)
+
+
 * generate a version and execute it on a local server  <code> npm run start </code>
 * execute application tests <code> npm run test </code>
 * generate an optimized version for production <code> npm run build </code>
