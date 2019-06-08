@@ -1,3 +1,10 @@
+
+Overview:
+* create a project <code> npm init </code>
+* generate a version and execute it on a local server  <code> npm run start </code>
+* execute application tests <code> npm run test </code>
+* generate an optimized version for production <code> npm run build </code>
+
 = Repository =
 OS:
 * windows <code> C:\Windows\System32\node_modules\</code>
