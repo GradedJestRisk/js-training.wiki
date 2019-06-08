@@ -4,10 +4,13 @@ Handful:
 *  [https://codeburst.io/how-node-js-single-thread-mechanism-work-understanding-event-loop-in-nodejs-230f7440b0ea "the main event loop is single-threaded but most of the I/O works run on separate threads"] 
 
 = Hello, world =
+
 Create helloWorld.js
+
 <pre>
 #! /usr/bin/env node
 let people = 'node';
 console.log("\"Hello, world ! \" says", people);
 </pre>
+
 Execute <code> node helloWorld.js </code>, uou'll get <code>"Hello, world ! " says node </code>
