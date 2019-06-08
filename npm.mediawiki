@@ -9,13 +9,15 @@ Overview:
 OS:
 * windows <code> C:\Windows\System32\node_modules\</code>
 
-= Dependencies =
+= Start a project =
 
-== add ==
+== CLI ==
+<code> npm init </code> 
 
-==== text file ===
+== from text file ==
 [https://flaviocopes.com/package-json/ all about package.json]
-==== keywords =====
+
+==== keywords ====
 Al the very least, include:
 * name
 * version
@@ -49,6 +51,11 @@ Al the very least, include:
 }
 
 </pre>
+
+= Dependencies =
+
+== add ==
+
 
 === Command-line ===
 add dependency:
