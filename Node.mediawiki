@@ -11,10 +11,3 @@ let people = 'node';
 console.log("\"Hello, world ! \" says", people);
 </pre>
 Execute <code> node helloWorld.js </code>, uou'll get <code>"Hello, world ! " says node </code>
-
-= Ecosystem =
-== npm ==
-Overview:
-* generate a version and execute it on a local server  <code> npm run start </code>
-* execute application tests <code> npm run test </code>
-* generate an optimized version for production <code> npm run build </code>
