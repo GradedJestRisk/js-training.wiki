@@ -1,5 +1,6 @@
 = ECMA =
 Version:
+* (Head first JS: 2014 - does NOT include ECMA6)
 *  6: ES2015 (Harmony) - [ http://es6-features.org feature list]
 ** add <code> let </code> to restrict variable scope to a code block (var declare a function-based scope)
 ** add  class declarations <code> class Foo { ... } </code>
