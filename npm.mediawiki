@@ -7,6 +7,7 @@ Overview:
 * look for a package <code> npm search DESCRIPTION </code>
 * install package <code> npm install PACKAGE_NAME@VERSION </code>
 * get installed packages <code> npm list -g --depth=0 </code> 
+* check for update <code> npm outdated </code>
 * update all packages <code> npm update  </code>
 * install project from package.json <code> npm install </code> (delete node_modules to check)
 
