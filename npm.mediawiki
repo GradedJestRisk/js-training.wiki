@@ -1,3 +1,6 @@
+__ TOC__
+
+
 [https://www.sitepoint.com/beginners-guide-node-package-manager/ Beginner's guide]
 Overview:
 
@@ -83,3 +86,22 @@ Exclude repository (node_moduke)
 Commit
 * package.json
 * package-lock.json
+
+= Shortcuts =
+
+{|
+! action           !! parameter 
+|-         
+| install (local)  || i 
+|-
+| install global   || i -g 
+|-
+| uninstall        || un
+|-
+| update           || u
+|-
+| test             || t
+|-
+| list installed   || ls
+|-
+}
