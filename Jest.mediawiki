@@ -1,0 +1,30 @@
+[https://jestjs.io/docs/en/getting-started User guide]
+
+= Install =
+
+== install == 
+<code> npm install jest --global </code>
+
+== test ==
+
+=== SUT ===
+sum.js
+<pre>
+function sum(a, b) {
+  return a + b;
+}
+module.exports = sum;
+</pre>
+
+=== write test===
+sum.test.js
+<pre>
+const sum = require('./sum');
+
+test('adds 1 + 2 to equal 3', () => {
+  expect(sum(1, 2)).toBe(3);
+});
+</pre>
+
+=== execure test ===
+<code> npm run test </code>
