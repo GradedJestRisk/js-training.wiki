@@ -57,7 +57,7 @@ test('adds 1 + 2 to equal 3', () => {
 === execure test ===
 <code> npm run test </code>
 
-You''l get
+You will get
 <pre>
 > jest
 
