@@ -56,3 +56,11 @@ test('adds 1 + 2 to equal 3', () => {
 
 === execure test ===
 <code> npm run test </code>
+
+You''l get
+<pre>
+> jest
+
+ PASS  ./sum.test.js
+  √ adds 1 + 2 to equal 3 (3ms)
+</pre>
