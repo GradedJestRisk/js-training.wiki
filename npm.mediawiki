@@ -1,9 +1,7 @@
-__ TOC__
-
-
 [https://www.sitepoint.com/beginners-guide-node-package-manager/ Beginner's guide]
-Overview:
+= Overview =
 
+Commands:
 * create a project 
 ** quick <code> npm init --y </code>
 ** full  <code> npm init </code> 
