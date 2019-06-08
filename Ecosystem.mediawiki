@@ -1,0 +1,4 @@
+List:
+* dependency management: npm
+* unit test: mocha
+* 
