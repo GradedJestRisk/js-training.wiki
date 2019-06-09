@@ -1,4 +1,5 @@
 [https://www.sitepoint.com/beginners-guide-node-package-manager/ Beginner's guide]
+
 = Overview =
 
 Commands:
@@ -66,8 +67,8 @@ Al the very least, include:
 
 == add ==
 For:
-* production : <code> npm install --save-prod PACKAGE_NAME </code> or <code> npm i PACKAGE_NAME </code
-* development only  : <code> npm install --save-dev PACKAGE_NAME </code> or <code> npm i -D PACKAGE_NAME </code
+* production : <code> npm install --save-prod PACKAGE_NAME </code> or <code> npm i PACKAGE_NAME </code>
+* development only : <code> npm install --save-dev PACKAGE_NAME </code> or <code> npm i -D PACKAGE_NAME </code>
 
 == update ==
 List:
