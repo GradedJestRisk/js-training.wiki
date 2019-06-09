@@ -1,0 +1,8 @@
+<blockquote>
+<poem>
+To JavaScript - you weren't born with a silver spoon in 
+your mouth, but you've outclassed every language that's 
+challegend you in the browser
+</poem>
+</blockquote>
+<u> Head First Java Script </u> (2014) [https://github.com/bethrobson/Head-First-JavaScript-Programming GitHub]
