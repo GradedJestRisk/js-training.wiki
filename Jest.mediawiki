@@ -62,12 +62,18 @@ test('adds 1 + A to be 1', () => {
 
 It should fail, uou should get a red dot on the left of the test's name
 
-= expectations =
+= Write tests =
 
-== manual ==
+== setUp and tearDown ==
+
+== expectations ==
+
+=== check success manually ===
+
+You check it using vanilla JS, then fail in case.
 Use <code> fail('I shoulnd't be there..'); </code>
 
-== errors expected ==
+=== expect errors  ===
 
 <pre>
 test('throws on octopus', () => {
@@ -81,3 +87,5 @@ test('throws on octopus', () => {
 });
 </pre>
 [https://jestjs.io/docs/en/expect.html#tothrowerror more here]
+
+= Mocking =
