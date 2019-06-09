@@ -13,6 +13,7 @@ Steps:
 * create a directory <code> mkdir PROJECT_NAME </code>
 * init project <code> npm init --y </code>
 * install jest <code> npm install jest --global </code>
+* set up jest <code> jest --init </code>
 * commit
 * if using vscode : 
 ** open folder and create a workspace
