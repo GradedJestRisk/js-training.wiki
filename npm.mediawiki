@@ -2,17 +2,10 @@
 = Overview =
 
 Commands:
-* create a project 
-** quick <code> npm init --y </code>
-** full  <code> npm init </code> 
 * look for a package <code> npm search DESCRIPTION </code>
 * install package <code> npm install PACKAGE_NAME@VERSION </code>
 * get installed packages <code> npm list -g --depth=0 </code> 
-* check for update <code> npm outdated </code>
-* update all packages <code> npm update  </code>
-* install project from package.json <code> npm install </code> (delete node_modules to check)
-
-
+* reinstall project from package.json <code> npm install </code> (delete node_modules to check)
 * generate a version and execute it on a local server  <code> npm run start </code>
 * execute application tests <code> npm run test </code>
 * generate an optimized version for production <code> npm run build </code>
@@ -23,11 +16,16 @@ OS:
 
 = Start a project =
 
-== CLI ==
-<code> npm init </code> 
+== interactive ==
+run <code> npm init </code> and answers questions
+
+== all defaults  ==
+run <code> npm init --y </code>,that's all
 
 == from text file ==
-[https://flaviocopes.com/package-json/ all about package.json]
+Steps
+* create your package.json following [https://flaviocopes.com/package-json/ all these rules]
+* then run <code> npm init --yes </code>
 
 ==== keywords ====
 Al the very least, include:
@@ -67,15 +65,14 @@ Al the very least, include:
 = Dependencies =
 
 == add ==
-
-
-=== Command-line ===
-add dependency:
-* production : npm install rxjs
-* development : npm install typescript -D
+For:
+* production : <code> npm install --save-prod PACKAGE_NAME </code> or <code> npm i PACKAGE_NAME </code
+* development only  : <code> npm install --save-dev PACKAGE_NAME </code> or <code> npm i -D PACKAGE_NAME </code
 
 == update ==
-<code> npm install </code>
+List:
+* check for update <code> npm outdated </code>
+* update all packages <code> npm update  </code>
 
 = VC integration =
 
