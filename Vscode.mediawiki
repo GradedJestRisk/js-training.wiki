@@ -27,12 +27,14 @@ Overview:
 * copy: Shitf + Alt + Arrow
 * delete current line: Control Shift K
 
-
+== Change name == 
+Rename all occurences of symbol (in all files) : F2
 
 == Change Block== 
 List:
 * select : Shift Alt + Mouse
 * toggle comment: Control /
+* extract method : Control Alt R
 
 == Guess ==
 Overview:
