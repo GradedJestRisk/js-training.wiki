@@ -57,7 +57,7 @@ test('adds 1 + 2 to equal 3', () => {
 });
 </pre>
 
-=== execure test ===
+=== execute test ===
 <code> npm run test </code>
 
 You will get
@@ -67,3 +67,23 @@ You will get
  PASS  ./sum.test.js
   √ adds 1 + 2 to equal 3 (3ms)
 </pre>
+
+= expectations =
+
+== manual ==
+Use <code> fail('I shoulnd't be there..'); </code>
+
+== errors expected ==
+
+<pre>
+test('throws on octopus', () => {
+
+  function drinkOctopus() {
+    drinkFlavor('octopus');
+  }
+
+  expect(drinkOctopus).toThrowError(new Error('yuck, octopus flavor'));
+
+});
+</pre>
+[https://jestjs.io/docs/en/expect.html#tothrowerror more here]
