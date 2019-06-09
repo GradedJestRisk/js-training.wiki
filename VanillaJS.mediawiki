@@ -52,7 +52,7 @@ JavaScript is a
 * weak type check
 
 === Conversion rules ===
-
+[https://github.com/GradedJestRisk/lexicon/wiki/Typing#Compare See reason here]
 === Equality ===
 [https://dorey.github.io/JavaScript-Equality-Table/ == or ==, this is the question ?]
 
