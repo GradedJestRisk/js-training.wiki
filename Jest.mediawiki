@@ -4,42 +4,22 @@ List:
 * [https://jestjs.io/docs/en/getting-started User guide]
 
 = Install =
+Is it right to install jest globally ? Anyway, if using vscode, add jest extension.
 
-== install == 
-<code> npm install jest --global </code>
+= Start a project with Jest =
 
-== test ==
+== Init project ==
+Steps:
+* create a directory <code> mkdir PROJECT_NAME </code>
+* init project <code> npm init --y </code>
+* install jest <code> npm install jest --global </code>
+* commit
+* if using vscode : 
+** open folder and create a workspace
+** make sur jest extension is alive (bottom bar)
 
-=== create project ===
-<code> mkdir jest </code>
-package.json
-<pre>
-{
-  "name": "jest",
-  "version": "1.0.0",
-  "description": "Hello world from Jest test framework",
-  "main": "sum.js",
-  "scripts": {
-    "test": "jest"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/GradedJestRisk/js-training.git"
-  },
-  "keywords": [
-    "jest"
-  ],
-  "author": "GradedJestRisk",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/GradedJestRisk/js-training/issues"
-  },
-  "homepage": "https://github.com/GradedJestRisk/js-training#readme"
-}
-</pre>
-
-=== SUT ===
-sum.js
+== Add SUT ==
+Add file sum.js
 <pre>
 function sum(a, b) {
   return a + b;
@@ -47,8 +27,8 @@ function sum(a, b) {
 module.exports = sum;
 </pre>
 
-=== write test===
-sum.test.js
+== write test ==
+Add file sum.test.js
 <pre>
 const sum = require('./sum');
 
@@ -58,7 +38,9 @@ test('adds 1 + 2 to equal 3', () => {
 </pre>
 
 === execute test ===
-<code> npm run test </code>
+Launch tests:
+* in command-line: <code> npm run test </code>
+* if using vscode, click on Jest on btton bar
 
 You will get
 <pre>
@@ -67,6 +49,18 @@ You will get
  PASS  ./sum.test.js
   √ adds 1 + 2 to equal 3 (3ms)
 </pre>
+
+=== try TDD ===
+
+If using vscode, add a new test 
+
+<pre>
+test('adds 1 + A to be 1', () => {
+  expect(sum(1, 'A')).toBe(3);
+});
+</pre>
+
+It should fail, uou should get a red dot on the left of the test's name
 
 = expectations =
 
