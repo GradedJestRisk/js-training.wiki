@@ -87,11 +87,8 @@ Uncaught ReferenceError: x is not defined
 Be aware that strict mode change other behaviours ! eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
 
 == scoping / mutability ==
-Way:
-* begin with '''const''';
-* if you need mutability, switch to '''le'''t;
-* if you need a global, think twice, and then with pain, write '''var'';
-* but, except the excpetion, forget to declare your variable
+
+=== Overview ===
 {|
 ! keyword !! stands for !! scope !! mutability !!  sample
 |-         
@@ -103,6 +100,16 @@ Way:
 |-         
 | const  ||  constant    || block  || immutable || <code> const i;  </code>  
 |}
+
+== How to ===
+Introduce a variable:
+* start with '''const''' in <code> const myWellNamedVariable; </code> in the innermost code block;
+* if you need mutability, switch to '''let''';
+* if you need function scoped:
+** move '''let''' declararation to function uppermost code block
+** if you're still dissatisfied (why ?), think twice, and then with pain, replace '''let''' by '''var'''.
+
+To sum up, ''except when you need a closure'', always declare your variable.
 
 = Function =
 
