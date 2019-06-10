@@ -112,10 +112,28 @@ Introduce a variable:
 To sum up, ''except when you need a closure'', always declare your variable.
 
 = Function =
+
 JavaScript has:
 * [https://github.com/GradedJestRisk/lexicon/wiki/Programming-language#firstclass first-class functions]
 * anonymous / lambda functions 
 * mode: invoyed later or immeditaley invoked (Immediately Invoked Function Expression, IIFE)
+
+
+== General ==
+
+Function:
+* reuse code
+* named block with arguments
+* invoke with ()
+* pass variables as argument
+* return variables 
+
+== Syntax ==
+
+Declare function:
+* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, <br/> eg <code> function assign (person, role){..} </code>
+* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, <br/> eg <code> assign: function (person, role){..} </code>
+
 
 == Overview ==
 You will met these forms. <br/>
@@ -195,19 +213,49 @@ Functions are always invoked here ''()''
 |-
 |}
 
-== General ==
-Function:
-* reuse code
-* named block with arguments
-* invoke with ()
-* pass variables as argument
-* return variables 
+== currying ==
+[https://www.codementor.io/michelre/currying-in-javascript-g6212s8qv aimed at reuse/expressiveness]
 
-== Syntax ==
+=== sample  ===
 
-Declare function:
-* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, <br/> eg <code> function assign (person, role){..} </code>
-* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, <br/> eg <code> assign: function (person, role){..} </code>
+A function that sums two number:
+* standard way
+<pre>
+const add = (a, b) => a + b
+add(1, 2)
+</pre>
+
+* currified way
+<pre>
+const add = a => b => a + b
+add(1)(2) 
+</pre>
+
+Step by step:
+* takes one argument
+* return another (anonymous) function that 
+** takes the second argument
+** add both elements
+** return the result.
+<br/>
+The second form works because x is still in scope (thanks to closure).
+
+=== another example: reuse ===
+Let's figure two objects having a common property, ''id'', stored in a collection <br/>
+To extract all ids, we need to write down twice the map code.
+<pre>
+movies.map( (movie) => movie.id ) 
+series.map( (serie) => serie.id ) 
+</pre>
+
+With currying:
+* let's create an generic ''accessor'' <code> const get = property => object => object[property]; </code>
+* and then a specific accessor for ''id'' property <code> const getId = get('id'); </code>
+* now, we can use it on any object
+<pre>
+movies.map(getId); 
+series.map(getId); 
+</pre>
 
 = Typing =
 
