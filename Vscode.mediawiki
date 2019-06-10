@@ -19,6 +19,7 @@ Install!
 Go to :
 * tab: Control + Tab
 * element in line: Control  + <- -> 
+* definition (source): F12
 
 == Change line == 
 Overview:
