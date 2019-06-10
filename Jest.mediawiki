@@ -61,9 +61,29 @@ test('adds 1 + A to be 1', () => {
 });
 </pre>
 
-It should fail, uou should get a red dot on the left of the test's name
+It should fail, you should get a red dot on the left of the test's name
 
 = Write tests =
+
+== describe ==
+'''describe''' is a function whose parameters are:
+* a string, the test suite description, eg: "functional programming syntax "
+* an anonymous function, that contains test cases functions
+<br/>
+'''test''' is a function whose parameters are:
+* a string, the test description, eg: "reduce() applies an operator on all elements"
+* an arrow function, that contains an expect method
+<br/>
+'''expect''' is a function :
+* whose parameter is an expression.
+* that returns an object ?
+<br/>
+
+'''toBe''' is a function on object :
+* whose parameter is an expression.
+* that returns true if the expression evaluated on object is true
+
+== test ==
 
 == setUp and tearDown ==
 
