@@ -66,16 +66,42 @@ var person = { name:joe, age:19 }
 
 = Variables  =
 
+
+== Variable declaration ==
+[https://tylermcginnis.com/var-let-const/ invaluable article here]
+
+=== best practice ? ===
+You ''can'' declare your variable "name" (aka identifier, not type). <br/>
+Its value will be undefined (known as ''hoisting''). <br/>
+But JavaScript does not require that. <br/>
+
+=== enforce ===
+To enforce variable name declaration (not type), add on top on file <code> "use strict"; </code>. <br/>
+It will prevent you to implicitly create global, hidden in closures.  <br/>
+<pre>
+"use strict";
+x = 3.14;  
+Uncaught ReferenceError: x is not defined
+</pre>
+
+Be aware that strict mode change other behaviours ! eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
+
+== scoping / mutability ==
+Way:
+* begin with '''const''';
+* if you need mutability, switch to '''le'''t;
+* if you need a global, think twice, and then with pain, write '''var'';
+* but, except the excpetion, forget to declare your variable
 {|
 ! keyword !! stands for !! scope !! mutability !!  sample
 |-         
 | empty  ||  global     || global ||  mutable  || <code> i = 8 ; </code> 
 |-         
-| var    ||  variable   || local  ||  mutable  ||  <code> var i;  </code>  
+| var    ||  variable   || function||  mutable  ||  <code> var i;  </code>  
 |-         
-| let   ||  constant    || local  ||  mutable   || <code> let i;  </code>  
+| let   ||  constant    || block  ||  mutable   || <code> let i;  </code>  
 |-         
-| const  ||  constant    || local  || immutable || <code> const i;  </code>  
+| const  ||  constant    || block  || immutable || <code> const i;  </code>  
 |}
 
 = Function =
@@ -92,9 +118,6 @@ Function:
 * pass variables as argument
 * return variables 
 
-
-
-
 == Syntax ==
 
 Declare function:
@@ -108,8 +131,7 @@ JavaScript is a:
 * dynamic typing: useless to declare a variable type;
 * weak type check: you can combine different type in expressions.
 
-== Variable declaration ==
-To enforce variable name declaration (not type), add on top on file <code> "use strict"; </code>. It will prevent you to implicitly create global, hidden in closures. Be aware that scrict mode change other behaviours, eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
+
 
 === Conversion rules ===
 [https://github.com/GradedJestRisk/lexicon/wiki/Typing#Compare See reason here]
