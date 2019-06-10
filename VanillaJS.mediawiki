@@ -135,14 +135,52 @@ Functions are not invoked here.
 
 == IIFE ==
 They are invoked '''when defined'''. <br/>
-As such, their syntax is <code> ( defintion ) (argumentValue) </code> 
+As such, their syntax is <code> ( definition ) (argumentValue) </code> 
 <br/>
-They can be
-* anonymous
+They can be:
 * named
+* anonymous (arrow or regular)
 <br/>
+
 [ https://medium.com/@vvkchandra/essential-javascript-mastering-immediately-invoked-function-expressions-67791338ddc6  More on this]
-== shorter, shortest: IIFE as arrow functions ==
+
+== Arrow functions ==
+
+=== General ===
+Arrow function show <code> input => ouput </code>.<br/>
+The usual form being
+<pre>
+function increment(input) { 
+   const out put = input + 1;
+   return ouput 
+</pre>
+
+Its aims to add '''expresiveness''' for short function bodies. <br/>
+
+More symbols are required to handle:
+* additional paramerters;
+* statement instead of expressions.
+
+<br/>
+So forget using arrow functions if it ends up making your code more complex that not.
+<br/>
+
+<pre>
+const myFn = (x) => {
+  return x + 1;
+};
+// ===
+const myFn = (x) => x + 1;
+// ===
+const myFn = x => x + 1;
+// ===
+const myFn = x => (x + 1);
+</pre>
+
+The better choice is clearly <code> x => x + 1 </code> 
+They have their own scope rules, especially on ''this'' keywords to prevent side effects.  
+
+=== as IFEII  ===
 Functions are always invoked here ''()''
 {|
 ! parameter  !! body      !! syntax                                    !! sample
@@ -156,10 +194,6 @@ Functions are always invoked here ''()''
 | >1        || statement ||  <code> (firstParameter, secondParameter) => { (statements) } </code> 
 |-
 |}
-
-
-<pre>
-
 
 == General ==
 Function:
