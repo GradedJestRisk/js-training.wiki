@@ -23,57 +23,6 @@ List:
 * special types: function, object, String, Array
 * variables: local and global
 
-= Function =
-
-== General ==
-Function:
-* reuse code
-* named block with arguments
-* invoke with ()
-* pass variables as argument
-* return variables 
-
-== First-class ==
-Do with functions what you can do with primitive types
-* create it ?
-* pass it as an argument
-* return it 
-
-
-== Syntax ==
-
-Declare function:
-* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, <br/> eg <code> function assign (person, role){..} </code>
-* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, <br/> eg <code> assign: function (person, role){..} </code>
-
-= Typing =
-JavaScript is a
-* dynamic typing
-* weak type check
-
-=== Conversion rules ===
-[https://github.com/GradedJestRisk/lexicon/wiki/Typing#Compare See reason here]
-=== Equality ===
-[https://dorey.github.io/JavaScript-Equality-Table/ == or ==, this is the question ?]
-
-
-= Collections =
-Overview:
-* Array
-* Map
-* Set
-* String
-
-<pre>
-let string = 'this is a string';
-
-for (let char of string) {
-  console.log("Character :", char);
-}
-</pre>
-
-
-
 = Symbols =
 
 {|
@@ -111,5 +60,75 @@ name:joe, age:19
 function assign (person, role)
 var person = { name:joe, age:19 }
 </pre> 
+|-
+| anonymous functions    || <code> => </code>     || fat arrow/comma, hash rocket ||  <code> (x => x*x)(10) [evaluate to 100]  </code>  
 |}
+
+= Variables  =
+
+{|
+! keyword !! stands for !! scope !! mutability !!  sample
+|-         
+| empty  ||  global     || global ||  mutable  || <code> i = 8 ; </code> 
+|-         
+| var    ||  variable   || local  ||  mutable  ||  <code> var i;  </code>  
+|-         
+| let   ||  constant    || local  ||  mutable   || <code> let i;  </code>  
+|-         
+| const  ||  constant    || local  || immutable || <code> const i;  </code>  
+|}
+
+= Function =
+
+JavaScript has:
+* [https://github.com/GradedJestRisk/lexicon/wiki/Programming-language#firstclass first-class functions]
+* anonymous / lambda functions
+
+== General ==
+Function:
+* reuse code
+* named block with arguments
+* invoke with ()
+* pass variables as argument
+* return variables 
+
+
+
+
+== Syntax ==
+
+Declare function:
+* standalone: <code> function <FUNCTION_NAME> (<PARAMETERS>){(..)} </code>, <br/> eg <code> function assign (person, role){..} </code>
+* object: <code> <FUNCTION_NAME>: function(<PARAMETERS>){(..)} </code>, <br/> eg <code> assign: function (person, role){..} </code>
+
+= Typing =
+
+== Overview ==
+JavaScript is a:
+* dynamic typing: useless to declare a variable type;
+* weak type check: you can combine different type in expressions.
+
+== Variable declaration ==
+To enforce variable name declaration (not type), add on top on file <code> "use strict"; </code>. It will prevent you to implicitly create global, hidden in closures. Be aware that scrict mode change other behaviours, eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
+
+=== Conversion rules ===
+[https://github.com/GradedJestRisk/lexicon/wiki/Typing#Compare See reason here]
+=== Equality ===
+[https://dorey.github.io/JavaScript-Equality-Table/ == or ==, this is the question ?]
+
+
+= Collections =
+Overview:
+* Array
+* Map
+* Set
+* String
+
+<pre>
+let string = 'this is a string';
+
+for (let char of string) {
+  console.log("Character :", char);
+}
+</pre>
 
