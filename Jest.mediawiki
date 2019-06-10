@@ -53,7 +53,7 @@ You will get
 
 === try TDD ===
 
-If using vscode, add a new test 
+If using vscode with Jest extension, add a new test 
 
 <pre>
 test('adds 1 + A to be 1', () => {
@@ -61,7 +61,9 @@ test('adds 1 + A to be 1', () => {
 });
 </pre>
 
-It should fail, you should get a red dot on the left of the test's name
+It should fail, you should get a red dot on the left of the test's name. <br/>
+When you change the test/code to get a correct expectation, the test may remain red. <br/>
+Fire it forcefully by saving file (Ctrl+ S).
 
 = Write tests =
 
