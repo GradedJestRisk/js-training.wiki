@@ -7,9 +7,10 @@ Commands:
 * install package <code> npm install PACKAGE_NAME@VERSION </code>
 * get installed packages <code> npm list -g --depth=0 </code> 
 * reinstall project from package.json <code> npm install </code> (delete node_modules to check)
-* generate a version and execute it on a local server  <code> npm run start </code>
 * execute application tests <code> npm run test </code>
-* generate an optimized version for production <code> npm run build </code>
+* generate a version and execute it :
+** for dev, on a local server  <code> npm run start </code>
+** for production <code> npm run build </code>
 
 = Repository =
 OS:
