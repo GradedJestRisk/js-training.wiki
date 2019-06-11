@@ -56,7 +56,6 @@ var person = { name:joe, age:19 }
 |-
 | delimiter               || <code> , </code>      || comma             ||  
 <pre>
-name:joe, age:19
 function assign (person, role)
 var person = { name:joe, age:19 }
 </pre> 
