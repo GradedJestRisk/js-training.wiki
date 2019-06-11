@@ -4,6 +4,7 @@ List:
 * [https://jestjs.io/docs/en/getting-started User guide]
 * [https://marketplace.visualstudio.com/items?itemName=andys8.jest-snippets vscode snippets]
 
+
 = Install =
 Is it right to install jest globally ? Anyway, if using vscode, add jest extension.
 
@@ -111,5 +112,17 @@ test('throws on octopus', () => {
 });
 </pre>
 [https://jestjs.io/docs/en/expect.html#tothrowerror more here]
+
+== TDD in vscode ==
+Overview:
+* create suite with ''desc''
+* create test with ''test''
+* code your first failing test
+* make your first code pass then
+** stage (all) changes: Control Shift A
+** get focus on commit zone: Ctrl 0
+** enter commit comment and save: Ctrl S
+* refactor
+
 
 = Mocking =
