@@ -36,7 +36,7 @@ var name   = "joe";
 var person = { name:"joe", age:19 };
 </pre> 
 |-                   
-| property assigner        || <code> : </code>     || colon             || 
+| object definition (property value - function definition assigner)       || <code> : </code>     || colon             || 
 <pre>
 var person = { 
    name  : "joe",
