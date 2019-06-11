@@ -110,6 +110,11 @@ Introduce a variable:
 
 To sum up, ''except when you need a closure'', always declare your variable.
 
+= Object =
+Creation, 2 ways:
+* object literal: <pre> var person = { name:joe, age:19 }; </pre>
+* object constructor <pre> var person = new Person{ joe, 19 } ;</pre>
+
 = Function =
 
 JavaScript has:
@@ -142,13 +147,17 @@ Functions are not invoked here.
 |-         
 | <code>  function greet(name) {}; </code>     || definition  || definition || N times  !! global ?
 |-         
-| <code> = function greet (name) {}; </code>   ||  expression || named       ||  N times  ||  global ? 
+| <code> greetFunction =  function greet (name) {}; </code>   ||  expression || named       ||  N times  ||  global ? 
 |-         
-| <code> = function (name) {}; </code>         ||  expression || anonymous (standard)   ||  N times  ||  global ? 
+| <code> greetFunction = function (name) {}; </code>         ||  expression || anonymous (standard)   ||  N times  ||  global ? 
 |-         
-| <code> = (name) => {}; </code>               ||  expression || anonymous (arrow)      ||  N times  ||  global ? 
-|-         
+| <code>greetFunction = (name) => {}; </code>               ||  expression || anonymous (arrow)      ||  N times  ||  global ? 
+|-     
 |}
+
+You can assign a function expression to :
+* a variable with ''=''
+* an object property with '':''
 
 == IIFE ==
 They are invoked '''when defined'''. <br/>
