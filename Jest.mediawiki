@@ -128,6 +128,7 @@ Overview:
 * make your first code pass then
 * stage/commit with Control S
 * refactor
+* stage/commit with Control S
 
 You can also skip git automator and stage/commit with
 * stage (all) changes: Control Shift A
