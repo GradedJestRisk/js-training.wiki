@@ -297,7 +297,7 @@ for (let char of string) {
 
 == Arrays ==
 
-=== Overview ==
+=== Overview ===
 List:
 declare: <code> let myArray = [];</code>
 
@@ -306,7 +306,7 @@ declare: <code> let myArray = [];</code>
 {|
 ! method/property  !! Use                                        !! sample  
 |-         
-| length           || array size                                 || <code> let arraySize = anArray.length; 
+| length           || array size                                 || <code> let arraySize = anArray.length; </code>
 |-         
 | concat           || return an array with both array elements   || <code> let totalArray = beginningArray.concat(endArray);  </code>  
 |}
