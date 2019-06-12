@@ -295,3 +295,18 @@ for (let char of string) {
 }
 </pre>
 
+== Arrays ==
+
+=== Overview ==
+List:
+declare: <code> let myArray = [];</code>
+
+=== methods ===
+
+{|
+! method/property  !! Use                                        !! sample  
+|-         
+| length           || array size                                 || <code> let arraySize = anArray.length; 
+|-         
+| concat           || return an array with both array elements   || <code> let totalArray = beginningArray.concat(endArray);  </code>  
+|}
