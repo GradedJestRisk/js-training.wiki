@@ -114,15 +114,25 @@ test('throws on octopus', () => {
 [https://jestjs.io/docs/en/expect.html#tothrowerror more here]
 
 == TDD in vscode ==
+
+=== requires ===
+Extensions:
+* [https://github.com/andys8/vscode-jest-snippets       jest snippets]
+* [https://github.com/ivangabriele/vscode-git-automator git automator]
+
+=== baby steps ===
 Overview:
 * create suite with ''desc''
 * create test with ''test''
 * code your first failing test
 * make your first code pass then
-** stage (all) changes: Control Shift A
-** get focus on commit zone: Ctrl 0
-** enter commit comment and save: Ctrl S
+* stage/commit with Control S
 * refactor
+
+You can also skip git automator and stage/commit with
+* stage (all) changes: Control Shift A
+* get focus on commit zone: Ctrl 0
+* enter commit comment and save: Ctrl S
 
 
 = Mocking =
