@@ -126,7 +126,7 @@ Overview:
 * create test with ''test''
 * code your first failing test
 * make your first code pass 
-* (stuck in red light, discard all changes Shift Ctrl S)
+* (stuck in red light ? discard all changes Shift Ctrl S)
 * stage/commit with Control S
 * refactor
 * stage/commit with Control S
