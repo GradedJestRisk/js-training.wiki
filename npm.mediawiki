@@ -3,6 +3,7 @@
 = Overview =
 
 Commands:
+* node module name contentions: lower case and usually dash-separated eg. gilded-rose
 * look for a package <code> npm search DESCRIPTION </code>
 * install package <code> npm install PACKAGE_NAME@VERSION </code>
 * get installed packages <code> npm list -g --depth=0 </code> 
