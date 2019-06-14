@@ -293,6 +293,11 @@ let string = 'this is a string';
 for (let char of string) {
   console.log("Character :", char);
 }
+
+let string = 'this is a string';
+for (let char in string) {
+  console.log("Character :", char);
+}
 </pre>
 
 == Arrays ==
