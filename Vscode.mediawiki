@@ -18,7 +18,7 @@ Install!
 
 Go to :
 * tab: Control + Tab
-* element in line: Control  + <- -> 
+* element in line: Control  + <nowiki> <- -> </nowiki> 
 * definition (source): F12
 
 == Change line == 
