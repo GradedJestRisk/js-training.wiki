@@ -29,7 +29,9 @@ Overview:
 * delete current line: Control Shift K
 
 == Change name == 
-Rename all occurences of symbol (in all files) : F2
+List: rename all occurences of symbol 
+* in current file: Ctrl L
+* in all files : F2
 
 == Change Block== 
 List:
