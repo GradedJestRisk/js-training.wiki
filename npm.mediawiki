@@ -103,3 +103,6 @@ Commit
 | list installed   || ls
 |-
 |}
+
+= Lock version =
+<code> npm install --package-lock </code>
