@@ -55,6 +55,7 @@ ShowDog.prototype.constructor = ShowDog;
 // Prototype (properties and methods)
 ShowDog.prototype.league = "London";
 ShowDog.prototype.stack = function() { return 'stacking';}
+</pre>
 
 == Instance ==
 <pre>
