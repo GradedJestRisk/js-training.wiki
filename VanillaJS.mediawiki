@@ -320,6 +320,9 @@ declare: <code> let myArray = [];</code>
 == export ==
 file prototype.js
 <pre>
+const makeAgedBrie = function (agedBrieParams) {(..)};
+
+// Exports
 module.exports = {
     Item,
     Shop,
@@ -330,6 +333,7 @@ module.exports = {
 == import ==
 file prototype.test.js
 <pre>
+// Imports
 const {Shop, Item, makeAgedBrie} = require('./prototype');
 (..)
 const standardItem = new Item(standardItemParams) ;
