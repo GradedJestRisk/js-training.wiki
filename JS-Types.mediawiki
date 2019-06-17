@@ -10,7 +10,7 @@ More:
 
 = Constructor =
 
-== get ===
+== get ==
 Get it with ''dog.constructor.name''
 
 == set ==
