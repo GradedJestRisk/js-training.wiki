@@ -316,6 +316,9 @@ declare: <code> let myArray = [];</code>
 | concat           || return an array with both array elements   || <code> let totalArray = beginningArray.concat(endArray);  </code>  
 |}
 
+= Destructuring =
+[https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/ | code samples ]
+
 = Module =
 == export ==
 file prototype.js
