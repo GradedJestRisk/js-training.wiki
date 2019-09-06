@@ -73,9 +73,18 @@ For:
 * development only : <code> npm install --save-dev PACKAGE_NAME </code> or <code> npm i -D PACKAGE_NAME </code>
 
 == update ==
-List:
+npm update the module using outdated/update, following rules in package.json, but it will NEVER update to major version, unless you explictly instruct him to do so using ncu/ncu -u.
+
+=== minor ===
+Steps:
 * check for update <code> npm outdated </code>
 * update all packages <code> npm update  </code>
+
+=== major ===
+Steps:
+* check for update <code> npm-check-updates (ncu / winpty ncu.cmd for windows) </code>
+* update package.json <code>  npm-check-updates --upgrade (ncu -u) </code>
+* update module <code>  npm install </code>
 
 = VC integration =
 
