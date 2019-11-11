@@ -1,0 +1,3 @@
+If you get <code> Client does not support authentication protocol requested by server; consider upgrading MySQL client</code>:
+* workaround: activate mySQL native authentication 
+* [https://github.com/mysqljs/mysql/pull/1962 Definitive fix: PR here]
