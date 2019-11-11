@@ -1,0 +1,6 @@
+= direct =
+
+= ORM =
+
+== sequelize ==
+[https://www.codementor.io/mirko0/how-to-use-sequelize-with-node-and-express-i24l67cuz Tutorial here]
