@@ -3,5 +3,70 @@ List:
 * [https://swagger.io/docs/specification/using-ref/ on using $ref]
 
 = Samples =
+
 == JSON ==
+=== Pet ===
 [https://github.com/OAI/OpenAPI-Specification/blob/master/examples/v2.0/json/petstore-minimal.json v2]
+
+=== Hello, World ===
+
+==== application (app.js) ====
+<pre>
+var app = require('express')();
+
+app.get('/', function(req, res) {
+  res.json({message: 'Hello World!'});
+})
+
+app.listen(3000);
+</pre>
+
+==== description (api_description.json) ====
+
+<pre>
+{
+	"swagger": "2.0",
+	"info": {
+		"version": "1.0",
+		"title": "Example API",
+		"license": {
+			"name": "MIT"
+		}
+	},
+	"host": "www.example.com",
+	"basePath": "/",
+	"schemes": [
+		"http"
+	],
+	"paths": {
+		"/": {
+			"get": {
+				"produces": [
+					"application/json; charset=utf-8"
+				],
+				"responses": {
+					"200": {
+						"description": "",
+						"schema": {
+							"$ref": "#/definitions/response"
+						}
+					}
+				}
+			}
+		}
+	},
+	"definitions": {
+		"response" : {
+			"type": "object",
+			"properties": {
+				"message": {
+					"type": "string"
+				}
+			},
+			"required": [
+				"message"
+			]
+		}
+	}
+}
+</pre>
