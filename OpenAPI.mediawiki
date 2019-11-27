@@ -1,0 +1,7 @@
+= General  =
+List:
+* [https://swagger.io/docs/specification/using-ref/ on using $ref]
+
+= Samples =
+== JSON ==
+[https://github.com/OAI/OpenAPI-Specification/blob/master/examples/v2.0/json/petstore-minimal.json v2]
