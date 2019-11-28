@@ -1,3 +1,3 @@
 = Hello, world =
 Steps:
-* install it global in order to test it: <code> npm install -g dredd </code>
+* install it global [https://github.com/LucyBot-Inc/api-spec-converter/issues/132 unsafe] in order to test it: <code> sudo npm install -g dredd --unsafe-perm=true --allow-root </code>
