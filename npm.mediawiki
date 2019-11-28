@@ -116,3 +116,12 @@ Commit
 
 = Lock version =
 <code> npm install --package-lock </code>
+
+= Tasks =
+List:
+* test: <code> run test</code>
+* format: <code> run format</code>
+* DB: 
+** create form start: <code> run db:flush</code>
+** migrate until last: <code> run db:migrate</code>
+* : <code> </code>
