@@ -1,6 +1,7 @@
 = General  =
 List:
 * [https://swagger.io/docs/specification/using-ref/ on using $ref]
+* get APi URL on server.js
 
 = Samples =
 
