@@ -12,6 +12,7 @@ Commands:
 * generate a version and execute it :
 ** for dev, on a local server  <code> npm run start </code>
 ** for production <code> npm run build </code>
+* list all global modules <code> npm list -g --depth 0 </code>
 
 = Repository =
 OS:
