@@ -1,0 +1,2 @@
+[https://github.com/oncletom/nodebook Node (french)]
+[https://blog.logrocket.com/what-is-deno/ Check Deno to seeNode.js vulnerabilities ]
