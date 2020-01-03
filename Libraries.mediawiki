@@ -1,3 +1,4 @@
 List:
 * handle HTTP exception: [https://hapi.dev/family/boom/ boom.js]
 * handle separate config files: [https://github.com/motdotla/dotenv dot.env]
+* dependency injection: []
