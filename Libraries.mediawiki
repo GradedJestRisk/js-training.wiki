@@ -11,6 +11,8 @@ List:
 *** sinon
 ** assertion
 *** chai (+things, promise)
+** coverage
+*** [https://github.com/istanbuljs/nyc istanbul]
 * lint
 ** eslint
 * routing
