@@ -14,3 +14,16 @@ console.log("\"Hello, world ! \" says", people);
 </pre>
 
 Execute <code> node helloWorld.js </code>, uou'll get <code>"Hello, world ! " says node </code>
+
+= Folder structure =
+[https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project SO]
+List:
+* source in src
+* test:
+** unit in test
+** BDD in spec
+* resources in public
+** images
+** css
+** js for client-side, not compiled
+
