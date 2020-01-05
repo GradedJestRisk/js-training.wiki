@@ -26,6 +26,13 @@ List:
 = Lint =
 List:
 * install : <code> npm install eslint --save-dev </code>
-* update your <code> .eslintrc.json </code> file
+* setup rules <code>npx eslint --init </code>
+* check your rules <code> .eslintrc </code> file
+* run linter <code> npx run eslint <PATH_TO_SOURCE> </code> file
+* check automatic fix <code> npx run eslint <PATH_TO_SOURCE> --fix</code> file
+* add a task in package.json <code>"lint": "npx eslint ./src"</code>
+* run the task <code>npm run lint</code>
+
+To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
 * install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
