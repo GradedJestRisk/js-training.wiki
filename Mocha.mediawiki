@@ -1,7 +1,16 @@
 = First steps=
 
 == Install ==
-<code> npm install –g mocha </code>
+Install:
+* global <code> npm install –g mocha </code>
+* local <code> npm install --save-dev mocha </code>
+
+Update package.json 
+<pre>
+"scripts": {
+     "test": "mocha"
+}
+</pre>
 
 == Hello, world ==
 [https://gist.github.com/soheilhy/867f76feea7cab4f8a84 Simple start]
