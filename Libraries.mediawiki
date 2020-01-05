@@ -13,7 +13,8 @@ List:
 *** chai (+things, promise)
 * lint
 ** eslint
-
+* routing
+** [https://github.com/delvedor/find-my-way find my way]
 
 = Husky =
 <code> npm install husky --save-dev </code>
