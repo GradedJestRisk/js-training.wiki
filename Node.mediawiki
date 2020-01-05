@@ -1,7 +1,12 @@
 = Overview =
 Handful:
 * asynchronous, non/blocking IO implemented in a single threaded  
-*  [https://codeburst.io/how-node-js-single-thread-mechanism-work-understanding-event-loop-in-nodejs-230f7440b0ea "the main event loop is single-threaded but most of the I/O works run on separate threads"] 
+* [https://codeburst.io/how-node-js-single-thread-mechanism-work-understanding-event-loop-in-nodejs-230f7440b0ea "the main event loop is single-threaded but most of the I/O works run on separate threads"] 
+* [https://blog.logrocket.com/what-is-deno/ Check Deno to seeNode.js vulnerabilities ]
+
+
+Links
+* [https://github.com/oncletom/nodebook Node (french)]
 
 = Hello, world =
 
@@ -17,6 +22,7 @@ Execute <code> node helloWorld.js </code>, uou'll get <code>"Hello, world ! " sa
 
 = Folder structure =
 [https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project SO]
+
 List:
 * source in src
 * test:
