@@ -1,8 +1,0 @@
-= Shortcuts =
-List:
-* console: Control + Maj + i 
-* debugger:
-** resume: F8
-** step: F9
-** step over: F10
-** step out: Shift F11
