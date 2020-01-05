@@ -1,4 +1,17 @@
 List:
+* git hooks: 
+** [https://github.com/typicode/husky husky]
 * handle HTTP exception: [https://hapi.dev/family/boom/ boom.js]
 * handle separate config files: [https://github.com/motdotla/dotenv dot.env]
 * dependency injection: []
+* test
+** runner
+*** [https://mochajs.org/#installation mocha]
+** spy and mock
+*** sinon
+** assertion
+*** chai (+things, promise)
+
+
+= Husky =
+<code> npm install husky --save-dev </code>
