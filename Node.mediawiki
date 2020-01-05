@@ -10,12 +10,16 @@ Links
 * [https://github.com/oncletom/nodebook Node (french)]
 
 = Install =
+
 == using nvm ==
+Install node and node package manager (npm), allowing version switching
+
 List:
 * <code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash</code>
 * install latest: <code> nvm install node </code>
 * check latest: <code> nvm ls-remote </code>
 * activate: <code> nvm use node </code>
+* activate auto-completion <code>npm completion >> ~/.zshrc</code>
 
 = Hello, world =
 
