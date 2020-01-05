@@ -1,8 +1,0 @@
-Why:
-* using defined functions, if you are clean enough to instantiate the function before using it ?
-* JS use semicolon for property/method assignment, instead of usual equal sign  ?
-
-How to ?
-* force jest to run test in vs code 
-* show definition of open source library (jest) with F12 
-* generate missing function signature 
