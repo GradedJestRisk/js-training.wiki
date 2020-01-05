@@ -119,13 +119,24 @@ Commit
 <code> npm install --package-lock </code>
 
 = Tasks =
+
 List:
+* start: <code> run start</code>
 * test: <code> run test</code>
 * check code: <code> run lint </code>
 * fix code : <code> run format</code>
 * DB: 
 ** create form start: <code> run db:flush</code>
 ** migrate until last: <code> run db:migrate</code>
+
+= Starting point ==
+Default to server.js in project root folder.
+<pre>
+"scripts": {
+    "start": "node <PATH-TO-SCRIPT>"
+}
+</pre>
+
 
 
 * : <code> </code>
