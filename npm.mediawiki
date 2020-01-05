@@ -19,6 +19,7 @@ OS:
 * windows <code> C:\Windows\System32\node_modules\</code>
 
 = Start a project =
+[https://www.npmjs.com/package/module-best-practices Choose a name, kebab-case]
 
 == interactive ==
 run <code> npm init </code> and answers questions
