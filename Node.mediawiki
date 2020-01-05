@@ -1,3 +1,4 @@
+__TOC__
 = Overview =
 Handful:
 * asynchronous, non/blocking IO implemented in a single threaded  
@@ -9,7 +10,7 @@ Links
 * [https://github.com/oncletom/nodebook Node (french)]
 
 = Install =
-== using nvm= =
+== using nvm ==
 List:
 * <code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash</code>
 * install latest: <code> nvm install node </code>
