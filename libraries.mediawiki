@@ -1,6 +1,7 @@
 List:
 * git hooks: 
 ** [https://github.com/typicode/husky husky]
+** [https://github.com/okonet/lint-staged lint-staged]
 * handle HTTP exception: [https://hapi.dev/family/boom/ boom.js]
 * handle separate config files: [https://github.com/motdotla/dotenv dot.env]
 * dependency injection: [https://github.com/jeffijoe/awilix awilix]
@@ -21,7 +22,20 @@ List:
 ** watch for changes: [https://www.npmjs.com/package/nodemon nodemon]
 
 = Husky =
+Install
 <code> npm install husky --save-dev </code>
+
+Add hook on commit for test, add after scripts in package.json
+<pre>
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm test",
+      "pre-push": "npm test"
+    }
+  }
+</pre>
+
+Hook for test and lint: <code>"pre-commit": "npm test && npm run lint"</code>
 
 = Lint =
 List:
@@ -36,3 +50,14 @@ List:
 To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
 * install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
+
+= Lint-staged =
+Install
+<code>npm install --save-dev lint-staged</code>
+
+Add action, here linting: if test fail, file add to staging wil be blocked.
+<pre>
+  “lint-staged”: {
+    “*.js”: [“./node_modules/.bin/eslint — fix”, “git add”]
+  }
+</pre>
