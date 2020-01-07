@@ -2,5 +2,7 @@
 [https://devhints.io/chai Cheatsheet]
 
 = Extension =
-== Things ==
-[https://www.chaijs.com/plugins/chai-things/ Chai Things] adds support to Chai for assertions on array elements.
+Curated list:
+* [https://www.chaijs.com/plugins/chai-things/ things] adds support for assertions on array elements
+* [https://www.chaijs.com/plugins/chai-exclude/ exclude] exclude properties in comparison
+
