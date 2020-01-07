@@ -22,8 +22,16 @@ List:
 ** watch for changes: [https://www.npmjs.com/package/nodemon nodemon]
 
 = Husky =
-Install
+
+== install ==
 <code> npm install husky --save-dev </code>
+
+== test ==
+trigger without commiting
+<code> npm run precommit </code>
+
+== configure ==
+
 
 Add hook on commit for test, add after scripts in package.json
 <pre>
