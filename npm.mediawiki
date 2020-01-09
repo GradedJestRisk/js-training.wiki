@@ -83,14 +83,18 @@ Steps:
 * update all packages <code> npm update  </code>
 
 === major ===
+You need to update package.json 
+* do it manually
+* use convenience package <code> sudo npm install -g npm-check-updates </code>
+
 Steps:
-* check for update <code> npm-check-updates (ncu / winpty ncu.cmd for windows) </code>
+* check for update <code> npm-check-updates (ncu) </code>
 * update package.json <code>  npm-check-updates --upgrade (ncu -u) </code>
-* update module <code>  npm install </code>
+* update module <code> npm install </code>
 
 = VC integration =
 
-Exclude repository (node_moduke)
+Exclude repository (node_module)
 
 Commit
 * package.json
