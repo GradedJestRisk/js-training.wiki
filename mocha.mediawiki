@@ -1,3 +1,7 @@
+= General =
+List:
+* filter on test title <code> mocha --grep ^<NAME> </code>
+
 = First steps=
 
 == Install ==
