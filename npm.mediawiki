@@ -92,6 +92,9 @@ Steps:
 * update package.json <code>  npm-check-updates --upgrade (ncu -u) </code>
 * update module <code> npm install </code>
 
+=== npm itself ===
+<code>sudo npm install -g npm</code>
+
 = VC integration =
 
 Exclude repository (node_module)
@@ -133,7 +136,7 @@ List:
 ** create form start: <code> run db:flush</code>
 ** migrate until last: <code> run db:migrate</code>
 
-= Starting point ==
+= Starting point =
 Default to server.js in project root folder.
 <pre>
 "scripts": {
