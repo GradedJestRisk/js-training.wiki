@@ -14,6 +14,9 @@ List:
 *** chai (+things, promise)
 ** coverage
 *** [https://github.com/istanbuljs/nyc istanbul]
+** openAPI spec
+*** dredd
+*** [https://openapi.tools/#testing list]
 * lint
 ** eslint
 * routing
