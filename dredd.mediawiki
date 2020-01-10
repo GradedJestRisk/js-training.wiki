@@ -3,7 +3,9 @@
 = Install =
 Steps:
 * dev <code> npm install dredd --save-dev </code>
-* run <code> npx dredd </code>
+* check if properly installed <code> npx dredd --version</code>
+* configure <code> npx dredd init</code>
+* run <code> dredd </code>
 
 = Hello, world =
 Steps:
