@@ -1,5 +1,10 @@
 = General =
 
+= Install =
+Steps:
+* dev <code> npm install dredd --save-dev </code>
+* run <code> npx dredd </code>
+
 = Hello, world =
 Steps:
 * install it global [https://github.com/LucyBot-Inc/api-spec-converter/issues/132 unsafe] in order to test it: <code> sudo npm install -g dredd --unsafe-perm=true --allow-root </code>
