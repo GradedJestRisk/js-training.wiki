@@ -20,7 +20,27 @@ Update package.json
 [https://gist.github.com/soheilhy/867f76feea7cab4f8a84 Simple start]
 Using gitBash: <code> mocha --colors </code>
 
-= Templates =
-<pre>
+= Settings =
 
+They can be stored in a .mocharc.js file
+<pre>
+module.exports = {
+  color: true,
+  (..)
+}
+</pre>
+
+In order to not import dev libraries in each test, you can link to a file that would contains
+
+<pre>
+import chai from 'chai'
+import chaiAsPromised from 'chai-as-promised'
+import chaiExclude from 'chai-exclude'
+import chaiThings from 'chai-things'
+import sinonChai from 'sinon-chai'
+
+chai.use(chaiAsPromised)
+chai.use(chaiExclude)
+chai.use(chaiThings)
+chai.use(sinonChai)
 </pre>
