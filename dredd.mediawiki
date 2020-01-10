@@ -1,4 +1,5 @@
 = General =
+WARNING: dredd does not properly stops server after test,see issue [https://github.com/apiaryio/dredd/issues/793  here]
 
 = Install =
 Steps:
@@ -7,7 +8,7 @@ Steps:
 
 Manual
 * start server
-* run <code> dredd api-description.yml http://127.0.0.1:4000</code>
+* run <code> dredd api-description.yml http://127.0.0.1:4000 --details</code>
 
 Automatic
 * configure <code> npx dredd init</code>
