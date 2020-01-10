@@ -10,6 +10,7 @@ Commands:
 * reinstall project from package.json <code> npm install </code> (delete node_modules to check)
 * execute application tests <code> npm run test </code>
 * generate a version and execute it :
+** (start is usually a script <code> node <ENTRY-POINT>.jqs </code>
 ** for dev, on a local server  <code> npm run start </code> (shorthand: <code> npm start </code>)
 ** for production <code> npm run build </code>
 * list all global modules <code> npm list -g --depth 0 </code>
