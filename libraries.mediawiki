@@ -19,6 +19,8 @@ List:
 *** [https://openapi.tools/#testing list]
 * lint
 ** eslint
+* security
+** [eslint-security https://github.com/nodesecurity/eslint-plugin-security]
 * routing
 ** [https://github.com/delvedor/find-my-way find my way]
 * development
