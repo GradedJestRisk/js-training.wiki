@@ -49,6 +49,8 @@ Add hook on commit for test, add after scripts in package.json
 Hook for test and lint: <code>"pre-commit": "npm test && npm run lint"</code>
 
 = Lint =
+[https://eslint.org/docs/rules/no-unused-vars Rules here]
+
 List:
 * install : <code> npm install eslint --save-dev </code>
 * setup rules <code>npx eslint --init </code>
