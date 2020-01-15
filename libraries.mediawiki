@@ -74,7 +74,7 @@ To do:
 == mocha ==
 
 Add to .eslint.json ([https://stackoverflow.com/questions/30018271/javascript-standard-style-does-not-recognize-mocha SO]) 
-<pre>
+<pre>require('dotenv').config()
 "standard": {
   "env": [ "mocha" ]
 }
@@ -115,4 +115,5 @@ List:
 * install: <code> npm install dotenv </code>
 * create local file: <code>touch .env</code>
 * add a key : <code>API_PORT=3000</code>
+* import <code>require('dotenv').config()</code>
 * use it <code>const port = process.env.API_PORT </code>
