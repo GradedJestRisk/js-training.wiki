@@ -25,6 +25,8 @@ List:
 ** [https://github.com/delvedor/find-my-way find my way]
 * development
 ** watch for changes: [https://www.npmjs.com/package/nodemon nodemon]
+* environment
+** environment variable: [https://www.npmjs.com/package/dotenv dotenv]
 
 = Husky =
 
@@ -105,3 +107,12 @@ Add action, here linting: if test fail, file add to staging wil be blocked.
     “*.js”: [“./node_modules/.bin/eslint — fix”, “git add”]
   }
 </pre>
+
+= Environment =
+== dotenv ==
+[https://www.npmjs.com/package/dotenv npmjs]
+List:
+* install: <code> npm install dotenv </code>
+* create local file: <code>touch .env</code>
+* add a key : <code>API_PORT=3000</code>
+* use it <code>const port = process.env.API_PORT </code>
