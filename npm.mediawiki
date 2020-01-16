@@ -24,7 +24,7 @@ OS:
 [https://www.npmjs.com/package/module-best-practices Choose a name, kebab-case]
 
 == interactive ==
-run <code> npm init </code> and answers questions
+run <code> npm init </code> and answers questions, all licence values[https://spdx.org/licenses/  here]
 
 == all defaults  ==
 run <code> npm init --y </code>,that's all
