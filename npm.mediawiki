@@ -32,6 +32,7 @@ run <code> npm init --y </code>,that's all
 == from text file ==
 Steps
 * create your package.json following [https://flaviocopes.com/package-json/ all these rules]
+* validate it [http://package-json-validator.com/ here]
 * then run <code> npm init --yes </code>
 
 ==== keywords ====
