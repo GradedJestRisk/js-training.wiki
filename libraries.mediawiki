@@ -3,7 +3,9 @@ List:
 ** [https://github.com/typicode/husky husky]
 ** [https://github.com/okonet/lint-staged lint-staged]
 * handle HTTP exception: [https://hapi.dev/family/boom/ boom.js]
-* handle separate config files: [https://github.com/motdotla/dotenv dot.env]
+* handle separate config files: 
+** [https://github.com/motdotla/dotenv dot.env]
+** [https://github.com/mozilla/node-convict convict]
 * dependency injection: [https://github.com/jeffijoe/awilix awilix]
 * test
 ** runner
