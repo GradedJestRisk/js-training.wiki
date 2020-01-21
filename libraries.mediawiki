@@ -1,3 +1,4 @@
+_TOC_
 List:
 * git hooks: 
 ** [https://github.com/typicode/husky husky]
@@ -111,6 +112,9 @@ Add action, here linting: if test fail, file add to staging wil be blocked.
 </pre>
 
 = Environment =
+CI/CD platforms (eg. Heroku) set up some environment variables (eg. port).
+In local environment, based on configuration file, use default values.
+
 == dotenv ==
 [https://www.npmjs.com/package/dotenv npmjs]
 List:
@@ -119,3 +123,4 @@ List:
 * add a key : <code>API_PORT=3000</code>
 * import <code>require('dotenv').config()</code>
 * use it <code>const port = process.env.API_PORT </code>
+
