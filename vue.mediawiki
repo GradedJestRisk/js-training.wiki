@@ -1,3 +1,5 @@
 References:
+* [https://vuejs.org/v2/api/ API]
 * [https://vueschool.io/courses?filter=free-courses Tutorials]
-* [https://github.com/zfhui/fullstack-vue Fullstack vue]
+* [https://github.com/zfhui/fullstack-vue Fullstack.io book codebase]
+* [https://www.vuemastery.com/pdf/Vue-Essentials-Cheat-Sheet.pdf Vue cheatsheet]
