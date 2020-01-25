@@ -180,12 +180,13 @@ The usual form being
 function increment(input) { 
    const out put = input + 1;
    return ouput 
+}
 </pre>
 
 Its aims to add '''expresiveness''' for short function bodies. <br/>
 
 More symbols are required to handle:
-* additional paramerters;
+* additional parameters;
 * statement instead of expressions.
 
 <br/>
@@ -196,15 +197,16 @@ So forget using arrow functions if it ends up making your code more complex that
 const myFn = (x) => {
   return x + 1;
 };
-// ===
+
 const myFn = (x) => x + 1;
-// ===
-const myFn = x => x + 1;
-// ===
+
 const myFn = x => (x + 1);
+
+const myFn = x => x + 1;
 </pre>
 
-The better choice is clearly <code> x => x + 1 </code> 
+The better choice is the latter: <code> x => x + 1 </code> 
+
 They have their own scope rules, especially on ''this'' keywords to prevent side effects.  
 
 === as IFEII  ===
