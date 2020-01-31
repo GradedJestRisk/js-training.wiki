@@ -2,3 +2,7 @@
 List:
 * [https://github.com/mtharrison/hapi.js-in-action Manning Hapi.js in action (2017 - hapi13) code]
 * install <code>npm install @hapi/hapi</code>
+
+= Routes =
+
+= Handle =
