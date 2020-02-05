@@ -14,14 +14,19 @@ Links
 == using nvm ==
 Install node and node package manager (npm), allowing version switching
 
-List:
+Install:
 * <code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash</code>
+* activate auto-completion <code>npm completion >> ~/.zshrc</code>
+
+List:
 * install latest: <code> nvm install node </code>
 * check latest: <code> nvm ls-remote </code>
 * activate: <code> nvm use node </code>
-* activate auto-completion <code>npm completion >> ~/.zshrc</code>
+* check installed: <code> nvm ls </code>
 
-[https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/ also include npm]
+Include npm:
+* [https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/ details]
+* [https://nodejs.org/en/download/releases/ matching here]
 
 = Hello, world =
 
