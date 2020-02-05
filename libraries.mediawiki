@@ -21,7 +21,7 @@ List:
 *** dredd
 *** [https://openapi.tools/#testing list]
 ** mutation
-*** https://stryker-mutator.io/
+*** [https://stryker-mutator.io/ stryker]
 * lint
 ** eslint
 * security
