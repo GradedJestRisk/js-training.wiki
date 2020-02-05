@@ -20,6 +20,8 @@ List:
 ** openAPI spec
 *** dredd
 *** [https://openapi.tools/#testing list]
+** mutation
+*** https://stryker-mutator.io/
 * lint
 ** eslint
 * security
