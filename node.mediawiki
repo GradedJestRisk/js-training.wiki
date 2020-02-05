@@ -21,6 +21,8 @@ List:
 * activate: <code> nvm use node </code>
 * activate auto-completion <code>npm completion >> ~/.zshrc</code>
 
+[https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/ also include npm]
+
 = Hello, world =
 
 Create helloWorld.js
