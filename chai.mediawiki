@@ -3,13 +3,9 @@ List:
 * [https://devhints.io/chai Cheatsheet]
 * fail a test <code>expect.fail('Make test fail')</code>
 
-= Exception =
-List:
-* synchronous <code></code>
-* asynchronous: chai-as-promise 
-
-= Extension =
+= Extension (plugins) =
 Curated list:
 * [https://www.chaijs.com/plugins/chai-things/ things] adds support for assertions on array elements
 * [https://www.chaijs.com/plugins/chai-exclude/ exclude] exclude properties in comparison
+* [https://www.chaijs.com/plugins/chai-as-promised/ as-promised] asynchronous
 
