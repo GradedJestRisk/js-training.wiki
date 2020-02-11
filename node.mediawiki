@@ -12,16 +12,19 @@ Links
 = Install =
 
 == using nvm ==
-Install node and node package manager (npm), allowing version switching
+Node Version Manager (NVM) allow easy version switching for:
+* node;
+* node package manager (npm).
 
-Install:
+=== install nvm ===:
+Install for:
 * bash
 ** <code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash</code>
 ** activate auto-completion <code>npm completion >> ~/.zshrc</code>
 * zsh
 ** <code>https://github.com/lukechilds/zsh-nvm </code>
 
-
+=== install node/npm ===
 List:
 * install latest: <code> nvm install node </code>
 * check latest: <code> nvm ls-remote </code>
@@ -31,6 +34,32 @@ List:
 Include npm:
 * [https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/ details]
 * [https://nodejs.org/en/download/releases/ matching here]
+
+=== automatic switching ===
+Expect you to create a config file (.nvmrc) per repository, as nvm does not read "engine key" from package.json [https://github.com/nvm-sh/nvm/issues/651 as for now]
+
+==== enable switching  ====
+[https://github.com/nvm-sh/nvm#zsh Configure your terminal]
+
+==== describe required version (.nvmrc) ====
+Use the current version: <code> node -v > .nvmrc </code>
+
+Or create the .nvmrc file manually
+<pre>
+
+</pre>
+
+==== test ====
+Steps:
+* restart your terminal
+* list available versions and choose an old one: <code> nvm ls </code>
+* switch to this version: <code> nvm use <VERSION_NUMBER> </code>
+* enter the folder with .nvmrc file, you get the following message
+<pre>
+Found '.nvmrc' with version <13.8.0>
+Now using node v13.8.0 (npm v6.13.6)
+</pre>
+
 
 = Hello, world =
 
