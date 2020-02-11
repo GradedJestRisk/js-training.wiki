@@ -16,7 +16,7 @@ List:
 ** spy and mock
 *** sinon
 ** assertion
-*** chai (+things, promise)
+*** [https://github.com/GradedJestRisk/js-training/wiki/chai chai] ( plugings: things, promise)
 ** coverage
 *** [https://github.com/istanbuljs/nyc istanbul]
 ** openAPI spec
