@@ -12,7 +12,7 @@ List:
 * dependency injection: [https://github.com/jeffijoe/awilix awilix]
 * test
 ** runner
-*** [https://mochajs.org/#installation mocha]
+*** [https://github.com/GradedJestRisk/js-training/wiki/mocha mocha]
 ** spy and mock
 *** sinon
 ** assertion
@@ -77,32 +77,6 @@ List:
 To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
 * install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
-
-== mocha ==
-
-Add to .eslint.json ([https://stackoverflow.com/questions/30018271/javascript-standard-style-does-not-recognize-mocha SO]) 
-<pre>require('dotenv').config()
-"standard": {
-  "env": [ "mocha" ]
-}
-</pre>
-
-Add to .eslint.yml
-<pre>
-env:
-  (..)
-  mocha: true
-</pre>
-
-If using should instead of assert: temporary solution ([https://stackoverflow.com/questions/37558795/nice-way-to-get-rid-of-no-unused-expressions-linter-error-with-chai/37777342#37777342 SO]) 
-<pre>
-overrides:
-  - files:
-      - "*.test.js"
-      - "*.spec.js"
-    rules:
-      no-unused-expressions: 'off'
-</pre>
 
 = Lint-staged =
 Install
