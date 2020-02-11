@@ -17,6 +17,33 @@ A few links:
 * [https://gist.github.com/piratefsh/160d94a27aca200dcef8  what make JS special, to prepare for code interview]
 * [http://plnkr.co/ Try some JS online]
 
+= Timeline =
+
+Version:
+* (Head first JS: 2014 - does NOT include ECMA6)
+*  6: ES2015 (Harmony) - [ http://es6-features.org feature list]
+** add <code> let </code> to restrict variable scope to a code block (var declare a function-based scope)
+** add  class declarations <code> class Foo { ... } </code>
+** add modules 
+<pre> 
+//  lib/math.js
+export function sum (x, y) { return x + y }
+export var pi = 3.141593
+
+//  someApp.js
+import * as math from "lib/math"
+console.log("2π = " + math.sum(math.pi, math.pi))
+</pre>
+<code> import * as moduleName from "..."; export const Foo; </code>
+** add iterators and <code>  for/of </code>
+** add constant variable declaration <code> const  </code>
+** add new collection type:  maps, sets
+** destructuring assignment <code> var list = [ 1, 2, 3 ]; var [ a, , b ] = list; [ b, a ] = [ a, b ]; </code>
+** array find 
+<pre>
+[ 1, 3, 4, 2 ].find(x => x > 3) // 4
+[ 1, 3, 4, 2 ].findIndex(x => x > 3) // 2
+</pre>
 
 = Basic blocks =
 List:
