@@ -86,3 +86,7 @@ List:
 ** css
 ** js for client-side, not compiled
 
+= API =
+== http ==
+[https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/#method-url-and-headers all headers are made lowercase]
+
