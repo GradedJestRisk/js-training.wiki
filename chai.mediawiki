@@ -9,4 +9,5 @@ Curated list:
 * [https://www.chaijs.com/plugins/chai-things/ things] adds support for assertions on array elements
 * [https://www.chaijs.com/plugins/chai-exclude/ exclude] exclude properties in comparison
 * [https://www.chaijs.com/plugins/chai-as-promised/ as-promised] asynchronous
+* [https://www.chaijs.com/plugins/chai-http/ http]
 
