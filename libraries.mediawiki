@@ -16,7 +16,7 @@ List:
 ** spy and mock
 *** sinon
 ** assertion
-*** [https://github.com/GradedJestRisk/js-training/wiki/chai chai] ( plugings: things, promise)
+*** [https://github.com/GradedJestRisk/js-training/wiki/chai chai] ( plugings: things, promise, http)
 ** coverage
 *** [https://github.com/istanbuljs/nyc istanbul]
 ** openAPI spec
@@ -24,6 +24,8 @@ List:
 *** [https://openapi.tools/#testing list]
 ** mutation
 *** [https://stryker-mutator.io/ stryker]
+** http
+*** [https://github.com/visionmedia/supertest supertest]
 * lint
 ** eslint
 * security
