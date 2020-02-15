@@ -426,46 +426,66 @@ Beware of mutation of values in shared module, because [view-source:https://oncl
 
 = prototype =
 
-== ES5 (2009):   ==
-Prototype-based:
+== ES5 (2009): old-school ==
+Prototype-based [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain API]
+
+File is <code> rectangle.js</code>
+<pre>
+function Rectangle(width, height) {
+  this.height = width;
+  this.width = height;
+}
+
+Rectangle.prototype.area = function() {
+    return this.height * this.width;
+};
+</pre>
+
+File is <code> rectangle.test.js</code>
+<pre>
+const rectangle = new Rectangle(2, 4);
+console.log(rectangle.area()); // 8
+</pre>
+
 
 == ES6 (2015): class ==
 From [ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes API]
-<pre>
+
+<blockquote>
 JavaScript classes, introduced in ECMAScript 2015, are primarily syntactical sugar over JavaScript's existing prototype-based inheritance. The class syntax does NOT introduce a new object-oriented inheritance model to JavaScript
-</pre>
+</blockquote>
 
 === class ===
 Syntax
+
+File is <code> rectangle.js</code>
 <pre>
 class Rectangle {
   constructor(height, width) {
     this.height = height;
     this.width = width;
   }
-  // Getter
-  get area() {
-    return this.calcArea();
-  }
-  // Method
-  calcArea() {
+  area() {
     return this.height * this.width;
   }
 }
+</pre>
 
-const square = new Rectangle(10, 10);
-
-console.log(square.area); // 100
+File is <code> rectangle.test.js</code>
+<pre>
+const rectangle = new Rectangle(2, 4);
+console.log(rectangle.area()); // 8
 </pre>
 
 See also:
+* binding a function to the object to compute a value without executing it: <code> get </code> keyword
 * class-level
-** methods: inside class definition, using <code>static</code> keyword
-** properties: outside of class definition, <code>Rectangle.hasFourSide = true</code>
+** methods: inside class definition, using <code> static< /code> keyword
+** properties: outside of class definition, <code> Rectangle.hasFourSide = true </code>
 * invoking parent with <code> super </code> keyword
 * mix-in *: can be implemented a function, taking a superclass as input, outputting the subclass
 
-* Mixin : a class that contains methods for use by other classes without having to be the parent class of those other classes.
+Mixin : a class that contains methods for use by other classes without having to be the parent class of those other classes.
 
 === inheritance ===
 File <code> animal.js </code>
