@@ -350,12 +350,20 @@ declare: <code> let myArray = [];</code>
 [https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/ | code samples ]
 
 = Module =
+Each file is a module. As each module hide its content by default (encapsulation), you should explicitly defined which element should be exposed. This is done through module's <code> export </code> property.
+
 == export ==
-file prototype.js
+file is <code>prototype.js</ccode>
 <pre>
 const makeAgedBrie = function (agedBrieParams) {(..)};
 
 // Exports
+module.exports.Item = Item;
+module.exports.Shop = Shop;
+module.exports.makeAgedBrie = makeAgedBrie;
+
+OR (shorthand)
+
 module.exports = {
     Item,
     Shop,
@@ -364,7 +372,7 @@ module.exports = {
 </pre>
 
 == import ==
-file prototype.test.js
+file is <code> prototype.test.js </code>
 <pre>
 // Imports
 const {Shop, Item, makeAgedBrie} = require('./prototype');
