@@ -353,7 +353,6 @@ declare: <code> let myArray = [];</code>
 
 == ECMA (since 2017) ==
 
-
 === export ===
 file is <code>prototype.js</code>
 
@@ -424,3 +423,106 @@ const standardItem = new Item(standardItemParams) ;
 </pre>
 
 Beware of mutation of values in shared module, because [view-source:https://oncletom.io/node.js/chapter-04/#require caching] is involved
+
+= prototype =
+
+== ES5 (2009):   ==
+Prototype-based:
+
+== ES6 (2015): class ==
+From [ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes API]
+<pre>
+JavaScript classes, introduced in ECMAScript 2015, are primarily syntactical sugar over JavaScript's existing prototype-based inheritance. The class syntax does NOT introduce a new object-oriented inheritance model to JavaScript
+</pre>
+
+=== class ===
+Syntax
+<pre>
+class Rectangle {
+  constructor(height, width) {
+    this.height = height;
+    this.width = width;
+  }
+  // Getter
+  get area() {
+    return this.calcArea();
+  }
+  // Method
+  calcArea() {
+    return this.height * this.width;
+  }
+}
+
+const square = new Rectangle(10, 10);
+
+console.log(square.area); // 100
+</pre>
+
+See also:
+* class-level
+** methods: inside class definition, using <code>static</code> keyword
+** properties: outside of class definition, <code>Rectangle.hasFourSide = true</code>
+* invoking parent with <code> super </code> keyword
+* mix-in *: can be implemented a function, taking a superclass as input, outputting the subclass
+
+* Mixin : a class that contains methods for use by other classes without having to be the parent class of those other classes.
+
+=== inheritance ===
+File <code> animal.js </code>
+<pre>
+class Animal { 
+  constructor(name) {
+    this.name = name;
+  }
+  
+  speak() {
+    console.log(`${this.name} makes a noise.`);
+  }
+}
+</pre>
+
+File <code> dog.js </code>
+<pre>
+class Dog extends Animal {
+  constructor(name) {
+    super(name); // call the super class constructor and pass in the name parameter
+  }
+
+  speak() {
+    console.log(`${this.name} barks.`);
+  }
+}
+
+</pre>
+
+File <code> animal.test.js </code>
+<pre>
+let d = new Dog('Mitzie');
+d.speak(); // Mitzie barks.
+</pre>
+
+== Introducting scope (still not fully supported by FF) ==
+
+=== public ===
+<pre>
+class Rectangle {
+  height = 0;
+  width;
+  constructor(height, width) {    
+    this.height = height;
+    this.width = width;
+  }
+}
+</pre>
+
+=== private ===
+<pre>
+class Rectangle {
+  #height = 0;
+  #width;
+  constructor(height, width) {    
+    this.#height = height;
+    this.#width = width;
+  }
+}
+</pre>
