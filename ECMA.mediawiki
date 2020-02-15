@@ -4,7 +4,7 @@ Overview:
 * JavaScript
 * high-level, interpreted, curly-bracket syntax, dynamic typing
 * support event-driven, functional, and imperative (eg. object-oriented)
-* does not include any I/O (networking, storage, graphics facilities) => relies upon the host environment
+* does not include any I/O (networking, storage, graphics facExportsilities) => relies upon the host environment
 * scope
 ** initial:  client-side in web browsers (vanilla JS)
 ** later: 
@@ -350,9 +350,46 @@ declare: <code> let myArray = [];</code>
 [https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/ | code samples ]
 
 = Module =
+
+== ECMA (since 2017) ==
+
+
+=== export ===
+file is <code>prototype.js</code>
+
+<pre>
+const makeAgedBrie = function (agedBrieParams) {(..)};
+
+// export
+export Item;
+export Shop;
+export makeAgedBrie,
+
+OR
+export { Item, SHop, makeAgedBrie}
+</pre>
+
+You can rename or not using a name, see [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/exportt API]
+
+=== import ===
+file is <code> prototype.test.js </code>
+
+<pre>
+// import
+import {Shop, Item, makeAgedBrie} from "./prototype";
+OR
+import from "./prototype";
+
+// use
+const standardItem = new Item(standardItemParams) ;
+</pre>
+
+You can rename module and imports, see [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import API]
+
+== Node ==
 Each file is a module. As each module hide its content by default (encapsulation), you should explicitly defined which element should be exposed. This is done through module's <code> export </code> property.
 
-== export ==
+=== export ===
 file is <code>prototype.js</code>
 
 <pre>
@@ -363,6 +400,9 @@ module.exports.Item = Item;
 module.exports.Shop = Shop;
 module.exports.makeAgedBrie = makeAgedBrie;
 
+OR
+exports.Item = Item
+
 OR (shorthand)
 
 module.exports = {
@@ -372,7 +412,7 @@ module.exports = {
 }
 </pre>
 
-== import ==
+=== import ===
 file is <code> prototype.test.js </code>
 
 <pre>
@@ -382,3 +422,5 @@ const {Shop, Item, makeAgedBrie} = require('./prototype');
 // use
 const standardItem = new Item(standardItemParams) ;
 </pre>
+
+Beware of mutation of values in shared module, because [view-source:https://oncletom.io/node.js/chapter-04/#require caching] is involved
