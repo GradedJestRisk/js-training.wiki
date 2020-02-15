@@ -5,9 +5,13 @@ Handful:
 * [https://codeburst.io/how-node-js-single-thread-mechanism-work-understanding-event-loop-in-nodejs-230f7440b0ea "the main event loop is single-threaded but most of the I/O works run on separate threads"] 
 * [https://blog.logrocket.com/what-is-deno/ Check Deno to seeNode.js vulnerabilities ]
 
-
 Links
 * [https://github.com/oncletom/nodebook Node (french)]
+
+= Timeline =
+More [https://blog.risingstack.com/history-of-node-js/ here]
+List:
+* 2009: [https://www.youtube.com/watch?v=ztspvPYybIY Presentation by Ryan Dahl at JSConf ]
 
 = Install =
 
