@@ -353,11 +353,12 @@ declare: <code> let myArray = [];</code>
 Each file is a module. As each module hide its content by default (encapsulation), you should explicitly defined which element should be exposed. This is done through module's <code> export </code> property.
 
 == export ==
-file is <code>prototype.js</ccode>
+file is <code>prototype.js</code>
+
 <pre>
 const makeAgedBrie = function (agedBrieParams) {(..)};
 
-// Exports
+// export
 module.exports.Item = Item;
 module.exports.Shop = Shop;
 module.exports.makeAgedBrie = makeAgedBrie;
@@ -373,9 +374,11 @@ module.exports = {
 
 == import ==
 file is <code> prototype.test.js </code>
+
 <pre>
-// Imports
+// import
 const {Shop, Item, makeAgedBrie} = require('./prototype');
-(..)
+
+// use
 const standardItem = new Item(standardItemParams) ;
 </pre>
