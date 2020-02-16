@@ -443,6 +443,7 @@ Rectangle.prototype.area = function() {
 
 File is <code> rectangle.test.js</code>
 <pre>
+const Rectangle = require('./rectangle');
 const rectangle = new Rectangle(2, 4);
 console.log(rectangle.area()); // 8
 </pre>
@@ -473,6 +474,7 @@ class Rectangle {
 
 File is <code> rectangle.test.js</code>
 <pre>
+const Rectangle = require('./rectangle');
 const rectangle = new Rectangle(2, 4);
 console.log(rectangle.area()); // 8
 </pre>
