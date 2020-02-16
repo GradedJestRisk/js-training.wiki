@@ -1,1 +1,9 @@
+= General =
+Definition:
+* spies: offer information about function calls, without affecting their behavior
+* stubs: completely replace the function:
+** return a specific value
+** throw an exception
+* mocks: combining both spies and stubs
+
 [https://sinonjs.org/releases/latest/ API]
