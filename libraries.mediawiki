@@ -48,7 +48,6 @@ trigger without commiting
 
 == configure ==
 
-
 Add hook on commit for test, add after scripts in package.json
 <pre>
   "husky": {
@@ -117,3 +116,10 @@ List:
 == boom.js ==
 [https://hapi.dev/family/boom/api/?v=9.0.0#http-4xx-errors 4xx errors mapping]
 
+= test =
+== mutation ==
+=== stryker ===
+List:
+* no clean way to exclude console.log muation
+
+[https://github.com/stryker-mutator/stryker/blob/master/packages/core/README.md#configuration Config file]
