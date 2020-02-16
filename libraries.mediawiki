@@ -113,8 +113,7 @@ List:
 * use it <code>const port = process.env.API_PORT </code>
 
 = handle HTTP exception  = 
-== boom.js ==
-[https://hapi.dev/family/boom/api/?v=9.0.0#http-4xx-errors 4xx errors mapping]
+
 
 = test =
 == mutation ==
