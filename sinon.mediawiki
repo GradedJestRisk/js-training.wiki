@@ -7,3 +7,10 @@ Definition:
 * mocks: combining both spies and stubs
 
 [https://sinonjs.org/releases/latest/ API]
+
+= Spies =
+
+= Stubs =
+[https://sinonjs.org/releases/latest/stubs/ API:] Test stubs are functions (spies) with pre-programmed behavior.
+
+= Mocks =
