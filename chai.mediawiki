@@ -4,6 +4,22 @@ List:
 * [https://devhints.io/chai Cheatsheet]
 * fail a test <code>expect.fail('Make test fail')</code>
 
+[https://www.chaijs.com/guide/styles/ 3 styles]:
+* assert
+* BDD
+** expect
+** should
+
+Mind the require:
+* expect is a function
+* should is an object (should extends Object.prototype with a should() function )
+<pre>
+const chai = require('chai');
+
+const expect = chai.expect;
+const should = chai.should();
+</pre>
+
 = Extension (plugins) =
 Curated list:
 * [https://www.chaijs.com/plugins/chai-things/ things] adds support for assertions on array elements
