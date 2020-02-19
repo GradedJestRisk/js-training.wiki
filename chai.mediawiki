@@ -4,8 +4,8 @@ List:
 * [https://devhints.io/chai Cheatsheet]
 * fail a test <code>expect.fail('Make test fail')</code>
 
-[https://www.chaijs.com/guide/styles/ 3 styles]:
-* assert
+[https://www.chaijs.com/guide/styles/ 3 assertion styles]:
+* assert (node assertion [https://nodejs.org/api/assert.html API])
 * BDD
 ** expect
 ** should
