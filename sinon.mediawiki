@@ -14,4 +14,4 @@ Definition:
 [https://sinonjs.org/releases/latest/stubs/ API:] Test stubs are functions (spies) with pre-programmed behavior.
 
 = Mocks =
-[https://sinonjs.org/releases/latest/mocks/ API] Mocks are fake methods (like spies) with pre-programmed behavior (like stubs) as well as pre-programmed expectations.
+[https://sinonjs.org/releases/latest/mocks/ API] Mocks are fake methods (like spies) with pre-programmed behavior (like stubs) as well as pre-programmed expectations. A mock will fail your test if it is not used as expected.
