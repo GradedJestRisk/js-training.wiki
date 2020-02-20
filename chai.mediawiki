@@ -16,8 +16,13 @@ Mind the require:
 <pre>
 const chai = require('chai');
 
+// THIS
 const expect = chai.expect;
 const should = chai.should();
+
+// OR THAT
+const should = require('chai').should();
+const expect = require('chai').expect;
 </pre>
 
 = Extension (plugins) =
