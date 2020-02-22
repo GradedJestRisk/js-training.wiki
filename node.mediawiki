@@ -27,6 +27,7 @@ Install for:
 ** activate auto-completion <code>npm completion >> ~/.zshrc</code>
 * zsh
 ** <code>https://github.com/lukechilds/zsh-nvm </code>, section "As an Oh My ZSH! custom plugin"
+* upgrade: <code>nvm upgrade </code> 
 
 === install node/npm ===
 List:
