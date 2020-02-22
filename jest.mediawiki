@@ -45,7 +45,9 @@ test('adds 1 + 2 to equal 3', () => {
 
 === execute test ===
 Launch tests:
-* in command-line: <code> npm run test </code>
+* in command-line: 
+** all tests: <code> npm run test </code>
+** one test: <code> npx jest <FILE-PATH> </code>
 * if using vscode, click on Jest on btton bar
 
 You will get
