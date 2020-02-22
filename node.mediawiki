@@ -26,7 +26,7 @@ Install for:
 ** <code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash</code>
 ** activate auto-completion <code>npm completion >> ~/.zshrc</code>
 * zsh
-** <code>https://github.com/lukechilds/zsh-nvm </code>
+** <code>https://github.com/lukechilds/zsh-nvm </code>, section "As an Oh My ZSH! custom plugin"
 
 === install node/npm ===
 List:
