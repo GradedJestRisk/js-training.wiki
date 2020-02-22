@@ -20,7 +20,7 @@ Node Version Manager (NVM) allow easy version switching for:
 * node;
 * node package manager (npm).
 
-=== install nvm ===:
+=== install nvm ===
 Install for:
 * bash
 ** <code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash</code>
