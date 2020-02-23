@@ -21,3 +21,8 @@ The rule of thumb is: if you wouldn’t add an assertion for some specific call,
 
 = Fakes  =
 [https://sinonjs.org/releases/latest/fakes/ API] 
+
+= More =
+== Handling promises ==
+[https://github.com/substantial/sinon-stub-promise Sinon stub promise]
+[https://www.npmjs.com/package/sinon-as-promised Sinon as promise]
