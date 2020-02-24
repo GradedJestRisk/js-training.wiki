@@ -554,3 +554,6 @@ States:
 * pending: initial state, neither fulfilled nor rejected.
 * fulfilled: meaning that the operation completed successfully.
 * rejected: meaning that the operation failed.
+
+Friend:
+* await: to wait for a Promise. It can only be used inside an async function.
