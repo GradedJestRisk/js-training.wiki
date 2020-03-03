@@ -31,4 +31,5 @@ Curated list:
 * [https://www.chaijs.com/plugins/chai-exclude/ exclude] exclude properties in comparison
 * [https://www.chaijs.com/plugins/chai-as-promised/ as-promised] asynchronous
 * [https://www.chaijs.com/plugins/chai-http/ http]
+* [https://www.chaijs.com/plugins/sinon-chai/ sinon-chai] extends assertion for sinon (test double)
 
