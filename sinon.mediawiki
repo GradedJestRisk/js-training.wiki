@@ -9,6 +9,11 @@ Definition:
 
 [https://sinonjs.org/releases/latest/ API]
 
+= Assertions =
+2 ways:
+* use [https://sinonjs.org/releases/latest/assertions/ native] API
+* use sinon-chai plugin
+
 = Spies =
 
 = Stubs =
