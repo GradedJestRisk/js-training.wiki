@@ -12,7 +12,7 @@ List:
 * dependency injection: [https://github.com/jeffijoe/awilix awilix]
 * test
 ** general-purpose
-*** jasmine 
+*** jest 
 *** QUnit
 ** runner
 *** [https://github.com/GradedJestRisk/js-training/wiki/mocha mocha]
