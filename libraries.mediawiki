@@ -11,6 +11,9 @@ List:
 ** [https://github.com/mozilla/node-convict convict]
 * dependency injection: [https://github.com/jeffijoe/awilix awilix]
 * test
+** general-purpose
+*** jasmine 
+*** QUnit
 ** runner
 *** [https://github.com/GradedJestRisk/js-training/wiki/mocha mocha]
 ** spy and mock
