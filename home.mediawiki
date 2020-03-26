@@ -6,3 +6,5 @@ challegend you in the browser
 </poem>
 </blockquote>
 <u> Head First Java Script </u> (2014) [https://github.com/bethrobson/Head-First-JavaScript-Programming GitHub]
+
+[https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript What next ?]
