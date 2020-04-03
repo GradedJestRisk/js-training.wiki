@@ -32,4 +32,5 @@ Curated list:
 * [https://www.chaijs.com/plugins/chai-as-promised/ as-promised] asynchronous
 * [https://www.chaijs.com/plugins/chai-http/ http]
 * [https://www.chaijs.com/plugins/sinon-chai/ sinon-chai] extends assertion for sinon (test double)
+* [https://github.com/chaijs/chai-fs chai-fs] to test filesystem
 
