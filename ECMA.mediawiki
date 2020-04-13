@@ -16,6 +16,7 @@ A few links:
 * [https://raw.githubusercontent.com/coodict/javascript-in-one-pic/master/js%20in%20one%20pic.png In one picture]
 * [https://gist.github.com/piratefsh/160d94a27aca200dcef8  what make JS special, to prepare for code interview]
 * [http://plnkr.co/ Try some JS online]
+* [https://eloquentjavascript.net/ online book]
 
 = Timeline =
 
