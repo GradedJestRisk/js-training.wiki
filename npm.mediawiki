@@ -126,6 +126,34 @@ If it doesn't fit you need, you can:
 * disable it: <code>npm version --no-git-tag-version patch</code>
 * keep it, but set your own commit message: <code>npm version -m "Upgrade to version %s for so-and-so" </code>
 
+== Changelog ==
+Generate according to git commit history:
+
+Make a sandbox
+* cd /tmp
+* git init version-sandbox
+* cd version-sandbox
+* npm init --yes
+* git commit -am "Initial version" 
+* git commit --allow-empty -m "Fix bug 1" 
+* npm version patch
+* git commit --allow-empty -m "Fix bug 2" 
+* npm version patch
+* git commit --allow-empty -m "Add feature 1" 
+* npm version minor
+* git commit --allow-empty -m "Add breaking change 1" 
+* npm version major
+* git log
+
+Install conventional chnagelog:
+* npm install conventional-changelog
+* npm install conventional-changelog-cli
+
+Generate changelog:
+* from start: <code>npx conventional-changelog -p angular -i CHANGELOG.md -s -r 0</code>
+* last change only: <code>conventional-changelog -p angular -i CHANGELOG.md -s</code>
+
+
 = VC integration =
 
 Exclude repository (node_module)
