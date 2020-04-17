@@ -99,6 +99,33 @@ Steps:
 === npm itself ===
 <code>sudo npm install -g npm</code>
 
+= Manage the current module version =
+Version is stored in package.json
+<pre>
+{
+  "name": "vanilla-js",
+  "version": "1.0.2"
+}
+</pre>
+
+npm command is version, API [https://docs.npmjs.com/cli/version here]
+
+List:
+* get version:  <code>node -p -e "require('./package.json').version</code>
+* change version
+**version number should use [https://semver.org/ semver syntax]
+** change version 
+*** to supplied version number: <code>npm version <VERSION_NUMBER></code> using 1.2.0, 1.0.0 => 1.2.0
+*** using semver (major, minor, patch): <code>npm version <SEMVER_DELTA> </code> using patch, 1.0.0 => 1.0.1
+
+Note: as-is <code>npm version</code> doe the following under the hood
+* create a git tag
+* create a git commit with version number
+
+If it doesn't fit you need, you can:
+* disable it: <code>npm version --no-git-tag-version patch</code>
+* keep it, but set your own commit message: <code>npm version -m "Upgrade to version %s for so-and-so" </code>
+
 = VC integration =
 
 Exclude repository (node_module)
