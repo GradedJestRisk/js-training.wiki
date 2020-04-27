@@ -1,1 +1,26 @@
-[https://devhints.io/knex Cheatsheet]
+Links:
+* [https://devhints.io/knex Cheatsheet]
+* [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 setup]
+
+= Setup =
+<pre>
+npm install knex 
+
+knex init
+
+mkdir knex
+mkdir knex/migrations
+mkdir knex/seeds
+touch knex/knex.js
+
+const environment = process.env.ENVIRONMENT || 'development'
+const config = require('../knexfile.js')[environment];
+module.exports = require('knex')(config);
+</pre>
+
+= Migration =
+
+<pre>
+knex migrate:make <MIGRATION_NAME>
+knex migrate:latest
+</pre>
