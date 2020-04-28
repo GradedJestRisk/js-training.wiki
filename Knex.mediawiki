@@ -1,8 +1,9 @@
+= General =
 Links:
 * [https://devhints.io/knex Cheatsheet]
-* [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 setup]
 
 = Setup =
+From [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 here]
 <pre>
 npm install knex 
 
