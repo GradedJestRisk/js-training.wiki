@@ -20,7 +20,26 @@ module.exports = require('knex')(config);
 
 = Migration =
 
+== Create ==
+Execute <code> knex migrate:make <MIGRATION_NAME> </code>
+
+Then update corresponding file in knex/migrations
 <pre>
-knex migrate:make <MIGRATION_NAME>
+const tableName = 'recipe';
+exports.up = function(knex) {
+    return knex.schema.createTable(tableName, table => {
+        table.string('name')
+    });
+};
+
+exports.down = function(knex) {
+    return knex.schema.dropTable(tableName);
+};
+
+</pre>
+
+== Execute ==
+<pre>
+
 knex migrate:latest
 </pre>
