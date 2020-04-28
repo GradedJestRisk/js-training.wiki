@@ -43,3 +43,33 @@ exports.down = function(knex) {
 
 knex migrate:latest
 </pre>
+
+= Seed =
+
+== Create ==
+Execute <code> knex seed:make <SEED_NAME> </code>
+
+Then update corresponding file in knex/seed
+<pre>
+exports.seed = function(knex, Promise) {
+  return knex('recipe').del()
+  .then(function () {
+    // Inserts seed entries
+    return knex('recipe').insert([
+      {
+        name: 'chicken-sofrito'
+      },
+      {
+        name: 'saag-feta'
+      }
+    ]);
+  });
+};
+</pre>
+
+== Execute ==
+<pre>
+
+knex migrate:latest
+</pre>
+
