@@ -43,6 +43,9 @@ exports.down = function(knex) {
 
 If any error occurs, causing migration not to be applied, after fix, you may have to mark this migration as not having been executed, eg. <code> DELETE FROM knex_migrations </code>
 
+== Rollback==
+<code>npx knex migrate:rollback</code>
+
 = Seed =
 
 == Create ==
