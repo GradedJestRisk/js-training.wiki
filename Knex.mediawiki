@@ -6,7 +6,7 @@ Links:
 <pre>
 npm install knex 
 
-knex init
+npx knex init
 
 mkdir knex
 mkdir knex/migrations
@@ -21,7 +21,7 @@ module.exports = require('knex')(config);
 = Migration =
 
 == Create ==
-Execute <code> knex migrate:make <MIGRATION_NAME> </code>
+Execute <code> npx knex migrate:make <MIGRATION_NAME> </code>
 
 Then update corresponding file in knex/migrations
 <pre>
@@ -39,15 +39,14 @@ exports.down = function(knex) {
 </pre>
 
 == Execute ==
-<pre>
+<code> npx knex migrate:latest </code>
 
-knex migrate:latest
-</pre>
+If any error occurs, causing migration not to be applied, after fix, you may have to mark this migration as not having been executed, eg. <code> DELETE FROM knex_migrations </code>
 
 = Seed =
 
 == Create ==
-Execute <code> knex seed:make <SEED_NAME> </code>
+Execute <code> npx knex seed:make <SEED_NAME> </code>
 
 Then update corresponding file in knex/seed
 <pre>
@@ -68,8 +67,5 @@ exports.seed = function(knex, Promise) {
 </pre>
 
 == Execute ==
-<pre>
-
-knex migrate:latest
-</pre>
+<code> npx knex seed:run </pre>
 
