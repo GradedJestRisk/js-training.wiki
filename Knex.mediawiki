@@ -41,6 +41,7 @@ exports.down = function(knex) {
 </pre>
 
 == Execute ==
+You can run the migration as many times as you like, it'll run it once (it checks knex_migrations beforehand)
 <code> npx knex migrate:latest </code>
 
 If any error occurs, causing migration not to be applied, after fix, you may have to mark this migration as not having been executed, eg. <code> DELETE FROM knex_migrations </code>
@@ -72,5 +73,6 @@ exports.seed = function(knex, Promise) {
 </pre>
 
 == Execute ==
-<code> npx knex seed:run </pre>
+You can run the seed as many times as you like, it'll replace the data
+<code> npx knex seed:run </code>
 
