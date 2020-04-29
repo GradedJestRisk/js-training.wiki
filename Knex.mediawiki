@@ -20,6 +20,7 @@ module.exports = require('knex')(config);
 </pre>
 
 = Migration =
+To fine-tune migration, consider adding  [https://github.com/sheerun/knex-migrate knex-migrate]
 
 == Create ==
 Execute <code> npx knex migrate:make <MIGRATION_NAME> </code>
