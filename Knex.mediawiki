@@ -3,17 +3,45 @@ Links:
 * [https://devhints.io/knex Cheatsheet]
 
 = Setup =
-From [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 here]
+From [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 here]:
+* install dependency: <code> npm install knex </code>
+* create directories
 <pre>
-npm install knex 
-
-npx knex init
-
 mkdir knex
 mkdir knex/migrations
 mkdir knex/seeds
-touch knex/knex.js
+</pre> 
+* create configuration file: <code> npx knex init</code>
+* update it <code> vi knexfile.js </code> it to use directories and db connections 
+<pre>
+module.exports = {
 
+  development: {
+    client: 'postgresql',
+    connection: {
+      database: <DATABASE_NAME>
+      port:     <DATABASE_PORT>
+      user:     <DATABASE_USER_NAME>
+      password: <DATABASE_USER_PASSSORD>
+    },
+    pool: {
+      min: 2,
+      max: 10
+    },
+    migrations: {
+      tableName: 'knex_migrations',
+      directory: './knex/migrations',
+    },
+    seeds: {
+      directory: './knex/seeds',
+    },
+  }
+
+};
+</pre>
+* note: you shouldn't store such credentials in source code, except for training purpose, see [https://12factor.net/config 12-factor app]
+* make bootstrap <code> touch knex/knex.js </code>
+<pre>
 const environment = process.env.ENVIRONMENT || 'development'
 const config = require('../knexfile.js')[environment];
 module.exports = require('knex')(config);
