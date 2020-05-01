@@ -109,3 +109,42 @@ if (require.main === module) {
    mainFunction('world');
 }
 </pre>
+
+= module =
+Each file is a module. As each module hide its content by default (encapsulation), you should explicitly defined which element should be exposed. This is done through module's <code> export </code> property.
+
+== export ==
+file is <code>prototype.js</code>
+
+<pre>
+const makeAgedBrie = function (agedBrieParams) {(..)};
+
+// export
+module.exports.Item = Item;
+module.exports.Shop = Shop;
+module.exports.makeAgedBrie = makeAgedBrie;
+
+OR
+exports.Item = Item
+
+OR (shorthand)
+
+module.exports = {
+    Item,
+    Shop,
+    makeAgedBrie
+}
+</pre>
+
+== import ==
+file is <code> prototype.test.js </code>
+
+<pre>
+// import
+const {Shop, Item, makeAgedBrie} = require('./prototype');
+
+// use
+const standardItem = new Item(standardItemParams) ;
+</pre>
+
+Beware of mutation of values in shared module, because [view-source:https://oncletom.io/node.js/chapter-04/#require caching] is involved
