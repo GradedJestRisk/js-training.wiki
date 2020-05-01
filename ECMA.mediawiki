@@ -558,3 +558,16 @@ States:
 
 Friend:
 * await: to wait for a Promise. It can only be used inside an async function.
+
+= console =
+A list:
+* list all object properties: <code>console.dir</code> 
+* list all collection members: <code>console.table</code> 
+* format:
+** indent: <code>console.group()</code> 
+** unindent: <code>console.groupEnd()</code> 
+* timer:
+** start: <code>console.time()</code> 
+** stop: <code>console.timeEnd()</code> 
+
+
