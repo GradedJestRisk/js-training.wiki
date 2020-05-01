@@ -92,6 +92,20 @@ List:
 ** js for client-side, not compiled
 
 = API =
+
 == http ==
 [https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/#method-url-and-headers all headers are made lowercase]
 
+= Entry-point =
+From [https://stackoverflow.com/questions/45136831/node-js-require-main-module here ]
+
+If a standalone script, if you want to have a single entry-point
+<pre>
+const mainFunction = function(people){
+   console.log('Hello, ' + people + ' !');
+}
+
+if (require.main === module) {
+   mainFunction('world');
+}
+</pre>
