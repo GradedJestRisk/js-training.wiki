@@ -146,11 +146,41 @@ Creation, 2 ways:
 
 = Function =
 
+==  Overview ==
 JavaScript has:
 * [https://github.com/GradedJestRisk/lexicon/wiki/Programming-language#firstclass first-class functions]
-* anonymous / lambda functions 
-* mode: invoyed later or immeditaley invoked (Immediately Invoked Function Expression, IIFE)
+** function as argument and variable
+** function that create function, aka lambda
+* naming:
+** named
+** anonymous 
+* invocation mode:
+** invoked later
+** immediately invoked (Immediately Invoked Function Expression, IIFE)
 
+Function should be seen as a broad concept, the following syntax-correct function:
+* take no argument;
+* does not return anything;
+* has no side-effect;
+* store no code
+* store some state.
+
+<pre>
+const myStrangeFunction = function(){
+   state : 'hidden_state';
+};
+const result = myStrangeFunction();
+</pre>
+
+A function is a regular JS object, but can be seen as, in addition, to:
+* has a string containing code
+* can be invoked
+* receive arguments and returns values.
+<pre>
+const body = "return Math.PI * radius * radius";
+var circle = new Function("radius", body);
+console.log(circle(1));
+</pre>
 
 == General ==
 
