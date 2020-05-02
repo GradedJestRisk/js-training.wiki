@@ -141,7 +141,14 @@ To sum up, ''except when you need a closure'', always declare your variable.
 
 = Object =
 Creation, 2 ways:
-* object literal: <pre> var person = { name:joe, age:19 }; </pre>
+* object literal: 
+** straightforward: <code> const person = { name: 'joe', age:19 }; </code>
+** step-by-step: 
+<pre> 
+const person = {};
+person.name =  'joe';
+person.age = 19;
+</pre>
 * object constructor <pre> var person = new Person{ joe, 19 } ;</pre>
 
 = Function =
