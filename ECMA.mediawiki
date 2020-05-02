@@ -421,6 +421,33 @@ See [https://github.com/GradedJestRisk/js-training/wiki/node#module node]
 
 = prototype =
 
+== overview ==
+
+An object can include:
+* behaviour, in function;
+* state, in primitive values.
+
+It's convenient to have both in OOP paradigm.
+
+If you create more than on object, you may want these objects to:
+* share behaviour (function)
+* not to share state.
+
+You can accomplish:
+* this
+* prevent object state corruption 
+with function only, [https://github.com/GradedJestRisk/js-training/blob/master/vanilla/src/object.test.js#L222 see here].
+
+However, if you want to store the behaviour (function) once, to save space in memory, you'll have to rely to  language-dedicated feature: 
+* the <code>new</code> operator
+* constructor functions.
+
+Constructor functions are functions that are used to construct new object:
+* specify behaviour
+* describing state.
+
+The <code>new</code> operator is used to create new instances based off a constructor function. Then, the constructor function that instantiated the object is called a prototype.
+
 == ES5 (2009): old-school ==
 Prototype-based [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain API]
 
