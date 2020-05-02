@@ -33,4 +33,5 @@ Curated list:
 * [https://www.chaijs.com/plugins/chai-http/ http]
 * [https://www.chaijs.com/plugins/sinon-chai/ sinon-chai] extends assertion for sinon (test double)
 * [https://github.com/chaijs/chai-fs chai-fs] to test filesystem
+* [https://www.chaijs.com/plugins/chai-string/ chai-string] to test string
 
