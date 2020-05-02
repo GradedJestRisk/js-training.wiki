@@ -428,7 +428,7 @@ See [https://github.com/GradedJestRisk/js-training/wiki/node#module node]
 
 = prototype =
 
-== ES5 (2009): old-school ==
+== ES5 (2009): prototype keyword  ==
 Prototype-based [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain API]
 
 File is <code> rectangle.js</code>
@@ -451,12 +451,7 @@ console.log(rectangle.area()); // 8
 </pre>
 
 
-== ES6 (2015): class ==
-From [ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes API]
-
-<blockquote>
-JavaScript classes, introduced in ECMAScript 2015, are primarily syntactical sugar over JavaScript's existing prototype-based inheritance. The class syntax does NOT introduce a new object-oriented inheritance model to JavaScript
-</blockquote>
+== ES6 (2015): class keyword==
 
 === class ===
 Syntax
