@@ -1,3 +1,4 @@
+= A note =
 Object oriented is considered here to imply:
 * objects
 * message passing
@@ -17,9 +18,11 @@ then
 
 [https://softwareengineering.stackexchange.com/questions/270646/does-object-orientation-require-the-concept-of-inheritance Source ]
 
-= gather state and behaviour : an object = 
+= Gather state and behaviour : an object = 
 
-= templating =
+= Polymorphism =
+
+= Templating =
 In JS, an object include:
 * behaviour, in function;
 * state, in primitive values.
