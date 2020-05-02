@@ -28,6 +28,8 @@ then
 = Polymorphism =
 
 = Templating =
+JS does not require such an abstract thing as a class: everything is an object !
+
 In JS, an object include:
 * behaviour, in function;
 * state, in primitive values.
