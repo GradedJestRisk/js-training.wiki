@@ -479,10 +479,10 @@ console.log(rectangle.area()); // 8
 See also:
 * binding a function to the object to compute a value without executing it: <code> get </code> keyword
 * class-level
-** methods: inside class definition, using <code> static< /code> keyword
+** methods: inside class definition, using <code> static </code> keyword
 ** properties: outside of class definition, <code> Rectangle.hasFourSide = true </code>
 * invoking parent with <code> super </code> keyword
-* mix-in *: can be implemented a function, taking a superclass as input, outputting the subclass
+* mix-in: can be implemented a function, taking a superclass as input, outputting the subclass
 
 Mixin : a class that contains methods for use by other classes without having to be the parent class of those other classes.
 
