@@ -388,6 +388,10 @@ declare: <code> let myArray = [];</code>
 
 = Module =
 
+JS module enable:
+* [https://en.wikipedia.org/wiki/Modular_design modularity]: subdivides a system into smaller parts, which can be independently created, modified or exchanged between different systems. 
+* restrict public interface (hide implementation details).
+
 == 2009 : Node module (aka CommonJS module) ==
 See [https://github.com/GradedJestRisk/js-training/wiki/node#module node]
 
