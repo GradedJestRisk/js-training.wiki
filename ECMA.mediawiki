@@ -94,7 +94,6 @@ var person = { name:joe, age:19 }
 
 = Variables  =
 
-
 == Variable declaration ==
 [https://tylermcginnis.com/var-let-const/ invaluable article here]
 
@@ -113,6 +112,12 @@ Uncaught ReferenceError: x is not defined
 </pre>
 
 Be aware that strict mode change other behaviours ! eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
+
+Two modes:
+* strict;
+* sloppy.
+
+Can strict [https://gist.github.com/david-mark/7a06527c5e9da908ae50a73b60ddb57f considered harmful ?]
 
 == scoping / mutability ==
 
