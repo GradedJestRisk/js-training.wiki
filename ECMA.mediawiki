@@ -392,6 +392,8 @@ JS module enable:
 * [https://en.wikipedia.org/wiki/Modular_design modularity]: subdivides a system into smaller parts, which can be independently created, modified or exchanged between different systems. 
 * restrict public interface (hide implementation details).
 
+Note you module can contain functions and values, not only classes. However, it's a good idea to put class in a module, usually one each, although you don't have to.
+
 == 2009 : Node module (aka CommonJS module) ==
 See [https://github.com/GradedJestRisk/js-training/wiki/node#module node]
 
