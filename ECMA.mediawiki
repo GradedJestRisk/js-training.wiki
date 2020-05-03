@@ -103,7 +103,7 @@ Its value will be undefined (known as ''hoisting''). <br/>
 But JavaScript does not require that. <br/>
 
 === enforce ===
-To enforce variable name declaration (not type), add on top on file <code> "use strict"; </code>. <br/>
+
 It will prevent you to implicitly create global, hidden in closures.  <br/>
 <pre>
 "use strict";
@@ -111,13 +111,7 @@ x = 3.14;
 Uncaught ReferenceError: x is not defined
 </pre>
 
-Be aware that strict mode change other behaviours ! eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
-
-Two modes:
-* strict;
-* sloppy.
-
-Can strict [https://gist.github.com/david-mark/7a06527c5e9da908ae50a73b60ddb57f considered harmful ?]
+See [modes]
 
 == scoping / mutability ==
 
@@ -571,4 +565,20 @@ A list:
 ** start: <code>console.time()</code> 
 ** stop: <code>console.timeEnd()</code> 
 
+= modes =
 
+Two modes:
+* strict;
+* sloppy.
+
+Strict can be activated for a file, or only inside a function
+<pre> 
+"use strict"; 
+myFunction {
+   "use strict"; 
+}
+</pre>
+
+Be aware that strict mode change other behaviours ! eg. <code> this </code> keyword: full list [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode here]
+
+Can strict [https://gist.github.com/david-mark/7a06527c5e9da908ae50a73b60ddb57f considered harmful ?]
