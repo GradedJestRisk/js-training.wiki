@@ -111,7 +111,7 @@ x = 3.14;
 Uncaught ReferenceError: x is not defined
 </pre>
 
-See [https://github.com/GradedJestRisk/js-training/wiki/ECMA#modes modes]
+See [https://github.com/GradedJestRisk/js-training/wiki/ECMA#s modes]
 
 == scoping / mutability ==
 
@@ -388,7 +388,11 @@ declare: <code> let myArray = [];</code>
 
 = Module =
 
-== ECMA (2017) ==
+== 2009 : Node module (aka CommonJS module) ==
+See [https://github.com/GradedJestRisk/js-training/wiki/node#module node]
+
+== 2017 : ECMA module ==
+All module's mode is strict, see [https://github.com/GradedJestRisk/js-training/wiki/ECMA#modes modes]
 
 === export ===
 file is <code>prototype.js</code>
@@ -422,8 +426,6 @@ const standardItem = new Item(standardItemParams) ;
 
 You can rename module and imports, see [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import API]
 
-== Node (CommonJS - 2009) ==
-See [https://github.com/GradedJestRisk/js-training/wiki/node#module node]
 
 = prototype =
 
