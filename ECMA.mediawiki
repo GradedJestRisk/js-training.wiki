@@ -104,14 +104,14 @@ But JavaScript does not require that. <br/>
 
 === enforce ===
 
-It will prevent you to implicitly create global, hidden in closures.  <br/>
+It will prevent you to implicitly create global, hidden in closures.  
 <pre>
 "use strict";
 x = 3.14;  
 Uncaught ReferenceError: x is not defined
 </pre>
 
-See [modes]
+See [https://github.com/GradedJestRisk/js-training/wiki/ECMA#modes modes]
 
 == scoping / mutability ==
 
