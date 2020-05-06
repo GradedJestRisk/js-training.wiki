@@ -104,3 +104,10 @@ exports.seed = function(knex, Promise) {
 You can run the seed as many times as you like, it'll replace the data
 <code> npx knex seed:run </code>
 
+
+= Debug =
+List:
+* by a node script
+** see all: set DEBUG environment variable<code> DEBUG=knex:* npm start  </code>
+** see query in plain SQL : set DEBUG environment variable<code> DEBUG=knex:query npm start  </code>
+** see bindings (parameter values): set DEBUG environment variable<code> DEBUG=knex:bindings npm start  </code>
