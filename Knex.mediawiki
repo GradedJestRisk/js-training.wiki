@@ -114,6 +114,16 @@ You can run the seed as many times as you like, it'll replace the data
 = Query Builder =
 [http://knexjs.org/#Builder API]
 
+== raw SQL ==
+<pre>
+knex.raw(QUERY)
+</pre>
+
+== WITH ==
+<pre>
+knex.with('with_alias', knex.raw('select * from "books" where "author" = ?', 'Test')).select('*').from('with_alias')
+</pre>
+
 = Debug =
 List:
 * using knexfile.js: add <code>debug  = true </code>
