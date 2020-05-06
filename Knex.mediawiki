@@ -47,13 +47,18 @@ const environment = process.env.ENVIRONMENT || 'development'
 const config = require('../knexfile.js')[environment];
 module.exports = require('knex')(config);
 </pre>
-*test connexion:
+* test connexion:
+** create simple query
 <pre>
-knex.raw('select 1+1 as result').then(function () {
-    console.log('there is a valid connection in the pool');
+touch index.js
+
+const knex = require('./knex/knex.js');
+
+knex.raw('SELECT current_database() AS "databaseName"' ).then((status) => {
+    console.log('Successfully connected to ' + status.rows[0].databaseName);
 });
 </pre>
-
+** execute: <code> npm start </code> 
 
 = Migration =
 To fine-tune migration, consider adding  [https://github.com/sheerun/knex-migrate knex-migrate]
