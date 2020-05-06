@@ -104,6 +104,8 @@ exports.seed = function(knex, Promise) {
 You can run the seed as many times as you like, it'll replace the data
 <code> npx knex seed:run </code>
 
+= Query Builder =
+[http://knexjs.org/#Builder API]
 
 = Debug =
 List:
