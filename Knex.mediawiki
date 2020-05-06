@@ -117,7 +117,7 @@ development: {
   debug: true
 }
 </pre>
-* by a node script, using </code> DEBUG knex: <code> environment variable
-** see all:*  <code> DEBUG=knex:* npm start  </code>
+* by a node script, using <code> DEBUG knex: <code> environment variable </code>
+** see all: * <code> DEBUG=knex:* npm start  </code>
 ** see query in plain SQL : query <code> DEBUG=knex:query npm start  </code>
 ** see bindings (parameter values): bindings <code> DEBUG=knex:bindings npm start  </code>
