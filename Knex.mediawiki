@@ -4,6 +4,7 @@ Links:
 
 = Setup =
 From [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 here]:
+* install your db driver dependency: <code> npm install DATABASE_DRIVER_PACKAGE </code>
 * install dependency: <code> npm install knex </code>
 * create directories
 <pre>
