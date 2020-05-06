@@ -46,6 +46,13 @@ const environment = process.env.ENVIRONMENT || 'development'
 const config = require('../knexfile.js')[environment];
 module.exports = require('knex')(config);
 </pre>
+*test connexion:
+<pre>
+knex.raw('select 1+1 as result').then(function () {
+    console.log('there is a valid connection in the pool');
+});
+</pre>
+
 
 = Migration =
 To fine-tune migration, consider adding  [https://github.com/sheerun/knex-migrate knex-migrate]
