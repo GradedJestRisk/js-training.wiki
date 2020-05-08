@@ -151,4 +151,11 @@ const standardItem = new Item(standardItemParams) ;
 == caution == 
 List:
 * require is synchronous;
-* require use cache : when two module use same one, its state is shared [https://oncletom.io/node.js/chapter-04/#require see here] 
+* require use cache : when two module use same one, its state is shared [https://oncletom.io/node.js/chapter-04/#require see here] -
+
+Behave like a singleton if:
+* OS is case-sensitive
+* use npm 3 or higher
+* use same module & dependencies  version
+
+[https://medium.com/@lazlojuly/are-node-js-modules-singletons-764ae97519af Full here]
