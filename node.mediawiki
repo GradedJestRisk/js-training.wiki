@@ -159,3 +159,7 @@ Behave like a singleton if:
 * use same module & dependencies  version
 
 [https://medium.com/@lazlojuly/are-node-js-modules-singletons-764ae97519af Full here]
+
+= Network =
+List:
+* [https://flaviocopes.com/node-http-post/ http call]
