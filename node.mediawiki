@@ -163,3 +163,10 @@ Behave like a singleton if:
 = Network =
 List:
 * [https://flaviocopes.com/node-http-post/ http call]
+
+= Launch =
+To launch an async function, you'll need an async  IIFE
+<pre>
+const messageBus = require('./message-bus');
+( async() => {messageBus.sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();
+</pre>
