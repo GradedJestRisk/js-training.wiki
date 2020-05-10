@@ -1,6 +1,7 @@
 = General =
 List:
 * filter on test title <code> mocha --grep ^<NAME> </code>
+* [https://mochajs.org/#run-cycle-overview test lifecycle]
 
 = First steps=
 
