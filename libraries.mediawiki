@@ -120,7 +120,6 @@ List:
 
 = handle HTTP exception  = 
 
-
 = test =
 == mutation ==
 === stryker ===
@@ -128,3 +127,36 @@ List:
 * no clean way to exclude console.log mutation yet ([https://github.com/stryker-mutator/stryker/pull/1810 PR here])
 
 [https://github.com/stryker-mutator/stryker/blob/master/packages/core/README.md#configuration Config file]
+
+== mock http ==
+
+=== set response ===
+<pre>
+const nock = require('nock')
+
+const scope = nock('https://api.github.com')
+  .get('/repos/atom/atom/license')
+  .reply(200, {
+    license: {
+      key: 'mit',
+      name: 'MIT License',
+      spdx_id: 'MIT',
+      url: 'https://api.github.com/licenses/mit',
+      node_id: 'MDc6TGljZW5zZTEz'
+    }
+  })
+</pre>
+
+=== assert ===
+<pre>
+// arrange
+const GoogleAPICallNock = nock('http://google.com')
+  .get('/')
+  .reply(200);
+
+// act
+callAPI();
+
+// assert
+assert.strictEqual(GoogleAPICallNock.isDone() , true);
+</pre>
