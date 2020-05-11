@@ -2,6 +2,8 @@ __TOC__
 
 = Overview =
 List:
+* network:
+** make http calls: [ https://github.com/axios/axios axios]
 * git hooks: 
 ** [https://github.com/typicode/husky husky]
 ** [https://github.com/okonet/lint-staged lint-staged]
@@ -29,6 +31,7 @@ List:
 *** [https://stryker-mutator.io/ stryker]
 ** http
 *** [https://github.com/visionmedia/supertest supertest]
+*** mock http calls: [ https://github.com/nock/nock nock]
 * lint
 ** eslint
 * security
