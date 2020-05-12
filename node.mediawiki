@@ -172,4 +172,4 @@ const messageBus = require('./message-bus');
 </pre>
 
 One-liner:
-<code>( async() => {require('./message-bus');.sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();</code>
+<code>( async() => {require('./message-bus').sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();</code>
