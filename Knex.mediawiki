@@ -1,6 +1,7 @@
 = General =
 Links:
 * [https://devhints.io/knex Cheatsheet]
+* run raw query, one-liner, from REPL: <code>node -e "( async() => { await require('./knex/knex').raw('CALL removeUser(2)') })();"</code>
 
 = Setup =
 From [https://gist.github.com/NigelEarle/80150ff1c50031e59b872baf0e474977 here]:
