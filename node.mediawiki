@@ -165,8 +165,11 @@ List:
 * [https://flaviocopes.com/node-http-post/ http call]
 
 = Launch =
-To launch an async function, you'll need an async  IIFE
+To launch an async function on node REPL, you'll need an async IIFE
 <pre>
 const messageBus = require('./message-bus');
 ( async() => {messageBus.sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();
 </pre>
+
+One-liner:
+<code>( async() => {require('./message-bus');.sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();</code>
