@@ -42,6 +42,9 @@ List:
 ** watch for changes: [https://www.npmjs.com/package/nodemon nodemon]
 * environment
 ** environment variable: [https://www.npmjs.com/package/dotenv dotenv]
+* string
+** count: [https://www.npmjs.com/package/letter-count letter-count]: <code>node -e "console.dir(require('letter-count').countFromFile('./package.json'));" 
+>/code>
 
 = Husky =
 
