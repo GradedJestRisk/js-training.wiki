@@ -150,6 +150,8 @@ person.age = 19;
 </pre>
 * object constructor <pre> var person = new Person{ joe, 19 } ;</pre>
 
+[https://scotch.io/bar-talk/copying-objects-in-javascript#toc-the-naive-way-of-copying-objects Copy objects, see here]
+
 = Function =
 
 ==  Overview ==
