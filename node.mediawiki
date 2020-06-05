@@ -159,6 +159,15 @@ Behave like a singleton if:
 * use same module & dependencies  version
 
 [https://medium.com/@lazlojuly/are-node-js-modules-singletons-764ae97519af Full here]
+= Memory =
+Limit allocatable memory:
+* environment variable: <code>NODE_OPTIONS="--max-old-space-size=5000" node </code>
+* parameter: <code>node --max-heap-size=5000</code>
+
+To test, create many arrays:
+<pre>
+node --max-heap-size=5000 -e "let arrays = []; while (true){ arrays.push(new Array(1000000));}"
+</pre>
 
 = Network =
 Allow SLL connection with self-signed certificate
