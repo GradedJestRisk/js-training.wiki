@@ -1,4 +1,13 @@
 = General =
+Scope:
+* fluent DSL (query builder) in js for:
+** DDL
+** DML
+* database (schema) versioning 
+* dataset handling (aka "seeding")
+
+Now, consider the use-case of any query-builder is to plug it with an ORM (Bookshelf, Knex-ORM..) . Otherwise, for more convenience and safety than using directly node-postgres, use [ https://github.com/gajus/slonik slonik]. More on this [https://medium.com/@gajus/stop-using-knex-js-and-earn-30-bf410349856c here].
+
 Links:
 * [https://devhints.io/knex Cheatsheet]
 * run raw query, one-liner, from REPL: <code>node -e "( async() => { await require('./knex/knex').raw('CALL removeUser(2)') })();"</code>
