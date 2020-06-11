@@ -133,13 +133,6 @@ knex.with('with_alias', knex.raw('select * from "books" where "author" = ?', 'Te
 
 = Debug =
 List:
-* using environment variable: <code>DEBUG=knex.* npm start</code>, you'll get
-<pre>
-  knex:client acquired connection from pool: __knexUid1 +0ms
-  knex:query select "name", "serving" from "recipe" undefined +0ms
-  knex:bindings [] undefined +0ms
-  knex:client releasing connection to pool: __knexUid1 +5ms
-</pre>
 * using knexfile.js: add <code>debug  = true </code>
 <pre>
 development: {
@@ -149,8 +142,14 @@ development: {
 }
 </pre>
 * using a pre-execute hook: <code>knex.on('query', console.log)</pre>
-* by a node script, using <code> DEBUG knex: <code> environment variable </code>
-** all: * <code> DEBUG=knex:* npm start  </code>
-** query in plain SQL : query <code> DEBUG=knex:query npm start  </code>
-** bindings (parameter values): bindings <code> DEBUG=knex:bindings npm start  </code>
-** transaction: tx <code> DEBUG=knex:tx npm start  </code>
+* by a node script, using <code>DEBUG<code> environment variable:
+** all: <code> DEBUG=knex:* npm start  </code>, you'll get
+<pre>
+  knex:client acquired connection from pool: __knexUid1 +0ms
+  knex:query select "name", "serving" from "recipe" undefined +0ms
+  knex:bindings [] undefined +0ms
+  knex:client releasing connection to pool: __knexUid1 +5ms
+</pre>
+** only query in plain SQL : query <code> DEBUG=knex:query npm start  </code>
+** only bindings (parameter values): bindings <code> DEBUG=knex:bindings npm start  </code>
+** only transaction: tx <code> DEBUG=knex:tx npm start </code>
