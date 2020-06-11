@@ -133,6 +133,13 @@ knex.with('with_alias', knex.raw('select * from "books" where "author" = ?', 'Te
 
 = Debug =
 List:
+* using environment variable: <code>DEBUG=knex.* npm start</code>, you'll get
+<pre>
+  knex:client acquired connection from pool: __knexUid1 +0ms
+  knex:query select "name", "serving" from "recipe" undefined +0ms
+  knex:bindings [] undefined +0ms
+  knex:client releasing connection to pool: __knexUid1 +5ms
+</pre>
 * using knexfile.js: add <code>debug  = true </code>
 <pre>
 development: {
