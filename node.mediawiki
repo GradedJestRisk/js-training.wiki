@@ -185,3 +185,6 @@ const messageBus = require('./message-bus');
 
 One-liner:
 <code>( async() => {require('./message-bus').sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();</code>
+
+= Debug =
+<code>DEBUG=* node</code>
