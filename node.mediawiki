@@ -30,11 +30,19 @@ Install for:
 * upgrade: <code>nvm upgrade </code> 
 
 === install node/npm ===
-List:
+
+Latest:
+* check who is the latest:
+**  <code> nvm ls-remote | tail </code>
+** OR <code> nvm ls </code>
 * install latest: <code> nvm install node </code>
-* check latest: <code> nvm ls-remote </code>
 * activate: <code> nvm use node </code>
-* check installed: <code> nvm ls </code>
+* check installed (green arrow) : <code> nvm ls </code>
+
+Specific (eg. 14.4.0):
+* install latest: <code> nvm install 14.4.0 </code>
+* activate: <code> nvm use 14.4.0 </code>
+* check installed (green arrow) : <code> nvm ls </code>
 
 Include npm:
 * [https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/ details]
