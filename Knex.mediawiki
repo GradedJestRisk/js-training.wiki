@@ -151,7 +151,7 @@ development: {
 }
 </pre>
 * using a pre-execute hook: <code>knex.on('query', console.log)</code>
-* using an environment variable: <code>DEBUG<code>:
+* using an environment variable: <code>DEBUG</code>:
 ** get everything: <code> DEBUG=knex:* npm start  </code>, you'll get
 <pre>
   knex:client acquired connection from pool: __knexUid1 +0ms
