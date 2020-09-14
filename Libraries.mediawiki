@@ -101,7 +101,7 @@ Customize:
     indent: ["error", 2]
   },
 </pre>
-* use a style-guide, eg [https://github.com/standard/eslint-config-standard eslint standard]
+* use a style-guide, eg [https://standardjs.com/#why-should-i-use-javascript-standard-style JS standard]
 <pre>
   extends: [
     'standard'
