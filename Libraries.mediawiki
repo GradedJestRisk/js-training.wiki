@@ -34,6 +34,7 @@ List:
 *** mock http calls: [ https://github.com/nock/nock nock]
 * lint
 ** eslint
+** [https://standardjs.com/#why-should-i-use-javascript-standard-style JS Standard]
 * security
 ** [eslint-security https://github.com/nodesecurity/eslint-plugin-security]
 * routing
@@ -70,6 +71,7 @@ Add hook on commit for test, add after scripts in package.json
 Hook for test and lint: <code>"pre-commit": "npm test && npm run lint"</code>
 
 = Lint =
+
 == eslint ==
 [https://eslint.org/docs/rules/no-unused-vars Rules here]
 
@@ -91,6 +93,20 @@ echo 'const foo = 1' | npx eslint --stdin --parser-options=ecmaVersion:5
 > error  Parsing error: The keyword 'const' is reserved
 </pre>
 
+Customize:
+* defaults are [https://eslint.org/docs/rules/ here (checkmark)]
+* one rule: add existing rule configuration in configuration file <code></code>
+<pre>
+  rules: {
+    indent: ["error", 2]
+  },
+</pre>
+* use a style-guide, eg [https://github.com/standard/eslint-config-standard eslint standard]
+<pre>
+  extends: [
+    'standard'
+  ],
+</pre>
 To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
 * install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
