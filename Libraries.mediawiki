@@ -84,6 +84,12 @@ List:
 * add a task in package.json <code>"lint": "npx eslint ./src"</code>
 * run the task <code>npm run lint</code>
 * dry-run on a rule setting: <code>npx eslint --rule <RULE_SETTING> <FILE></code>, eg. <code>npx eslint --rule 'indent: ["error", 2]' foo.js</code>
+** parser default is ECMA5, you may need to change this <code>--parser-options=ecmaVersion:6 </code>
+** you can even dry-run stdin 
+<pre> 
+echo 'const foo = 1' | npx eslint --stdin --parser-options=ecmaVersion:5 
+> error  Parsing error: The keyword 'const' is reserved
+</pre>
 
 To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
