@@ -83,6 +83,7 @@ List:
 * check automatic fix <code> npx run eslint <PATH_TO_SOURCE> --fix</code> file
 * add a task in package.json <code>"lint": "npx eslint ./src"</code>
 * run the task <code>npm run lint</code>
+* dry-run on a rule setting: <code>npx eslint --rule <RULE_SETTING> <FILE></code>, eg. <code>npx eslint --rule 'indent: ["error", 2]' foo.js</code>
 
 To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
