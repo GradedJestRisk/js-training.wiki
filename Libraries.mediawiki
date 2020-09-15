@@ -107,6 +107,22 @@ Customize:
     'standard'
   ],
 </pre>
+* use a plugin for non-standard JS (eg, [https://www.npmjs.com/package/eslint-plugin-node Node] or frameworks, eg. [https://github.com/GradedJestRisk/ember-training/wiki/Lint Ember])
+* define as exception for a set of files
+<pre>
+  overrides: [
+    // node files
+    {
+      files: [
+        'bar.js',
+        'folder/*.js'
+      ],
+     //(as usual: env, extends, parserOptions..)
+    }
+  ]
+</pre>
+
+
 To do:
 * install ? : <code> npm install eslint-config-prettier --save-dev </code>
 * install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
