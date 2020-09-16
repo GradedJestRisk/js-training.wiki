@@ -32,9 +32,10 @@ List:
 ** http
 *** [https://github.com/visionmedia/supertest supertest]
 *** mock http calls: [ https://github.com/nock/nock nock]
-* lint
+* [https://github.com/GradedJestRisk/js-training/wiki/Lint lint]
 ** eslint
-** [https://standardjs.com/#why-should-i-use-javascript-standard-style JS Standard]
+** standard
+** lint-staged
 * security
 ** [eslint-security https://github.com/nodesecurity/eslint-plugin-security]
 * routing
@@ -70,73 +71,6 @@ Add hook on commit for test, add after scripts in package.json
 
 Hook for test and lint: <code>"pre-commit": "npm test && npm run lint"</code>
 
-= Lint =
-
-== eslint ==
-[https://eslint.org/docs/rules/no-unused-vars Rules here]
-
-List:
-* install : <code> npm install eslint --save-dev </code>
-* setup rules <code>npx eslint --init </code>
-* check your rules <code> .eslintrc </code> file
-* run linter
-** <code> npx run eslint <PATH_TO_SOURCE> </code> file
-** <code> ./node_modules/.bin/eslint <PATH_TO_SOURCE> </code> file
-* check automatic fix <code> npx run eslint <PATH_TO_SOURCE> --fix</code> file
-* add a task in package.json <code>"lint": "npx eslint ./src"</code>
-* run the task <code>npm run lint</code>
-* dry-run on a rule setting: <code>npx eslint --rule <RULE_SETTING> <FILE></code>, eg. <code>npx eslint --rule 'indent: ["error", 2]' foo.js</code>
-** parser default is ECMA5, you may need to change this <code>--parser-options=ecmaVersion:6 </code>
-** you can even dry-run stdin 
-<pre> 
-echo 'const foo = 1' | npx eslint --stdin --parser-options=ecmaVersion:5 
-> error  Parsing error: The keyword 'const' is reserved
-</pre>
-
-Customize:
-* defaults are [https://eslint.org/docs/rules/ here (checkmark)]
-* one rule: add existing rule configuration in configuration file <code></code>
-<pre>
-  rules: {
-    indent: ["error", 2]
-  },
-</pre>
-* use a style-guide, eg [https://standardjs.com/#why-should-i-use-javascript-standard-style JS standard]
-<pre>
-  extends: [
-    'standard'
-  ],
-</pre>
-* use a plugin for non-standard JS (eg, [https://www.npmjs.com/package/eslint-plugin-node Node] or frameworks, eg. [https://github.com/GradedJestRisk/ember-training/wiki/Lint Ember])
-* define as exception for a set of files
-<pre>
-  overrides: [
-    // node files
-    {
-      files: [
-        'bar.js',
-        'folder/*.js'
-      ],
-     //(as usual: env, extends, parserOptions..)
-    }
-  ]
-</pre>
-
-
-To do:
-* install ? : <code> npm install eslint-config-prettier --save-dev </code>
-* install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
-
-= Lint-staged =
-Install
-<code>npm install --save-dev lint-staged</code>
-
-Add action, here linting: if test fail, file add to staging wil be blocked.
-<pre>
-  “lint-staged”: {
-    “*.js”: [“./node_modules/.bin/eslint — fix”, “git add”]
-  }
-</pre>
 
 = Environment =
 CI/CD platforms (eg. Heroku) set up some environment variables (eg. port).
