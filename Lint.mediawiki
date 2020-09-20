@@ -37,6 +37,7 @@ Fix:
 * check automatic fix <code> npx run eslint <PATH_TO_SOURCE> --fix</code> file
 
 == Customize ==
+
 Level:
 * defaults are [https://eslint.org/docs/rules/ here (checkmark)]
 * one rule: add existing rule configuration in configuration file <code></code>
@@ -65,6 +66,17 @@ Level:
     }
   ]
 </pre>
+
+=== style guide ===
+
+Built-in:
+* eslint:recommended, active rules are those with a mark on the right [https://eslint.org/docs/rules/ here ], listed [ https://github.com/eslint/eslint/blob/master/conf/eslint-recommended.js there]
+* eslint:all
+
+Popular:
+* [https://github.com/airbnb/javascript AirBnB]
+* [https://google.github.io/styleguide/jsguide.html Google]
+* [https://standardjs.com/#why-should-i-use-javascript-standard-style Standard]
 
 == CLI ==
 
