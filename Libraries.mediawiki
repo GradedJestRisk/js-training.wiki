@@ -36,6 +36,8 @@ List:
 ** eslint
 ** standard
 ** lint-staged
+** prettier
+** editorconfig
 * security
 ** [eslint-security https://github.com/nodesecurity/eslint-plugin-security]
 * routing
