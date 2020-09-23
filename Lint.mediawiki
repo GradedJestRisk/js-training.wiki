@@ -1,3 +1,17 @@
+= General =
+Lint is static code checking:
+* formatting, eg indent (make code easier to read) - does not affect the AST
+* code-quality rules, eg no-unused-var (avoid bug introduction) - affect the AST
+
+When come against a rule violation, they can work in 2 mode :
+* alert: warn, keep code as-is.
+* fix
+
+Not in the scope, but tigthly coupled, is IDE-based prevention, such as proper formatting in the first place.
+Such an example is adding proper indentation when hitting <Tab>. 
+
+Have a look at [https://github.com/GradedJestRisk/tools/wiki/IntelliJ#editorconfig IDE configuration], such as editorconfig
+
 = standard = 
 [https://standardjs.com/#why-should-i-use-javascript-standard-style API]
 
@@ -5,17 +19,14 @@
 [https://eslint.org/docs/rules/no-unused-vars Rules here]
 
 == install ==
+
 Steps:
 * install module  <code> npm install eslint --save-dev </code>
 * setup rules <code>npx eslint --init </code>
 * check your rules <code> .eslintrc </code> file
-* add a task in package.json <code>"lint": "npx eslint ./src"</code>
-
-
-What's this ?
-* install ? : <code> npm install eslint-config-prettier --save-dev </code>
-* install ? : <code> npm install eslint-plugin-prettier --save-dev </code>
-
+* check detection single file <code> npx eslint <PATH_TO_SOURCE> </code> file 
+* check automatic fix on single file <code> npx eslint --fix <PATH_TO_FILE></code> file
+* add a task in package.json <code>"lint": "npx eslint <PATH_TO_SOURCE_FILES>"</code>
 
 == Run ==
 
@@ -32,9 +43,9 @@ echo 'const foo = 1' | npx eslint --stdin --parser-options=ecmaVersion:5
 > error  Parsing error: The keyword 'const' is reserved
 </pre>
 
-
-Fix:
-* check automatic fix <code> npx run eslint <PATH_TO_SOURCE> --fix</code> file
+Check rules checked for a single file: 
+* list all <code>npx eslint --print-config <PATH_TO_FILE> </code>
+* get specific rule <code>npx eslint --print-config <PATH_TO_FILE> | grep -C 3 <RULE_NAME></code>
 
 == Customize ==
 
@@ -93,3 +104,67 @@ Add action, here linting: if test fail, file add to staging wil be blocked.
     “*.js”: [“./node_modules/.bin/eslint — fix”, “git add”]
   }
 </pre>
+
+= prettier =
+
+== install ==
+
+Steps:
+* install module <code>npm install --save-dev prettier</code>
+* list files to be ignored in  <code> .prettierignore</code> - if using eslint, copy <code>cp .eslintignore  .prettierignore</code>   
+* do a dry-run: <code>npx prettier --check .</code>
+* setup a pre-commit hook <code></code>
+* notify IDE of prettier use <code>echo {}> .prettierrc.json</code>
+
+== use ==
+List:
+* do a dry-run: <code>npx prettier --check .</code>
+* actually format: <code>npx prettier --write .</code>
+* actually format single file: <code>npx prettier --write <FILE_PATH></code>
+
+== integrate with eslint ==
+To use common rule definitions, use 
+* [https://github.com/prettier/eslint-plugin-prettier eslint-plugin-prettier]
+* [https://github.com/prettier/eslint-config-prettier eslint-config-prettier]
+
+Steps:
+* install module <code>npm install --save-dev eslint-plugin-prettier</code>
+* update <code>.eslintrc.json</code> to include these settings 
+<pre>
+{
+  "plugins": ["prettier"],
+  "rules": {
+    "prettier/prettier": "error"
+  }
+}
+</pre>
+
+More steps to make rules compatible
+* install module <code>npm install --save-dev eslint-config-prettierr</code>
+* update <code>.eslintrc.json</code> to include these settings 
+<pre>
+{
+  'extends': [
+    (..)
+     // should be the last one
+    'prettier'
+  ]
+}
+</pre>
+
+Check:
+* do a dry-run: <code>npx prettier --check .</code>
+* if you get warn or errors, there are rules conflicting, otherwise, you're done  
+* list the conflicting rules : <code>npx eslint --print-config <PATH_ANY_FILE> | npx eslint-config-prettier-check</code>, should get
+<pre>
+The following rules are unnecessary or might conflict with Prettier:
+- indent
+</pre>
+* look for such a rule in <code>.eslintrc</code> and deactivate it, run again till you get <code> No rules that are unnecessary or conflict with Prettier were found. </code>
+* run prettier again <code>npx prettier --check .</code>
+* if you still have errors, check your config or open an issue
+
+
+
+== integrate with editorconfig ==
+Prettier can read <code>.editorconfig</code> file [https://prettier.io/docs/en/api.html here]
