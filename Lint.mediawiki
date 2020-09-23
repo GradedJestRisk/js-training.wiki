@@ -164,7 +164,9 @@ The following rules are unnecessary or might conflict with Prettier:
 * run prettier again <code>npx prettier --check .</code>
 * if you still have errors, check your config or open an issue
 
-
-
 == integrate with editorconfig ==
 Prettier can read <code>.editorconfig</code> file [https://prettier.io/docs/en/api.html here]
+
+
+== integrate with git ==
+|https://prettier.io/docs/en/install.html#git-hooks with husky]
