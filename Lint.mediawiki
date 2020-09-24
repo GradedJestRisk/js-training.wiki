@@ -122,6 +122,14 @@ List:
 * actually format single file: <code>npx prettier --write <FILE_PATH></code>
 
 == integrate with eslint ==
+To get the following:
+* eslint and prettierrc to use same formatting rule 
+** same output<code>npx prettier --check .</code> as <code>npx eslint .</code>
+** same output<code>npx prettier --write .</code> as <code>npx eslint --fix .</code>
+* avoid any conflicting rule
+* store rules in one place: <code>.prettierc</code> 
+
+
 To use common rule definitions, use 
 * [https://github.com/prettier/eslint-plugin-prettier eslint-plugin-prettier]
 * [https://github.com/prettier/eslint-config-prettier eslint-config-prettier]
@@ -140,7 +148,7 @@ Steps:
 
 More steps to make rules compatible
 * install module <code>npm install --save-dev eslint-config-prettierr</code>
-* update <code>.eslintrc.json</code> to include these settings 
+* update <code>.eslintrc</code> to include these settings 
 <pre>
 {
   'extends': [
@@ -162,6 +170,14 @@ The following rules are unnecessary or might conflict with Prettier:
 * look for such a rule in <code>.eslintrc</code> and deactivate it, run again till you get <code> No rules that are unnecessary or conflict with Prettier were found. </code>
 * run prettier again <code>npx prettier --check .</code>
 * if you still have errors, check your config or open an issue
+
+Now, if you want to add a custom formatting rule, do this in <code>.prettierc</code> instead of <code>.eslintrc</code> 
+<pre>
+{
+  "tabWidth": 4
+}
+</pre>
+
 
 == integrate with editorconfig ==
 Prettier can read <code>.editorconfig</code> file [https://prettier.io/docs/en/api.html here]
