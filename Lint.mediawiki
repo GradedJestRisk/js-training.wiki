@@ -202,3 +202,5 @@ Setup a pre-commit hook using:
 - [https://github.com/okonet/lint-staged lint-staged]
 
 [https://prettier.io/docs/en/precommit.html See here]
+
+If you use <code>git add --patch</code>, consider [https://prettier.io/docs/en/precommit.html#option-4-git-format-stagedhttpsgithubcomhallettjgit-format-staged git-format-staged option]
