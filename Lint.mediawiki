@@ -180,7 +180,7 @@ The following rules are unnecessary or might conflict with Prettier:
 * run prettier again <code>npx prettier --check <PATH_ANY_FILE> </code>
 * if you still have errors
 ** check your config
-** save all work in a commit, then run <code> npx prettier --write <PATH_ANY_FILE> <code>, check difference and rule in  <code>.prettierc</code>
+** save all work in a commit, then run <code> npx prettier --write <PATH_ANY_FILE> </code>, check difference and rule in  <code>.prettierc</code>
 ** open an issue
 
 Now, if you want to add a custom formatting rule, do this in <code>.prettierc</code> instead of <code>.eslintrc</code> 
@@ -196,4 +196,9 @@ Prettier can read <code>.editorconfig</code> file [https://prettier.io/docs/en/a
 
 
 == integrate with git ==
-Setup a pre-commit hook, eg. |https://prettier.io/docs/en/install.html#git-hooks with husky]
+
+Setup a pre-commit hook using:
+- [https://github.com/typicode/husky husky]
+- [https://github.com/okonet/lint-staged lint-staged]
+
+[https://prettier.io/docs/en/precommit.html See here]
