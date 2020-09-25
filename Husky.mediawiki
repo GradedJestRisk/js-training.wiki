@@ -1,3 +1,11 @@
+= General =
+Husky:
+* plugs on git hooks
+* is configured through package.json, which is easier to share than <code>.git/hooks/*</code> file
+* handle subdirectories in single repository (see [https://github.com/typicode/husky/issues/452 here])
+
+Note: there is no pre-staging hook (full list [ https://git-scm.com/docs/githooks here])
+
 = install =
 
 Steps:
@@ -29,8 +37,6 @@ husky > pre-commit hook failed (add --no-verify to bypass)
 
 
 = configure =
-Note: there is no pre-staging hook (full list [ https://git-scm.com/docs/githooks here])
-
 
 Add hook on commit for test, add after scripts in package.json
 <pre>
