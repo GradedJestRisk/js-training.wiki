@@ -204,3 +204,35 @@ Setup a pre-commit hook using:
 [https://prettier.io/docs/en/precommit.html See here]
 
 If you use <code>git add --patch</code>, consider [https://prettier.io/docs/en/precommit.html#option-4-git-format-stagedhttpsgithubcomhallettjgit-format-staged git-format-staged option]
+
+Check prettier:
+* build your file filter, eg to format all JS files in src directory <code>src/*.js</code>    
+* create a non-correctly formatted file matching this filter, stage it
+* run prettier dry-run <code>npx prettier --check <FILE_FILTER></code>
+* check you get the message <code>Code style issues found in the above file(s).</code>
+
+Install and check git-format-staged:
+* install git-format-staged <code>npm install --save-dev git-format-staged</code>
+* note: all ignored files in <code>.prettier.ignore</code> will be ignored
+* run <code>npx git-format-staged -f 'prettier --ignore-unknown --stdin --stdin-filepath "{}"' '<FILE_FILTER>'  </code>
+* check the staged file has been reformatted
+* remove file from staging and restore initial content
+
+Plug with husky:
+* install husky <code>npm install --save-dev husky</code>
+* add husky configuration in <code>package.json></code>
+<pre>
+  "devDependencies": {
+    (..)
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "git-format-staged -f 'prettier --ignore-unknown --stdin --stdin-filepath \"{}\"' '<FILE_FILTER>' "
+    }
+  }
+</pre>
+* add to staging
+* commit: <code>git commit -m "Commiting non-formatted code, to be formatted by git-format-staged"</code>
+* check result
+** if code has been commited with formatted content 
+** if you get the message <code>/git-format-staged: error: formatter exited with non-zero status</code>, run standalone command
