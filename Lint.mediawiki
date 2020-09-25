@@ -113,7 +113,7 @@ Steps:
 * install module <code>npm install --save-dev prettier</code>
 * list files to be ignored in  <code> .prettierignore</code> - if using eslint, copy <code>cp .eslintignore  .prettierignore</code>   
 * do a dry-run: <code>npx prettier --check .</code>
-* setup an empty configuration <code>.prettierrc.js</code> (will hint IDE to use prettier)
+* setup an empty configuration <code> touch .prettierrc.js</code> (will hint IDE to use prettier)
 <pre>
 module.exports = {
   singleQuote: true,
@@ -197,13 +197,23 @@ Prettier can read <code>.editorconfig</code> file [https://prettier.io/docs/en/a
 
 == integrate with git ==
 
-Setup a pre-commit hook using:
-- [https://github.com/typicode/husky husky]
-- [https://github.com/okonet/lint-staged lint-staged]
-
-[https://prettier.io/docs/en/precommit.html See here]
+This involve  a pre-commit hook using [https://github.com/typicode/husky husky].
 
 If you use <code>git add --patch</code>, consider [https://prettier.io/docs/en/precommit.html#option-4-git-format-stagedhttpsgithubcomhallettjgit-format-staged git-format-staged option]
+
+=== lint-staged ===
+
+[https://github.com/okonet/lint-staged Official doc]
+
+Steps:
+* install and configure husky and lint-staged through npx <code>npx mrm lint-staged</code>
+* stage and commit 
+* create and stage an improperly formatted file
+* commit it and check 
+** the commit succeeded
+** the commited file is properly formatted
+
+=== git-format-staged  ===
 
 Check prettier:
 * build your file filter, eg to format all JS files in src directory <code>src/*.js</code>    
