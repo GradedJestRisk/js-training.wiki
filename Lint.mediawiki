@@ -197,9 +197,16 @@ Prettier can read <code>.editorconfig</code> file [https://prettier.io/docs/en/a
 
 == integrate with git ==
 
-This involve  a pre-commit hook using [https://github.com/typicode/husky husky].
+This involves:
+* a pre-commit hook using [https://github.com/typicode/husky husky]
+* a module able to 
+** select code to be commited 
+** fix it 
+** staging it again 
 
-If you use <code>git add --patch</code>, consider [https://prettier.io/docs/en/precommit.html#option-4-git-format-stagedhttpsgithubcomhallettjgit-format-staged git-format-staged option]
+This is much more difficult than to prevent committing incorrect code (<code> eslint . </code> is all taht is required).
+
+If you use <code>git add --patch</code>, consider [https://github.com/GradedJestRisk/js-training/wiki/Lint#git-format-staged git-format-staged option] to get proper formatting without altering non-staged file.
 
 === lint-staged ===
 
