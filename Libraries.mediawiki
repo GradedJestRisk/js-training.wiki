@@ -50,28 +50,6 @@ List:
 ** count: [https://www.npmjs.com/package/letter-count letter-count]: <code>node -e "console.dir(require('letter-count').countFromFile('./package.json'));" 
 >/code>
 
-= Husky =
-
-== install ==
-<code> npm install husky --save-dev </code>
-
-== test ==
-trigger without commiting
-<code> npm run precommit </code>
-
-== configure ==
-
-Add hook on commit for test, add after scripts in package.json
-<pre>
-  "husky": {
-    "hooks": {
-      "pre-commit": "npm test",
-      "pre-push": "npm test"
-    }
-  }
-</pre>
-
-Hook for test and lint: <code>"pre-commit": "npm test && npm run lint"</code>
 
 
 = Environment =
