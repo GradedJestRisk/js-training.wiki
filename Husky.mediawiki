@@ -1,0 +1,45 @@
+= install =
+
+Steps:
+* create a git repository <code>git init</code>
+* install module:  <code> npm install husky --save-dev </code>
+* check it has output <code>husky > Setting up git hooks</code>
+** if not, look at <code>.git/hooks/pre-commit</code>, it should contain <code>. "$(dirname "$0")/husky.sh"</code>
+** if not, then run <code>HUSKY_DEBUG=1 npm install husky --save-dev</code> and look in husky issues</code>
+* setup a failing hook in <code>package.json</code>
+<pre>
+  "devDependencies": {
+    "husky": "^4.3.0",
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "echo \"this should fail\" && exit 1"
+    }
+  }
+</pre>
+* create an empty file <code>touch foo.bar</code>
+* add to staging <code>git add foo.bar</code>
+* try to commit <code>git commit --allow-empty</code>
+* it should fail with message 
+<pre>
+husky > pre-commit (node v10.15.3)
+this should fail
+husky > pre-commit hook failed (add --no-verify to bypass)
+</pre>
+
+
+= configure =
+Note: there is no pre-staging hook (full list [ https://git-scm.com/docs/githooks here])
+
+
+Add hook on commit for test, add after scripts in package.json
+<pre>
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm test",
+      "pre-push": "npm test"
+    }
+  }
+</pre>
+
+Hook for test and lint: <code>"pre-commit": "npm test && npm run lint"</code>
