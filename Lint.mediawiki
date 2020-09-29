@@ -87,7 +87,16 @@ Built-in:
 Popular:
 * [https://github.com/airbnb/javascript AirBnB]
 * [https://google.github.io/styleguide/jsguide.html Google]
-* [https://standardjs.com/#why-should-i-use-javascript-standard-style Standard]
+* [https://standardjs.com/#why-should-i-use-javascript-standard-style Standard], use [https://github.com/standard/eslint-config-standard this module]
+
+== define your own rules ==
+[https://eslint.org/docs/rules/no-restricted-imports Disallow specific import]
+<pre>
+"no-restricted-imports": ["error", {
+    "name": "import-foo",
+    "message": "Please use import-bar instead."
+}
+</pre>
 
 == CLI ==
 
