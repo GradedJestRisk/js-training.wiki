@@ -28,6 +28,13 @@ Steps:
 * check automatic fix on single file <code> npx eslint --fix <PATH_TO_FILE></code> file
 * add a task in package.json <code>"lint": "npx eslint <PATH_TO_SOURCE_FILES>"</code>
 
+== Configure several source type ==
+List:
+* choose module syntax (CommonJS or ECMA script) with <code>parser/sourceType</code> [https://eslint.org/docs/user-guide/configuring#specifying-parser-options API]
+* choose ECMA script version <code>parser/ecmaVersion</code> [https://eslint.org/docs/user-guide/configuring#specifying-parser-options API]
+* choose global environment variable with <code> env </code> [https://eslint.org/docs/user-guide/configuring#specifying-environments API]
+
+
 == Run ==
 
 Run:
@@ -81,7 +88,7 @@ Level:
 === style guide ===
 
 Built-in:
-* eslint:recommended, active rules are those with a mark on the right [https://eslint.org/docs/rules/ here ], listed [ https://github.com/eslint/eslint/blob/master/conf/eslint-recommended.js there]
+* eslint:recommended, active rules are those listed [ https://github.com/eslint/eslint/blob/master/conf/eslint-recommended.js here], also with a checkmark on the right [https://eslint.org/docs/rules/ there]
 * eslint:all
 
 Popular:
