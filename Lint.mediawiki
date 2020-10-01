@@ -97,12 +97,20 @@ Popular:
 * [https://standardjs.com/#why-should-i-use-javascript-standard-style Standard], use [https://github.com/standard/eslint-config-standard this module]
 
 == define your own rules ==
+
+=== Import ===
+
+[https://github.com/GradedJestRisk/js-training/blob/master/node/code-quality/lint/.eslintrc.js Sample here]
+
 [https://eslint.org/docs/rules/no-restricted-imports Disallow specific import]
 <pre>
 "no-restricted-imports": ["error", {
     "name": "import-foo",
     "message": "Please use import-bar instead."
 }
+
+There are [https://eslint.org/docs/rules/no-restricted-modules less options] for CommonJS module (require)
+
 </pre>
 
 == CLI ==
