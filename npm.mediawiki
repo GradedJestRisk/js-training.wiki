@@ -96,6 +96,11 @@ Steps:
 * update package.json <code>  npm-check-updates --upgrade (ncu -u) </code>
 * update module <code> npm install </code>
 
+=== single package ===
+List:
+* update to version: : <code>npm install --save-dev <PACKAGE_NAME>@<VERSION_NUMBER> </code>
+* update to latest (including breaking change): <code>npm install --save-dev <PACKAGE_NAME>@latest</code>
+
 === npm itself ===
 <code>sudo npm install -g npm</code>
 
