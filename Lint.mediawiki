@@ -31,6 +31,8 @@ Steps:
 == Configure several source type ==
 List:
 * choose module syntax (CommonJS or ECMA script) with <code>parser/sourceType</code> [https://eslint.org/docs/user-guide/configuring#specifying-parser-options API]
+** ECMAScript modules (<code>import (..) export</code>): <code>module</code>
+** CommonJs (<code>require (..) export</code>): <code>script</code>
 * choose ECMA script version <code>parser/ecmaVersion</code> [https://eslint.org/docs/user-guide/configuring#specifying-parser-options API]
 * choose global environment variable with <code> env </code> [https://eslint.org/docs/user-guide/configuring#specifying-environments API]
 
