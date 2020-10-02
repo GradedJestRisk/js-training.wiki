@@ -108,10 +108,13 @@ Popular:
     "name": "import-foo",
     "message": "Please use import-bar instead."
 }
-
-There are [https://eslint.org/docs/rules/no-restricted-modules less options] for CommonJS module (require)
-
 </pre>
+
+There are [https://eslint.org/docs/rules/no-restricted-modules less options] for CommonJS module (require) when restricting local module (eg. not package.json module but rather the code you're actually writing)
+- can restrict use on a particular file ( folder/file.js)
+- cannot restrict use of all files under a module ( /folder/**)
+- cannot restrict use of all files under a module but one ( /folder/** but /folder/file.js)
+ 
 
 == CLI ==
 
