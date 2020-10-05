@@ -417,13 +417,7 @@ OR
 export { Item, SHop, makeAgedBrie}
 </pre>
 
-
-You can:
-* rename (to avoid name clash) <code>import { export1 as alias1 } from "module-name";</code>
-* omit a name <code>import defaultExport from "module-name";</code>
-* execute code and discard the reference (side-effect only): <code>import '/modules/my-module.js';</code>
-
-see [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/exportt API]
+More in [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export API]
 
 === import ===
 file is <code> prototype.test.js </code>
@@ -440,6 +434,11 @@ const standardItem = new Item(standardItemParams) ;
 
 You can rename module and imports, see [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import API]
 
+
+You can:
+* rename (to avoid name clash) <code>import { export1 as alias1 } from "module-name";</code>
+* omit a name <code>import defaultExport from "module-name";</code>
+* execute code and discard the reference (side-effect only): <code>import '/modules/my-module.js';</code>
 
 = prototype =
 
