@@ -121,9 +121,9 @@ if (require.main === module) {
 = module =
 Each file is a module. As each module hide its content by default (encapsulation), you should explicitly defined which element should be exposed. This is done through module's <code> export </code> property.
 
-== export ==
+== export (module.exports) ==
 
-module.export is a hook on which you can add any properties:
+module.exports is a hook on which you can add any properties:
 * function (standard & class)
 * values (const / let)
 * object
@@ -144,7 +144,7 @@ module.exports = {
 }
 </pre>
 
-if using <code> exports </code> instead of <code> module.exports </code> , make sure you know [https://nodejs.org/docs/latest/api/modules.html#modules_exports_shortcut what you do]
+If using <code> exports </code> instead of <code> module.exports </code> , make sure you know [https://nodejs.org/docs/latest/api/modules.html#modules_exports_shortcut what you do]
 
 == import (require) ==
 <code> prototype.test.js </code>
@@ -157,22 +157,25 @@ const standardItem = new Item(standardItemParams) ;
 </pre>
 
 == caution == 
-List:
-* require is synchronous;
-* require use cache : when two module use same one, its state is shared [https://oncletom.io/node.js/chapter-04/#require see here] -
 
-Behave like a singleton if:
-* OS is case-sensitive
-* use npm 3 or higher
-* use same module & dependencies  version
+<code>require</code>:
+* is synchronous;
+* use cache : when two module use same one, its state is shared [https://oncletom.io/node.js/chapter-04/#require see here] 
 
-[https://medium.com/@lazlojuly/are-node-js-modules-singletons-764ae97519af Full here]
+Imported object behave like a singleton if:
+* OS is case-sensitive (eg. Linux)
+* use npm 3 or higher (since 2016)
+* use same module & dependencies version
+
+[https://medium.com/@lazlojuly/are-node-js-modules-singletons-764ae97519af All details here]
+
 = Memory =
-Limit allocatable memory:
+
+To mimit allocatable memory using a :
 * environment variable: <code>NODE_OPTIONS="--max-old-space-size=5000" node </code>
 * parameter: <code>node --max-heap-size=5000</code>
 
-To test, create many arrays:
+To test in one-liner, create many arrays:
 <pre>
 node --max-heap-size=5000 -e "let arrays = []; while (true){ arrays.push(new Array(1000000));}"
 </pre>
