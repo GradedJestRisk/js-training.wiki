@@ -119,6 +119,7 @@ if (require.main === module) {
 </pre>
 
 = module =
+
 Each file is a module. As each module hide its content by default (encapsulation), you should explicitly defined which element should be exposed. This is done through module's <code> export </code> property.
 
 == export (module.exports) ==
@@ -147,6 +148,9 @@ module.exports = {
 If using <code> exports </code> instead of <code> module.exports </code> , make sure you know [https://nodejs.org/docs/latest/api/modules.html#modules_exports_shortcut what you do]
 
 == import (require) ==
+
+Import is intended to expose another module interface into the current module, so you can call it.
+
 <code> prototype.test.js </code>
 <pre>
 // import
@@ -156,7 +160,7 @@ const {Item, makeAgedBrie} = require('./prototype');
 const standardItem = new Item(standardItemParams) ;
 </pre>
 
-== caution == 
+=== caution ===
 
 <code>require</code>:
 * is synchronous;
@@ -168,6 +172,14 @@ Imported object behave like a singleton if:
 * use same module & dependencies version
 
 [https://medium.com/@lazlojuly/are-node-js-modules-singletons-764ae97519af All details here]
+
+<code>require</code> also execute the code from the exported module. 
+
+Usually, the exported module does nothing by itself, but defining functions and exposing them in <code>module.exports</code>. However, the following is allowed:
+* the required module execute code (if not already imported in another module, because of cache)
+* the requiring module discard the returned reference 
+
+An example of starting an HTTP server [https://stackoverflow.com/questions/54078032/node-js-require-without-assignment here]
 
 = Memory =
 
