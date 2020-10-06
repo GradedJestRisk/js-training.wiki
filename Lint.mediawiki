@@ -131,6 +131,16 @@ Allowing only ISO8601 dates
 "NewExpression[callee.name=Date][arguments.length=1][arguments.0.type=Literal]:not([arguments.0.value=/^[12][0-9]{3}-(0[0-9]|1[0-2])-([0-2][0-9]|3[01])(T([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]Z)?$/])"
 </pre>
 
+Faulty code (1 node found in esquery)
+<pre>
+new Date('2020-01-01T15:00:34');
+</pre>
+
+Correct code (0 node found in esquery)
+<pre>
+new Date('2020-01-01T15:00:34Z')
+</pre>
+
 
 == CLI ==
 
