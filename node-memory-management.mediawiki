@@ -31,9 +31,9 @@ When a memory leak: RSS (total allocated memory, resident set size) keep rising
 
 [https://medium.com/@ashleydavis75/node-js-memory-limitations-30d3fe2664c0 Built-in limit: 1.5 Gb]
 
-To limit allocatable memory using a :
+To limit allocatable memory using [https://nodejs.org/api/cli.html#cli_max_old_space_size_size_in_megabytes --max-old-space-size]:
 * environment variable: <code>NODE_OPTIONS="--max-old-space-size=5000" node </code>
-* parameter: <code>node --max-heap-size=5000</code>
+* parameter: <code>node --max-old-space-size=5000</code>
 
 To test in one-liner, create many arrays:
 <pre>
@@ -42,10 +42,11 @@ node --max-heap-size=5000 -e "let arrays = []; while (true){ arrays.push(new Arr
 
 = Exhaust memory =
 
-List:
-* built-in limitatikn
-
 Exhaust exponentially using [https://github.com/Data-Wrangling-with-JavaScript/nodejs-memory-test/blob/master/index.js integer array]
+Steps:
+* exhaust until default (usually, 1,5Gb): <code>node exhaust.js</code>
+* exhaust until specified (here, 3 Gb) : <code>node --max-old-space-size=3000 exhaust.js/code>
+
 
 = GC strategies=
 [http://jayconrod.com/posts/55/a-tour-of-v8-garbage-collection Deep dive]
