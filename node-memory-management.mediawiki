@@ -1,0 +1,51 @@
+= General =
+
+Fromm [https://rollout.io/blog/understanding-garbage-collection-in-node-js/ rollout.io]
+<blockquote>
+Node.js applications are long-running processes. While this has lots of positive implications such as allowing database connections to be set up once and then reused for all requests, this may also cause problems. (..)
+V8 compiles JavaScript down to native code and executes it. During execution, it manages the allocation and freeing of memory as needed. This means that if we talk about memory management in Node.js we actually always talk about V8.
+</blockquote> 
+
+Node memory space (Resident Set - RS) are :
+* code: source code (ie. strings, see [https://en.wikipedia.org/wiki/Mmap mmap])
+* stack: "function call" stack (control flow), local variables + primitive value (integer, string, boolean)
+* heap: dynamic allocations (strings, arrays, objects, [ https://medium.com/@akaphenom/javascript-closures-and-the-call-stack-722ef2c3b5a8 closure stack frame] )
+** new (younger generation) - first instanciation - 1 to 8 Mb - fast to allocate, fast to GC (Scavenge)
+** old (older generation) - those whose survived 2 GC in ew - fast to allocate, slow to GC (Mark & sweep)
+
+To get memory usage: <code>process.memoryUsage() </code>
+* RS
+* heap 
+** used 
+** allocated (labelled "total")
+
+Without memory leak, with short Scavenge and long Mark&Sweep cycles
+[[https://dt-cdn.net/wp-content/uploads/2015/11/DK_32.png]]
+
+If a program allocates memory that is never freed, the heap will constantly grow until the usable memory is exhausted, causing the program to crash. This s called a memory leak.
+
+When a memory leak: RSS (total allocated memory, resident set size) keep rising
+[[https://dt-cdn.net/wp-content/uploads/2015/11/DK_7.png]]
+
+= Quota =
+
+[https://medium.com/@ashleydavis75/node-js-memory-limitations-30d3fe2664c0 Built-in limit: 1.5 Gb]
+
+To limit allocatable memory using a :
+* environment variable: <code>NODE_OPTIONS="--max-old-space-size=5000" node </code>
+* parameter: <code>node --max-heap-size=5000</code>
+
+To test in one-liner, create many arrays:
+<pre>
+node --max-heap-size=5000 -e "let arrays = []; while (true){ arrays.push(new Array(1000000));}"
+</pre>
+
+= Exhaust memory =
+
+List:
+* built-in limitatikn
+
+Exhaust exponentially using [https://github.com/Data-Wrangling-with-JavaScript/nodejs-memory-test/blob/master/index.js integer array]
+
+= GC strategies=
+[http://jayconrod.com/posts/55/a-tour-of-v8-garbage-collection Deep dive]
