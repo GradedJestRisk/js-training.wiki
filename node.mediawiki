@@ -181,17 +181,6 @@ Usually, the exported module does nothing by itself, but defining functions and 
 
 An example of starting an HTTP server [https://stackoverflow.com/questions/54078032/node-js-require-without-assignment here]
 
-= Memory =
-
-To mimit allocatable memory using a :
-* environment variable: <code>NODE_OPTIONS="--max-old-space-size=5000" node </code>
-* parameter: <code>node --max-heap-size=5000</code>
-
-To test in one-liner, create many arrays:
-<pre>
-node --max-heap-size=5000 -e "let arrays = []; while (true){ arrays.push(new Array(1000000));}"
-</pre>
-
 = Network =
 Allow SLL connection with self-signed certificate
 <code>NODE_TLS_REJECT_UNAUTHORIZED='0' node</code>
