@@ -323,3 +323,25 @@ Plug with husky:
 * check result
 ** if code has been commited with formatted content 
 ** if you get the message <code>/git-format-staged: error: formatter exited with non-zero status</code>, run standalone command
+
+= Markdow =
+Lint text in markdown
+
+Steps:
+* install linter <code> npm install --save-dev markdownlint </code>
+* install CLI <code> npm install --save-dev markdownlint-cli </code>
+* create markdown file <code>README.md</code>
+<pre>
+#Title
+Some text
+</pre>
+* run it <code>markdownlint '**/*.md' --ignore node_modules</code>, should exit in error
+* modify  <code>README.md</code>
+<pre>
+# Title
+
+Some text
+</pre>
+* run it again, should return no error
+* create task in package.json <code> "lint:markdown": "npx markdownlint-cli '**/*.md' --ignore node_modules" </code>
+
