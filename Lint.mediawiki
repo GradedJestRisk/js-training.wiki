@@ -158,6 +158,23 @@ Add action, here linting: if test fail, file add to staging wil be blocked.
   }
 </pre>
 
+== Integrate markdown ==
+This will lint you javascript code inside markown code blocks
+
+Steps:
+* install plugin <code>npm install --save-dev eslint eslint-plugin-markdown</code>
+* add plugin to configuration <code>.eslintrc.js</code>
+<pre>
+  extends: [
+    'plugin:markdown/recommended',
+    'standard'
+  ],
+</pre>
+* create a markown file with a JS block
+* check linting error is triggered
+
+
+
 = prettier =
 
 == install ==
