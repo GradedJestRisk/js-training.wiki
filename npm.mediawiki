@@ -208,6 +208,16 @@ Default to server.js in project root folder.
 }
 </pre>
 
+= Clear cache =
 
+[https://docs.npmjs.com/cli-commands/cache.html Source]
+<blockquote>
+npm stores cache data in an opaque directory within the configured cache, named _cacache. This directory is a cacache-based content-addressable cache that stores all http request data as well as other package-related data. 
 
-* : <code> </code>
+All data that passes through the cache is fully verified for integrity on both insertion and extraction. Cache corruption will either trigger an error, or signal to pacote that the data must be refetched, which it will do automatically. For this reason, it should never be necessary to clear the cache for any reason other than reclaiming disk space, thus why clean now requires --force to run.
+</blockquote>
+
+List:
+* see cache files: <code> ls -la /.npm/_cacache/_cacache</code>
+* reclaim space : <code>npm cache verify</code>
+* clear all cache (in emergency): <code>npm cache clear --force</code>
