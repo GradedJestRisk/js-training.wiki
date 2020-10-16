@@ -221,3 +221,13 @@ List:
 * see cache files: <code> ls -la /.npm/_cacache/_cacache</code>
 * reclaim space : <code>npm cache verify</code>
 * clear all cache (in emergency): <code>npm cache clear --force</code>
+
+= Run CLI =
+
+[https://github.com/npm/npx npx] stands for npm execute
+
+List:
+* run a package without installing it : <code>npx <PACKAGE_NAME> <ARGUMENTS></code>
+* run a (non-globally-installed) package without downloading it : <code>npx  --no-install <PACKAGE_NAME> <ARGUMENTS></code>
+* run a package in a nested directory (several package.json): <code>node ./node_modules/<PACKAGE_NAME> <ARGUMENTS> </code>
+ 
