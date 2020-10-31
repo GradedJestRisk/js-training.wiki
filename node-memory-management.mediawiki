@@ -45,7 +45,7 @@ node --max-heap-size=5000 -e "let arrays = []; while (true){ arrays.push(new Arr
 Exhaust exponentially using [https://github.com/Data-Wrangling-with-JavaScript/nodejs-memory-test/blob/master/index.js integer array]
 Steps:
 * exhaust until default (usually, 1,5Gb): <code>node exhaust.js</code>
-* exhaust until specified (here, 3 Gb) : <code>node --max-old-space-size=3000 exhaust.js/code>
+* exhaust until specified (here, 3 Gb) : <code>node --max-old-space-size=3000 exhaust.js</code>
 
 
 = GC strategies=
