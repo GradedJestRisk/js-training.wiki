@@ -31,7 +31,7 @@ When a memory leak: RSS (total allocated memory, resident set size) keep rising
 
 [https://medium.com/@ashleydavis75/node-js-memory-limitations-30d3fe2664c0 Built-in limit: 1.5 Gb]
 
-To limit allocatable memory using [https://nodejs.org/api/cli.html#cli_max_old_space_size_size_in_megabytes --max-old-space-size]:
+Limit allocatable memory using [https://nodejs.org/api/cli.html#cli_max_old_space_size_size_in_megabytes --max-old-space-size] parameter (Mb):
 * environment variable: <code>NODE_OPTIONS="--max-old-space-size=5000" node </code>
 * parameter: <code>node --max-old-space-size=5000</code>
 
