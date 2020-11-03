@@ -1,5 +1,8 @@
 = dayjs=
 
+List:
+- [https://day.js.org/docs/en/display/format formats]
+
 <pre>
 const dayjs = require('dayjs');
 const timeFormat = 'HH:mm:ss';
