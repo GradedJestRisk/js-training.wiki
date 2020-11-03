@@ -27,6 +27,55 @@ If a program allocates memory that is never freed, the heap will constantly grow
 When a memory leak: RSS (total allocated memory, resident set size) keep rising
 [[https://dt-cdn.net/wp-content/uploads/2015/11/DK_7.png]]
 
+= Log memory usage =
+
+<pre>
+
+const loggingIntervalMilliseconds = 10;
+
+const logMemory = function() {
+  const now = dayjs().format(timeFormat);
+  console.log(`${now};${Math.round(process.memoryUsage().heapUsed / 1024 / 1024)}`);
+};
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+const logMemory = function() {
+  const now = dayjs().format(timeFormat);
+  console.log(`${now};${Math.round(process.memoryUsage().heapUsed / 1024 / 1024)}`);
+};
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function foo(){
+
+  console.log('time;heap_mb');
+  console.log('enter foo');
+  logMemory();
+
+  const memoryTimer = setInterval(logMemory, loggingIntervalMilliseconds);
+
+  console.log('enter foo');
+
+  // this is the code you want to check memory use
+  // replace by actual code
+  await sleep(200); 
+
+  console.log('leave foo');
+
+  // do stuff
+
+  console.log('leave foo');
+  clearInterval(memoryTimer);
+}
+
+</pre>
+
+
 = Quota =
 
 [https://medium.com/@ashleydavis75/node-js-memory-limitations-30d3fe2664c0 Built-in limit: 1.5 Gb]
