@@ -324,7 +324,7 @@ Plug with husky:
 ** if code has been commited with formatted content 
 ** if you get the message <code>/git-format-staged: error: formatter exited with non-zero status</code>, run standalone command
 
-= Markdow =
+= Markdown =
 Lint text in markdown
 
 Steps:
