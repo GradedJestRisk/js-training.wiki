@@ -23,7 +23,7 @@ Have a look at [https://github.com/GradedJestRisk/tools/wiki/IntelliJ#editorconf
 Steps:
 * install module  <code> npm install eslint --save-dev </code>
 * setup rules <code>npx eslint --init </code>
-* check your rules <code> .eslintrc </code> file
+* check your rules <code> .eslintrc </code> file, see [https://eslint.org/docs/user-guide/configuring#configuration-cascading-and-hierarchy here]  to use other format and nested folders
 * check detection single file <code> npx eslint <PATH_TO_SOURCE> </code> file 
 * check automatic fix on single file <code> npx eslint --fix <PATH_TO_FILE></code> file
 * add a task in package.json <code>"lint": "npx eslint <PATH_TO_SOURCE_FILES>"</code>
