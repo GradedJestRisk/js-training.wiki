@@ -147,6 +147,36 @@ new Date('2020-01-01T15:00:34Z')
 List:
 * change file extension (js by default): <code>eslint . --ext <FILE_EXTENSION></code>, eg <code>eslint . --ext hbs</code>
 
+== Lint YAML ==
+Install plugin
+<code>npm install eslint-plugin-yaml --save-dev</code>
+
+Update your configuration
+.eslintrc.js
+</pre>
+"overrides" : [
+    {
+      "files": ["*.yaml", "*.yml"],
+      "plugins": ["yaml"],
+      "extends": ["plugin:yaml/recommended"]
+    }
+]
+</pre>
+
+.eslintrc.yaml
+<pre>
+overrides:
+  - files: [ "*.yaml",  "*.yml"]
+    plugins: ["yaml"]
+    extends:
+      - "plugin:yaml/recommended"
+</pre>
+
+If you need to lint hidden files (here .circlecli/config.yml), update .eslintignore
+<pre>
+!.circleci
+</pre>
+
 = Lint-staged =
 Install
 <code>npm install --save-dev lint-staged</code>
