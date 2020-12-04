@@ -104,6 +104,7 @@ const scope = nock('https://api.github.com')
 </pre>
 
 === assert ===
+
 <pre>
 // arrange
 const GoogleAPICallNock = nock('http://google.com')
@@ -116,3 +117,7 @@ callAPI();
 // assert
 assert.strictEqual(GoogleAPICallNock.isDone() , true);
 </pre>
+
+=== debug ===
+[https://github.com/nock/nock#debugging API]
+<code>DEBUG=nock.* npm test</code>
