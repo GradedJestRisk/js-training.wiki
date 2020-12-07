@@ -3,6 +3,24 @@ List:
 * [https://github.com/mtharrison/hapi.js-in-action Manning Hapi.js in action (2017 - hapi13) code]
 * install <code>npm install @hapi/hapi</code>
 
+= Authentication =
+To enable access with authenticated and no authenticated user
+
+Step 1 - use <code>mode: 'optional'</code>
+
+<pre>
+config: {
+        auth: { mode: 'optional' },
+</pre>
+
+Step 2 - raise a custom error in your authenticator
+<pre>
+boom.unauthorized(null, 'unauth')
+</pre>
+
+[https://github.com/GradedJestRisk/js-training/wiki/hapi From here]
+[https://github.com/hapijs/hapi/blob/b9e341a2b75c3062b20c185caf548dd9cf755c11/test/auth.js#L355 Framework test here]
+
 = Routes =
 
 = Handle =
@@ -10,5 +28,7 @@ List:
 = Test =
 
 = Exception=
+
 == boom.js ==
 [https://hapi.dev/family/boom/api/?v=9.0.0#http-4xx-errors 4xx errors mapping]
+You can pass arguments fro hapi to make an detailed response, sample [https://hapi.dev/module/boom/api/?v=9.1.0#boomunauthorizedmessage-scheme-attributes here]
