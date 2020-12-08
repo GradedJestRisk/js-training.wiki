@@ -3,6 +3,47 @@ List:
 * [https://github.com/mtharrison/hapi.js-in-action Manning Hapi.js in action (2017 - hapi13) code]
 * install <code>npm install @hapi/hapi</code>
 
+= Hello, API=
+Bootstrap a server with a GET route from [https://hapi.dev/tutorials/?lang=en_US docs]
+
+Install package
+<code>npm install @hapi/hapi</code>
+
+Create server.js
+<pre>
+use strict';
+
+const Hapi = require('@hapi/hapi');
+
+const init = async () => {
+
+    const server = Hapi.server({
+        port: 3000,
+        host: 'localhost'
+    });
+
+    server.route({
+        method: 'GET',
+        path: '/',
+        handler: (request, h) => {
+
+            return 'Hello World!';
+        }
+    });
+
+    await server.start();
+    console.log('Server running on %s', server.info.uri);
+};
+
+process.on('unhandledRejection', (err) => {
+
+    console.log(err);
+    process.exit(1);
+});
+
+init();
+</pre>
+
 = Hooks = 
 List:
 -incoming: onRequest
