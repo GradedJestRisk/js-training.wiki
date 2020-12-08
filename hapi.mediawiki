@@ -34,6 +34,10 @@ const init = async () => {
         }
     });
 
+    server.events.on('response',  (request) =>{
+        console.log(request.info.remoteAddress + ': ' + request.method.toUpperCase() + ' ' + request.path + ' --> ' + request.response.statusCode);
+    });
+
     await server.start();
     console.log('Server running on %s', server.info.uri);
 };
@@ -52,6 +56,12 @@ Start the server
 
 Send a request
 <code>curl localhost:3000</code>
+
+Send a request
+<code>curl localhost:3000/foo </code
+
+You should get
+<code>{"statusCode":404,"error":"Not Found","message":"Not Found"}% </code>
 
 = Hooks = 
 List:
