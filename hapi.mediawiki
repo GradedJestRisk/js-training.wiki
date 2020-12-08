@@ -6,10 +6,13 @@ List:
 = Hello, API=
 Bootstrap a server with a GET route from [https://hapi.dev/tutorials/?lang=en_US docs]
 
+Create a project
+<code>npm init --yes</code>
+
 Install package
 <code>npm install @hapi/hapi</code>
 
-Create server.js
+Create index.js
 <pre>
 use strict';
 
@@ -43,6 +46,12 @@ process.on('unhandledRejection', (err) => {
 
 init();
 </pre>
+
+Start the server
+<code>npm start</code>
+
+Send a request
+<code>curl localhost:3000</code>
 
 = Hooks = 
 List:
