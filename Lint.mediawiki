@@ -211,7 +211,9 @@ Steps:
 
 Steps:
 * install module <code>npm install --save-dev prettier</code>
-* list files to be ignored in  <code> .prettierignore</code> - if using eslint, copy <code>cp .eslintignore  .prettierignore</code>   
+* list files to be ignored in  <code> .prettierignore</code>
+** if using eslint, copy <code>cp .eslintignore  .prettierignore</code>
+** if not, this one for NodeJS <code>curl https://raw.githubusercontent.com/googleapis/nodejs-language/master/.prettierignore > .prettierignore</code>
 * do a dry-run: <code>npx prettier --check .</code>
 * setup an empty configuration <code> touch .prettierrc.js</code> (will hint IDE to use prettier)
 <pre>
