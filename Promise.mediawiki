@@ -1,0 +1,10 @@
+A promise is not
+- a function
+
+
+
+Ieda: https://dorp.io/posts/railway-oriented-programming/
+
+Specs as test: https://promisesaplus.com/#notes
+
+Specs as tests :https://github.com/promises-aplus/promises-tests/blob/master/lib/tests/2.1.2.js
