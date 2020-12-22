@@ -1,10 +1,74 @@
+= What is it ? =
 A promise is not
 - a function
 
+<pre>
+const aPromise = {
+  then: (onFulfilled, onRejected)=>{ onFulfilled({ name: 'toto'})},
+};
+</pre>
+
+Idea: https://dorp.io/posts/railway-oriented-programming/
+
+= Specs =
+Specs 
+* as text: https://promisesaplus.com/#notes
+* as test :https://github.com/promises-aplus/promises-tests/blob/master/lib/tests/2.1.2.js
+
+<pre>
+const x = await v
+v['then'] {return v.then((r)=>{ const x = r }
+</pre>
 
 
-Ieda: https://dorp.io/posts/railway-oriented-programming/
+= await/async = 
+<pre>
+hashPassword: (password) => {
+  const foo = bcrypt.hash(password, NUMBER_OF_SALT_ROUNDS);
+  return foo.then((value)=>{return value;});
+}
 
-Specs as test: https://promisesaplus.com/#notes
+hashPassword.then((..));
+</pre>
 
-Specs as tests :https://github.com/promises-aplus/promises-tests/blob/master/lib/tests/2.1.2.js
+Same as
+
+<pre>
+hashPassword: async (password) => {
+  const foo = await bcrypt.hash(password, NUMBER_OF_SALT_ROUNDS);
+},
+</pre>
+
+Same as
+
+<pre>
+hashPassword: (password) => {
+  return bcrypt.hash(password, NUMBER_OF_SALT_ROUNDS);
+},
+</pre>
+
+
+= function =
+<pre>
+const f = () => { a() };
+f.foo  =  () => { b()) };
+
+Implemented as
+f = {
+  _prototype : Function.prototype,
+  _body: { a() },
+  foo : { b() },
+}
+
+f()     => a()
+f.foo() => a()
+
+</pre>
+
+
+= a function = 
+An object with an operator ()
+
+
+
+
