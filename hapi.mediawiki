@@ -64,11 +64,14 @@ You should get
 <code>{"statusCode":404,"error":"Not Found","message":"Not Found"}% </code>
 
 = Hooks = 
+
 List:
--incoming: onRequest
--outcoming: onPreResponse
+* incoming: onRequest
+* outcoming: onPreResponse
 
 Full list [https://futurestud.io/downloads/hapi/request-lifecycle here]
+
+See also <code>pre</code> configuration
 
 = Authentication =
 To enable access with authenticated and no authenticated user
@@ -87,6 +90,12 @@ boom.unauthorized(null, 'unauth')
 
 [https://github.com/GradedJestRisk/js-training/wiki/hapi From here]
 [https://github.com/hapijs/hapi/blob/b9e341a2b75c3062b20c185caf548dd9cf755c11/test/auth.js#L355 Framework test here]
+
+= Validation =
+On:
+* URL: /foo/8 <code> validate: { params : {} }  </code>
+* query: <code> validate: { query : {} }  </code>
+* payload: <code> validate: { payload : {} }  </code>
 
 = Routes =
 
