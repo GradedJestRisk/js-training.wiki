@@ -101,6 +101,11 @@ List:
 * update to version: : <code>npm install --save-dev <PACKAGE_NAME>@<VERSION_NUMBER> </code>
 * update to latest (including breaking change): <code>npm install --save-dev <PACKAGE_NAME>@latest</code>
 
+
+=== look for deprecated package ===
+A deprecated package  is still available on npm, but is no longer maintained
+<code>npx check-is-deprecated --file ./package.json</code>
+
 === npm itself ===
 <code>sudo npm install -g npm</code>
 
