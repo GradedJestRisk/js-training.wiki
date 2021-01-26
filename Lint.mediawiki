@@ -358,7 +358,9 @@ Plug with husky:
 ** if you get the message <code>/git-format-staged: error: formatter exited with non-zero status</code>, run standalone command
 
 = Markdown =
-Lint text in markdown
+
+== Text ==
+Lint text
 
 Steps:
 * install linter <code> npm install --save-dev markdownlint </code>
@@ -378,3 +380,8 @@ Some text
 * run it again, should return no error
 * create task in package.json <code> "lint:markdown": "npx markdownlint-cli '**/*.md' --ignore node_modules" </code>
 
+== Links ==
+Lint text
+
+Steps:
+* install linter <code>npm install --save-dev markdown-link-check </code>
