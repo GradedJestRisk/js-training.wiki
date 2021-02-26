@@ -1,4 +1,16 @@
 = General =
+
+== Official ==
+* [https://sinonjs.org/releases/latest/spies/ spies ]: function that records arguments for all its calls (also: return value, this and exception thrown)
+** can wrap methods that already exists
+** can also be anonymous
+* [https://sinonjs.org/releases/latest/stubs/ stubs]: functions (spies) with pre-programmed behavior
+* [https://sinonjs.org/releases/latest/mocks/ mocks ]: functions (spies) with pre-programmed 
+** behavior (like stubs) 
+** expectations
+
+
+
 Definition:
 * spies: offer information about function calls, without affecting their behavior
 * stubs: completely replace the function:
