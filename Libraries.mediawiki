@@ -49,6 +49,7 @@ List:
 * string
 ** count: [https://www.npmjs.com/package/letter-count letter-count]: <code>node -e "console.dir(require('letter-count').countFromFile('./package.json'));" 
 >/code>
+* logging: [https://github.com/trentm/node-bunyan#levels bunyan]
 
 
 
