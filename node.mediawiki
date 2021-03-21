@@ -200,3 +200,9 @@ One-liner:
 
 = Debug =
 <code>DEBUG=* node</code>
+
+= exit =
+Node should exit after executing all functions 
+If not, you may want to use process.exit(EXIT_CODE) to force exit
+
+Better use [https://github.com/mafintosh/why-is-node-running this package] to track what prevents node to exit
