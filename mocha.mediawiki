@@ -7,7 +7,8 @@ List:
 = CLI =
 
 Options:
-- <code>--retry MAX_FAILED_RETRIES </code> to run test until it passes (unless MAX_FAILED_RETRIES is reached)
+* <code>--retry MAX_FAILED_RETRIES </code> to run test until it passes (unless MAX_FAILED_RETRIES is reached)
+* <code>--recursive . </code> run all tests from current directory, recursively (and list test count BTW)
 
 = Keywords=
 Modifier:
