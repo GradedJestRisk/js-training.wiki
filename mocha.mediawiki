@@ -86,3 +86,30 @@ overrides:
     rules:
       no-unused-expressions: 'off'
 </pre>
+
+Execute test several times
+
+<pre>
+const _ = require('lodash');
+const expect = require('chai').expect;
+describe('should run many times', () => {
+  _.times(10, ()=> {
+    it('should be true', async () => {
+     expect(true).to.be.true;
+    });
+  });
+});
+</pre>
+
+Execute test several times unless suceeeds (https://mochajs.org/#retry-tests)
+
+<pre>
+const expect = require('chai').expect;
+describe('should run many times', function() {
+  it('should be true', function() {
+    this.retries(10);
+    expect((new Date).getTime() % 2 === 0 ).to.be.true;
+  });
+});
+</pre>
+
