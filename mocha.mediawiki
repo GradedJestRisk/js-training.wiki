@@ -4,6 +4,11 @@ List:
 * [https://mochajs.org/#run-cycle-overview test lifecycle]
 * beware of [https://mochajs.org/#arrow-functions arrow function]
 
+= CLI =
+
+Options:
+- <code>--retry MAX_FAILED_RETRIES </code> to run test until it passes (unless MAX_FAILED_RETRIES is reached)
+
 = Keywords=
 Modifier:
 * only (at any level, multiple times)
