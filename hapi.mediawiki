@@ -108,3 +108,28 @@ On:
 == boom.js ==
 [https://hapi.dev/family/boom/api/?v=9.0.0#http-4xx-errors 4xx errors mapping]
 You can pass arguments fro hapi to make an detailed response, sample [https://hapi.dev/module/boom/api/?v=9.1.0#boomunauthorizedmessage-scheme-attributes here]
+
+= plugins =
+Implemented [https://github.com/GradedJestRisk/js-training/tree/master/node/network/incoming/hapi here]
+
+
+List:
+* display route table on startup: [https://github.com/danielb2/blipp blipp]
+* add healthckeck route: [https://github.com/idoshamun/hapi-alive hapijs-alive]
+* send error to Sentry: [https://github.com/hydra-newmedia/hapi-sentry hapi-sentry]
+* monitor:
+** [https://github.com/ziyasal/hapijs-status-monitor hapijs-status-monitor] to display server metrics on web application
+** [https://github.com/hapijs/good/blob/master/API.md good (deprecated)], combined with
+*** [https://github.com/hapijs/good-squeeze/blob/master/API.md good-squeeze] to filter events
+*** [https://github.com/hapijs/good-console good-console] to output to console
+** [https://github.com/felixheck/laabr laabr], an enhancement (eg. color) over [https://github.com/felixheck/laabr#laabr-vs-hapi-pino hapi-pino]
+
+== monitoring ==
+Each plugin can subscribe to [https://github.com/felixheck/laabr/blob/master/docs/tokens-formats-presets.md#formats hapi events], eg:
+- request
+- request-error
+- response
+- uncaught
+
+Full list [https://github.com/hapijs/hapi/blob/master/API.md#-serverevents here]
+
