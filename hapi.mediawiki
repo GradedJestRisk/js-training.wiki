@@ -125,11 +125,22 @@ List:
 ** [https://github.com/felixheck/laabr laabr], an enhancement (eg. color) over [https://github.com/felixheck/laabr#laabr-vs-hapi-pino hapi-pino]
 
 == monitoring ==
+
+=== request ===
 Each plugin can subscribe to [https://github.com/felixheck/laabr/blob/master/docs/tokens-formats-presets.md#formats hapi events], eg:
-- request
-- request-error
-- response
-- uncaught
+* request
+* request-error
+* response
+* uncaught
 
-Full list [https://github.com/hapijs/hapi/blob/master/API.md#-serverevents here]
+Event list:
+- [https://github.com/felixheck/laabr/blob/master/docs/tokens-formats-presets.md#formats short]
+- [https://github.com/hapijs/hapi/blob/master/API.md#-serverevents full]
 
+=== server health ===
+
+Server usage events (ops) are not emitted by hapi, but [https://github.com/hapijs/oppsy oppsy (deprecated)], which use basic node libraries:
+- [https://nodejs.org/api/os.html os]
+- [https://nodejs.org/api/process.html process]
+
+There is [no suggested candidate https://github.com/hapijs/good/issues/568], but the only available plugin is [https://github.com/radenui/hapi-k8s-health hapi-k8s-health] based on [https://prometheus.io/ prometheus]. A bare client for node is [https://github.com/siimon/prom-client prom-client]
