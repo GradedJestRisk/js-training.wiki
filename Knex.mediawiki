@@ -150,7 +150,7 @@ development: {
   debug: true
 }
 </pre>
-* using a pre-execute hook: <code>knex.on('query', console.log)</code>
+* listening on events : <code>knex.on('query', console.log)</code>
 * using an environment variable: <code>DEBUG</code>:
 ** get everything: <code> DEBUG=knex:* npm start  </code>, you'll get
 <pre>
@@ -163,3 +163,5 @@ development: {
 ** get bindings (parameter values) only: bindings <code> DEBUG=knex:bindings npm start  </code>
 ** get transaction only: tx <code> DEBUG=knex:tx npm start </code>
 * on a single query, invoking <code>.debug(true)</code> method: <code>await knex('user').insert([user]).debug(true);</code>
+
+You can log query execution time manually [https://spin.atomicobject.com/2017/03/27/timing-queries-knexjs-nodejs/ listening on events]
