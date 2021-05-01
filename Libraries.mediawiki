@@ -122,3 +122,10 @@ assert.strictEqual(GoogleAPICallNock.isDone() , true);
 === debug ===
 [https://github.com/nock/nock#debugging API]
 <code>DEBUG=nock.* npm test</code>
+
+= Collections =
+
+== montagejs/collection ==
+Install <code>npm install collections </code>
+
+Choose the collection [http://www.collectionsjs.com/ here]
