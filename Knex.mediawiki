@@ -165,3 +165,7 @@ development: {
 * on a single query, invoking <code>.debug(true)</code> method: <code>await knex('user').insert([user]).debug(true);</code>
 
 You can log query execution time manually [https://spin.atomicobject.com/2017/03/27/timing-queries-knexjs-nodejs/ listening on events]
+
+= Correlation =
+
+[https://google.github.io/sqlcommenter/node/knex/ module]
