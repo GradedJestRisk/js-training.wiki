@@ -13,9 +13,9 @@ Such an example is adding proper indentation when hitting <Tab>.
 Have a look at [https://github.com/GradedJestRisk/tools/wiki/IntelliJ#editorconfig IDE configuration], such as editorconfig
 
 Other may include:
-- [https://github.com/loeffel-io/ls-lint filename]
-- [https://github.com/tclindner/npm-package-json-lint package.json]
-- [https://github.com/depcheck/depcheck module (unused ot not installed)]
+* [https://github.com/loeffel-io/ls-lint filename]
+* [https://github.com/tclindner/npm-package-json-lint package.json]
+* [https://github.com/depcheck/depcheck module (unused ot not installed)]
 
 = standard = 
 [https://standardjs.com/#why-should-i-use-javascript-standard-style API]
