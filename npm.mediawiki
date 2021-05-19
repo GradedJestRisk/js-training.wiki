@@ -73,6 +73,22 @@ Al the very least, include:
 
 = Dependencies =
 
+== limit transitive version to a single one ==
+
+Look for existing js-yaml
+<code>
+$ find node_modules.new -path '*/js-yaml/package.json'|xargs grep version
+node_modules.new/mocha/node_modules/js-yaml/package.json:  "version": "4.0.0",
+node_modules.new/depcheck/node_modules/js-yaml/package.json:  "version": "3.14.1",
+node_modules.new/@eslint/eslintrc/node_modules/js-yaml/package.json:  "version": "3.14.1",
+node_modules.new/js-yaml/package.json:  "version": "4.1.0",
+</code>
+
+So we have 3.14.1 and 4, let's choose 3.14.1
+
+To do so <code> npm install --save js-yaml@3 </code>, then [https://docs.npmjs.com/cli/v7/commands/npm-dedupe dedupe] <code> npm dedupe</code>
+
+
 == add ==
 For:
 * production : <code> npm install --save-prod PACKAGE_NAME </code> or <code> npm i PACKAGE_NAME </code>
