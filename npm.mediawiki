@@ -90,6 +90,9 @@ To do so <code> npm install --save js-yaml@3 </code>, then [https://docs.npmjs.c
 
 
 == add ==
+
+Check its size with [https://github.com/delfrrr/npm-consider npm-consider]
+
 For:
 * production : <code> npm install --save-prod PACKAGE_NAME </code> or <code> npm i PACKAGE_NAME </code>
 * development only : <code> npm install --save-dev PACKAGE_NAME </code> or <code> npm i -D PACKAGE_NAME </code>
