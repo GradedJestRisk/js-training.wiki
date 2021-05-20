@@ -15,6 +15,7 @@ Commands:
 ** for production <code> npm run build </code>
 * list all global modules <code> npm list -g --depth 0 </code>
 * execute a scripts <code> npm run <SCRIPT> </code>
+* execute cli <code> npm exec / npx </code> [https://docs.npmjs.com/cli/v7/commands/npm-exec doc]
 
 = Repository =
 OS:
