@@ -8,3 +8,5 @@ challegend you in the browser
 <u> Head First Java Script </u> (2014) [https://github.com/bethrobson/Head-First-JavaScript-Programming GitHub]
 
 [https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript What next ?]
+
+[https://dannorth.net/2011/12/19/the-rise-and-rise-of-javascript/ An historical overview of ecosystem]
