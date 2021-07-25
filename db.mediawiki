@@ -1,6 +1,24 @@
-= direct =
+= client =
+[https://github.com/brianc/node-postgres node-postgres] 
+
+= schema versioning =
+
+[https://github.com/salsita/node-pg-migrate node-pg-migrate (postgres only)]
+
+[https://github.com/db-migrate/node-db-migrate node-db-migrate (allow SQL file) ]
+
+[https://github.com/knex/knex knex (include query builder)]
+
+= query builder =
+
+[https://github.com/knex/knex knex]
+
+[https://github.com/prisma/prisma Prisma (include typing)]
 
 = ORM =
 
 == sequelize ==
 [https://www.codementor.io/mirko0/how-to-use-sequelize-with-node-and-express-i24l67cuz Tutorial here]
+
+== bookshelf ==
+[https://github.com/bookshelf/bookshelf bookshelf]
