@@ -7,6 +7,8 @@
 
 [https://github.com/db-migrate/node-db-migrate node-db-migrate (allow SQL file) ]
 
+[https://github.com/aaronabramov/node-sql-migrations node-sql-migration (only raw SQL)]
+
 [https://github.com/knex/knex knex (include query builder)]
 
 = query builder =
