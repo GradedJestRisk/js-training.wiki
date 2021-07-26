@@ -83,19 +83,29 @@ CI/CD platforms (eg. Heroku) load configuration  (eg. port):
 * to environment variables
 
 In order to replicate this locally:
-* add to <code>.gitgnore</code> file
+* exclude from versioning: add to <code>.gitgnore</code> file
 <pre>
 .env*
 !.env.example
 </pre>
 * create a <code>.env</code> file 
-* set these variables <code>.env</code> file 
-* set them in a <code>.env</code> file in
+<pre>
+touch .env 
+</pre>
+* set variables
+<pre>
+FOO=bar
+BAR=3
+</pre>
 
-You can create an commit a <code>.env.example</code> or <code>sample.env</code>  file, so other contributors know to initialize their <code>.env.example</code> file.
+You can document what you expect (commit these files)
+* <code>.env.example</code> 
+* <code>sample.env</code>  
 
 == dotenv ==
-[https://www.npmjs.com/package/dotenv npmjs]
+
+[https://github.com/motdotla/dotenv dotenv]
+
 List:
 * install: <code> npm install dotenv </code>
 * create local file: <code>touch .env</code>
