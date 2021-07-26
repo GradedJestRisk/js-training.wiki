@@ -70,6 +70,8 @@ In order to replicate this locally:
 * set them in a <code>.env</code> file in
 
 You can create an commit a <code>.env.example</code> file, so other contributors know to initialize their <code>.env.example</code> file.
+
+
 == dotenv ==
 [https://www.npmjs.com/package/dotenv npmjs]
 List:
@@ -78,6 +80,11 @@ List:
 * add a key : <code>API_PORT=3000</code>
 * import <code>require('dotenv').config()</code>
 * use it <code>const port = process.env.API_PORT </code>
+
+== globals ==
+You can't mutate globals globally, as they are not shared, merely copied.
+npm create a subshell each time it executes, so <code>export FOO=bar</code> won't work
+Instead, use OS-level tools like (direnv)[https://github.com/GradedJestRisk/linux-training/wiki/Environment-variable#direnv]
 
 = handle HTTP exception  = 
 
