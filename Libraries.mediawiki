@@ -84,8 +84,8 @@ List:
 Does not handle previously-set variable yet, see [https://github.com/motdotla/dotenv/issues/517 this issue]
 
 == dotenv-cli ==
-[https://github.com/entropitor/dotenv-cli dotenv-cli] expose variables in command-line scripts
-You have to pass the variable each tim
+[https://github.com/entropitor/dotenv-cli dotenv-cli] expose variables in command-line scripts.
+Useful for CLI, eg mocha
 
 == globals ==
 You can't mutate globals globally, as they are not shared, merely copied.
