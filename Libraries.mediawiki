@@ -87,9 +87,17 @@ Does not handle previously-set variable yet, see [https://github.com/motdotla/do
 [https://github.com/entropitor/dotenv-cli dotenv-cli] expose variables in command-line scripts.
 Useful for CLI, eg mocha
 
-== globals ==
-You can't mutate globals globally, as they are not shared, merely copied.
-npm create a subshell each time it executes, so <code>export FOO=bar</code> won't work
+==  12-factor app ==
+If you want to follow 12-factor app, you can't inject environment variable with npm script.
+
+Why ?
+* the only way would be to use globals
+* in Linux, you can't mutate globals globally, as they are not shared, merely copied.
+* npm create a subshell each time it executes
+
+So do not create any npm script this way 
+<code>scripts: { "setup": "export FOO=bar"}</code> 
+
 Instead, use OS-level tools like [https://github.com/GradedJestRisk/linux-training/wiki/Environment-variable#direnv direnv]
 
 = handle HTTP exception  = 
