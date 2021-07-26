@@ -98,7 +98,9 @@ Why ?
 So do not create any npm script this way 
 <code>scripts: { "setup": "export FOO=bar"}</code> 
 
-Instead, use OS-level tools like [https://github.com/GradedJestRisk/linux-training/wiki/Environment-variable#direnv direnv]
+2 solutions:
+* do not follow 12-factor and use node library
+* use docker and OS-level tools like [https://github.com/GradedJestRisk/linux-training/wiki/Environment-variable#direnv direnv]
 
 = handle HTTP exception  = 
 
