@@ -115,6 +115,11 @@ List:
 
 Does not handle previously-set variable yet, see [https://github.com/motdotla/dotenv/issues/517 this issue]
 
+You can extract dotenv import by putting it in the command line.
+<pre>
+node -r dotenv/config index.js
+</pre>
+
 == dotenv-cli ==
 [https://github.com/entropitor/dotenv-cli dotenv-cli] expose variables in command-line scripts.
 Useful for CLI, eg mocha
