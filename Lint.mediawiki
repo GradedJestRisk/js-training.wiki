@@ -20,7 +20,17 @@ Other may include:
 = standard = 
 [https://standardjs.com/#why-should-i-use-javascript-standard-style API]
 
-= eslint =
+= JS code : spellcheck =
+
+== cspell == 
+https://github.com/streetsidesoftware/cspell
+
+
+== eslint plugin ==
+
+
+
+= JS code: eslint =
 [https://eslint.org/docs/rules/no-unused-vars Rules here]
 
 == install ==
@@ -210,7 +220,7 @@ Steps:
 
 
 
-= prettier =
+= JS: formater / prettier =
 
 == install ==
 
