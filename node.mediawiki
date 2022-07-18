@@ -199,7 +199,11 @@ One-liner:
 <code>( async() => {require('./message-bus').sendEmailChange({id: 0, newEmail: 'test@test.com'}) })();</code>
 
 = Debug =
-<code>DEBUG=* node</code>
+
+To get additional informations, use `NODE_DEBUG` environment variable:
+* <code>NODE_DEBUG=* node</code> : verbose
+* <code>NODE_DEBUG=net node</code> : HTTP call
+* <code>NODE_DEBUG=module node</code> : module resolution (require trace)
 
 = exit =
 Node should exit after executing all functions 
