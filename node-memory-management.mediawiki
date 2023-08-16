@@ -4,7 +4,7 @@ Fromm [https://rollout.io/blog/understanding-garbage-collection-in-node-js/ roll
 <blockquote>
 Node.js applications are long-running processes. While this has lots of positive implications such as allowing database connections to be set up once and then reused for all requests, this may also cause problems. (..)
 V8 compiles JavaScript down to native code and executes it. During execution, it manages the allocation and freeing of memory as needed. This means that if we talk about memory management in Node.js we actually always talk about V8.
-</blockquote> 
+</blockquote>
 
 Node memory space (Resident Set - RS) are :
 * code: source code (ie. strings, see [https://en.wikipedia.org/wiki/Mmap mmap])
@@ -13,10 +13,15 @@ Node memory space (Resident Set - RS) are :
 ** new (younger generation) - first instanciation - 1 to 8 Mb - fast to allocate, fast to GC (Scavenge)
 ** old (older generation) - those whose survived 2 GC in ew - fast to allocate, slow to GC (Mark & sweep)
 
+To get an idea of actual used memory by the node process, check the Resident Set Size (RSS)
+* the code itself
+* the stack
+* the heap
+
 To get memory usage: <code>process.memoryUsage() </code>
 * RS
-* heap 
-** used 
+* heap
+** used
 ** allocated (labelled "total")
 
 Without memory leak, with short Scavenge and long Mark&Sweep cycles
@@ -63,7 +68,7 @@ async function foo(){
 
   // this is the code you want to check memory use
   // replace by actual code
-  await sleep(200); 
+  await sleep(200);
 
   console.log('leave foo');
 
@@ -141,14 +146,14 @@ setInterval(replaceThing, 1000);
 = Estimate used memory by code =
 Disable GC, compare before and after
 <pre>
-node --expose-gc --trace-gc 
+node --expose-gc --trace-gc
 --experimental-repl-await
---max-old-space-size=1024 --initial-old-space-size=512 
---min-semi-space-size=2048 --max-semi-space-size=2048 
---no-idle-time-scavenge 
---no-incremental-marking 
---no-page-promotion 
---nologfile-per-isolate 
--e 'require("./bin/www")' 
+--max-old-space-size=1024 --initial-old-space-size=512
+--min-semi-space-size=2048 --max-semi-space-size=2048
+--no-idle-time-scavenge
+--no-incremental-marking
+--no-page-promotion
+--nologfile-per-isolate
+-e 'require("./bin/www")'
 -i
 </pre>
