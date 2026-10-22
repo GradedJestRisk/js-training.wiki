@@ -40,10 +40,10 @@ module.exports = {
   development: {
     client: 'postgresql',
     connection: {
-      database: <DATABASE_NAME>
-      port:     <DATABASE_PORT>
-      user:     <DATABASE_USER_NAME>
-      password: <DATABASE_USER_PASSSORD>
+      database: $DATABASE_NAME,
+      port:     $DATABASE_PORT,
+      user:     $DATABASE_USER_NAME,
+      password: $DATABASE_USER_PASSSORD,
     },
     pool: {
       min: 2,
@@ -60,8 +60,7 @@ module.exports = {
 
 };
 ```
-- note: you shouldn\'t store such credentials in source code, except for
-  training purpose, see [12-factor app](https://12factor.net/config)
+- note: you shouldn't store such credentials in source code, except for training purpose, see [12-factor app](https://12factor.net/config)
 - make bootstrap `touch knex/knex.js`
 
 ```js
@@ -73,10 +72,10 @@ module.exports = require('knex')(config);
 - test connexion by creating a simple `query.js`
 
 ```js
-    const knex = require('./knex/knex.js');
-    knex.raw('SELECT current_database() AS "databaseName"' ).then((status) => {
-        console.log('Successfully connected to ' + status.rows[0].databaseName);
-    });
+const knex = require('./knex/knex.js');
+knex.raw('SELECT current_database() AS "databaseName"' ).then((status) => {
+    console.log('Successfully connected to ' + status.rows[0].databaseName);
+});
 ```
 - execute: `node query.js`
 
@@ -95,6 +94,19 @@ const configuration = {
 
 To fine-tune migration, consider adding [knex-migrate](https://github.com/sheerun/knex-migrate)
 
+### schema
+
+The `schema` property does not refer to PostgreSQL schema, but to knex `schema` builder.
+```js
+await knex.schema.dropTableIfExists('personne');
+```
+
+Use `withSchema($SCHEMA_NAME)` function call chaining to achieve schema operations.
+```js
+  await knex.schema.withSchema('rnipp').dropTableIfExists('person');
+```
+
+
 ### Create
 
 Execute `npx knex migrate:make <MIGRATION_NAME>`
@@ -112,6 +124,8 @@ exports.down = function(knex) {
     return knex.schema.dropTable(tableName);
 };
 ```
+
+All operators [here](https://knexjs.org/guide/schema-builder.html).
 
 ### Execute
 
@@ -163,7 +177,7 @@ You can run the seed as many times as you like, it\'ll replace the data
 
 [API](http://knexjs.org/#Builder)
 
-### raw SQL {#raw_sql}
+### raw SQL
 
 `knex.raw(QUERY)`
 
@@ -213,3 +227,19 @@ You can log query execution time manually [listening on events](https://spin.ato
 ## Correlate
 
 [module](https://google.github.io/sqlcommenter/node/knex/)
+
+## Postgresql twists
+
+### Types
+
+#### Date 
+
+PostgreSQL date type does not include the time, only the calendar portion (YYYY-MM-DD).
+This save place, but is a hassle because knex returns a Date object, which definitively include the time.
+Timezone get in the way and you end up with messed dates.
+
+2 solutions:
+- handle date as string (ouch)
+- set the timezone manually
+
+[Reference](https://github.com/knex/knex/issues/6170)

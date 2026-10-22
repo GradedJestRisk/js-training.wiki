@@ -171,6 +171,9 @@ assert.strictEqual(GoogleAPICallNock.isDone() , true);
 </pre>
 
 === debug ===
+
+Will log all incoming requests, and their matching
+
 [https://github.com/nock/nock#debugging API]
 <code>DEBUG=nock.* npm test</code>
 
