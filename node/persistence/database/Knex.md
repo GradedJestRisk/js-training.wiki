@@ -81,6 +81,8 @@ knex.raw('SELECT current_database() AS "databaseName"' ).then((status) => {
 
 ## Migration
 
+[Migrations](https://en.wikipedia.org/wiki/Schema_migration) are 
+
 To configure migration in `knexfile.js`, review this [API](https://knexjs.org/guide/migrations.html#migration-api).
 
 ```js
@@ -94,17 +96,6 @@ const configuration = {
 
 To fine-tune migration, consider adding [knex-migrate](https://github.com/sheerun/knex-migrate)
 
-### schema
-
-The `schema` property does not refer to PostgreSQL schema, but to knex `schema` builder.
-```js
-await knex.schema.dropTableIfExists('personne');
-```
-
-Use `withSchema($SCHEMA_NAME)` function call chaining to achieve schema operations.
-```js
-  await knex.schema.withSchema('rnipp').dropTableIfExists('person');
-```
 
 
 ### Create
@@ -140,6 +131,21 @@ If any error occurs, causing migration not to be applied, after fix, you may hav
 ### Rollback
 
 `npx knex migrate:rollback`
+
+### PostgreSQL-specific
+
+#### schema
+
+The `schema` property does not refer to PostgreSQL schema, but to knex `schema` builder.
+```js
+await knex.schema.dropTableIfExists('personne');
+```
+
+Use `withSchema($SCHEMA_NAME)` function call chaining to achieve schema operations.
+```js
+  await knex.schema.withSchema('rnipp').dropTableIfExists('person');
+```
+
 
 ## Seed
 
@@ -177,11 +183,76 @@ You can run the seed as many times as you like, it\'ll replace the data
 
 [API](http://knexjs.org/#Builder)
 
+### DQL - Select
+
+To issue a `SELECT * FROM books`.
+```js
+knex.select().from('books');
+```
+
+If you're not bound to SQL keywords.
+``` js
+knex.select().table('books');
+knex('books');
+```
+
+To issue a `SELECT id, name FROM books`.
+```js
+knex.select('id','name').from('books');
+```
+
+### DML
+
+
+### Truncate
+
+To issue a `TRUNCATE books`.
+```js
+await knex.table('book').truncate();
+```
+
 ### raw SQL
 
 `knex.raw(QUERY)`
 
-### WITH
+### result
+
+`SELECT` returns a result, but you can ask `DML` to do the same with `returning`.
+If you delegate identifier creation to database, you can get its value.
+```js
+knex.table('books').returning('id').insert({ title: 'Slaughterhouse Five' });
+```
+
+If you expect several records
+```js
+const users = await knex.select('name').table('user').where({ identifier });
+```
+It will return an array of objects, or an empty array if no rows match.
+
+If you expect a single record, chain `first()`
+```js
+const user = await knex.select('name').table('user').where({ identifier }).first();
+```
+It will return an object, or `undefined` if no rows match.
+
+
+### PostgreSQL-specific
+
+#### Schema
+
+Use `withSchema` prefix.
+```js
+await knex.withSchema('referential').table('person').truncate();
+```
+
+Not to be confused with `schema` DDL
+```js
+await knex.schema.createTable('person', (table) => {
+  table.string('name');
+});
+```
+
+#### WITH
 
 ```js
 knex.with('with_alias', knex.raw('select * from "books" where "author" = ?', 'Test')).select('*').from('with_alias')

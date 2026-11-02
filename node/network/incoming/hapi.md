@@ -100,6 +100,64 @@ On:
 - query: `validate: { query : {} }`
 - payload: `validate: { payload : {} }`
 
+## Joi
+
+[Hapi tutorial](https://hapi.dev/tutorials/en_US/validation)
+
+Everything goes under `$ROUTE/options/validate`.
+```js
+validate: {
+  query: {},
+  payload: {},
+  headers: {},          
+}
+```
+
+Add `allowUnknown` if you want keys to be here, but not validated. 
+```js
+validate: {
+  options: {
+    allowUnknown: true
+  }
+}
+```
+  
+### query parameter 
+
+```js
+validate: {
+    query: Joi.object({
+        limit: Joi.number().integer().min(1).max(100).default(10),
+    });
+}
+```
+
+### payload
+
+```js
+validate: {
+  payload: Joi.object({
+    person: {
+      name: Joi.string().required(),
+    },
+    diploma: {
+      deliveredOn: Joi.date().required(),
+    },
+  })
+}
+```
+
+### headers
+
+```js
+{
+  validate:
+    headers: Joi.object({
+      userId: Joi.string().optional(),
+    })
+}
+```
+
 # Routes
 
 # Handle
