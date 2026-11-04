@@ -1,11 +1,13 @@
-# nock
+# Network
+
+## nock
 
 [Code](https://github.com/GradedJestRisk/js-training/tree/master/node/test/test-double)
 
-## set response
+### set response
 
 ```js
-const nock = require('nock')
+const nock = require('node/test/double/network')
 
 const scope = nock('https://api.github.com')
   .get('/repos/atom/atom/license')
@@ -20,7 +22,7 @@ const scope = nock('https://api.github.com')
   })
 ```
 
-## assert
+### assert
 
 ```js
 // arrange
@@ -35,7 +37,7 @@ callAPI();
 assert.strictEqual(GoogleAPICallNock.isDone() , true);
 ```
 
-## debug
+### debug
 
 Will log all incoming requests, and their matching
 

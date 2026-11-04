@@ -147,7 +147,7 @@ List:
 
 ## mock http
 
-[](test/nock.md)
+[](test/double/network.md)
 
 # Collections
 
