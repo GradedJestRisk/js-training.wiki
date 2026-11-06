@@ -182,7 +182,7 @@ Make a sandbox
 * npm version major
 * git log
 
-Install conventional chnagelog:
+Install conventional changelog:
 * npm install conventional-changelog
 * npm install conventional-changelog-cli
 
